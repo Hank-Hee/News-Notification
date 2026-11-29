@@ -1,13 +1,132 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T07:46:38.004064+00:00",
+  "updated_at": "2026-11-29T07:24:26.325765+00:00",
   "products": [
+    {
+      "product_id": "product-e2a95ff5d546fc19",
+      "product_name": "Fleetlayer",
+      "builder_name": "nathan_f77",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "同时跑多个 Claude Code 会话的开发者，需要在笔记本、虚拟机、家用服务器之间调度 AI 代理的人",
+      "user_problem": "1) 多开 Claude Code 很快用完额度，多账号切换导致浏览器里的 artifacts 和扩展失效；2) 不同机器上的代理互相看不见，远程代理无法帮忙操作浏览器里已登录的服务",
+      "what_it_is": "一个自托管的控制平面，让你在不同电脑和虚拟机上的 AI 代理能互相发消息、共享工具和浏览器会话",
+      "ai_role": "Claude Code 等 AI 代理仍是实际干活的\"工人\"；Fleetlayer 是\"调度中心\"，负责让它们跨机器通信和共享资源",
+      "implementation_idea": "想象一个微信群，但群成员是各台电脑上的 AI。Fleetlayer 在每个设备上装一个\"小喇叭\"（节点程序），所有喇叭连到同一个\"总台\"（控制平面）。代理想调用另一台电脑的浏览器或文件时，总台检查权限后帮忙转接，而不是让它们直接硬连",
+      "hands_on_exercise": "30 分钟：在本地起两个 VS Code 窗口，分别用不同 Claude Code 会话问同一个问题，观察它们互不感知；然后读 Fleetlayer 的 GitHub README，画出\"如果用了 Fleetlayer，这两个会话会如何交换信息\"的简单示意图",
+      "limitations_or_uncertainties": "GitHub 仓库显示为\"source available\"但具体许可证限制未公开；是否支持除 Herdr 外的其他会话管理器仅说\"soon\"未确认时间；Anthropic 多账号订阅的条款允许范围存在社区争议（有用户质疑 ToS 细节）",
+      "region": "global",
+      "score": 8.2,
+      "summary": "开发者nathan_f77因同时跑多个Claude Code会话遇到账号切换和跨机器代理无法互通的问题，于是做了Fleetlayer，用控制平面加节点程序统一管理多台机器上的AI代理。",
+      "title": "Fleetlayer：把多台机器上的 AI 代理串成一个舰队",
+      "url": "https://fleetlayer.ai/",
+      "sources": [
+        {
+          "url": "https://fleetlayer.ai/",
+          "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+          "source_type": "hackernews",
+          "published_at": "2026-11-28T08:37:09+00:00"
+        },
+        {
+          "url": "https://github.com/fleetlayer/fleetlayer/tree/main/",
+          "title": "GitHub - fleetlayer/fleetlayer: Connect the agent sessions ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/fleetlayer/fleetlayer",
+          "title": "GitHub - fleetlayer/fleetlayer: Connect the agent sessions ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "fleetlayer-multi-agent-control-plane",
+          "date": "2026-11-29",
+          "title": "Fleetlayer：把多台机器上的 AI 代理串成一个舰队",
+          "summary": "开发者nathan_f77因同时跑多个Claude Code会话遇到账号切换和跨机器代理无法互通的问题，于是做了Fleetlayer，用控制平面加节点程序统一管理多台机器上的AI代理。",
+          "score": 8.2,
+          "url": "https://fleetlayer.ai/"
+        }
+      ],
+      "usage_flow": [
+        "在 Fleetlayer 控制平面注册账号，给每台机器/VM 装上节点程序",
+        "节点自动接入你已有的会话管理器（如 Herdr），代理开始互相可见",
+        "通过统一界面管理哪个代理能访问哪台机器的工具、浏览器、密钥",
+        "需要时把组件从笔记本迁移到家用服务器，无需重新配置"
+      ],
+      "learning_points": [
+        "Agent（AI 代理）：能自主调用工具、执行多步任务的 AI 程序，不只是聊天",
+        "控制平面（Control Plane）：分布式系统里的\"总台\"，负责知道有哪些节点在线、该把请求路由给谁",
+        "Source Available：代码公开可见但许可证可能有限制，不等同于开源（Open Source）"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "Claude Code",
+        "多代理",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-341975caaad1b6fc",
+      "product_name": "Gemini 4 Neon",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison 实测用 Gemini 4 Neon 以代码生成可编辑的 SVG 海报，说明代码驱动的 AI 插图比专用图像模型更实用、更好改。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Simon Willison 实测用 Gemini 4 Neon 以代码生成可编辑的 SVG 海报，说明代码驱动的 AI 插图比专用图像模型更实用、更好改。",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "source_type": "rss",
+          "published_at": "2026-11-28T17:45:40+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "simonw-code-driven-ai-illustrations",
+          "date": "2026-11-29",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "summary": "Simon Willison 实测用 Gemini 4 Neon 以代码生成可编辑的 SVG 海报，说明代码驱动的 AI 插图比专用图像模型更实用、更好改。",
+          "score": 8.2,
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Gemini",
+        "SVG",
+        "AI 设计",
+        "构建实践"
+      ]
+    },
     {
       "product_id": "product-079759eb44953975",
       "product_name": "DeepSeek Harness",
       "builder_name": "财联社",
       "first_seen": "2026-08-16",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "occurrence_count": 2,
       "intelligence_type": "model_capability",
       "evidence_status": "reported",
@@ -79,6 +198,172 @@
         "开发者预览",
         "模型能力",
         "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-4cf1e4695d017e33",
+      "product_name": "WebBrain",
+      "builder_name": "webbrain-one",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "不想把浏览数据传给云端 Claude 的用户；习惯用 Ollama、llama.cpp 等本地模型的人；需要自动化网页操作但注重隐私的人",
+      "user_problem": "Claude 的浏览器插件功能强，但要把网页内容发到 Anthropic 云端处理，涉及隐私顾虑；同时没有方便的开源替代品能在本地跑",
+      "what_it_is": "一个浏览器扩展（插件），在侧边栏里放一个 AI 代理，能看懂当前网页、自动点击/输入/跳转，帮你完成任务。",
+      "ai_role": "作为浏览器代理（Agent），接收用户指令后，理解网页结构，自主决定点击哪里、输入什么、跳转到哪页，完成多步骤任务。Agent 这里指：能自己规划步骤并调用工具（浏览器操作）来完成目标的 AI。",
+      "implementation_idea": "本质是'把大模型接进浏览器'。扩展读取当前标签页的内容，把用户指令和页面信息一起送给本地模型；模型返回要执行的动作（比如'点击搜索框'、'输入关键词'），扩展再翻译成真实的浏览器操作。全程数据不出本机。",
+      "hands_on_exercise": "30 分钟练习：① 安装 Ollama 并下载一个 7B 级别模型（如 llama3.1）；② 从 Chrome Web Store 安装 WebBrain；③ 在扩展设置里指向本地 Ollama 地址；④ 打开任意网页，尝试让 WebBrain 总结页面内容或找一个特定信息。记录哪些指令执行成功、哪些失败。",
+      "limitations_or_uncertainties": "成熟度待验证：HN 讨论量小，未公开具体用户数量；是否支持复杂多页流程、错误恢复机制未明确；与'ablated cloud models'（如 abliteration.ai）的兼容性未确认；'WebBrain Compass'付费订阅的具体功能未公开细节；vLLM 支持情况仅见于用户个人反馈，非官方文档明确声明",
+      "region": "global",
+      "score": 7.6,
+      "summary": "开发者发布开源浏览器代理WebBrain，让用户用Ollama或llama.cpp的本地模型在浏览器里自动操作网页，解决不想把浏览数据交给云端Claude的问题。",
+      "title": "WebBrain：开源浏览器代理，让本地 LLM 自动操控网页",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "sources": [
+        {
+          "url": "https://github.com/webbrain-one/webbrain",
+          "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+          "source_type": "hackernews",
+          "published_at": "2026-11-29T02:52:45+00:00"
+        },
+        {
+          "url": "https://www.webbrain.one/",
+          "title": "WebBrain — Free Open-Source AI Browser Agent for Chrome ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://chromewebstore.google.com/detail/webbrain/ljhijonmfahplgbbacgcfnaihbjljhhb",
+          "title": "WebBrain - Chrome Web Store",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "webbrain-browser-agent-local-llm",
+          "date": "2026-11-29",
+          "title": "WebBrain：开源浏览器代理，让本地 LLM 自动操控网页",
+          "summary": "开发者发布开源浏览器代理WebBrain，让用户用Ollama或llama.cpp的本地模型在浏览器里自动操作网页，解决不想把浏览数据交给云端Claude的问题。",
+          "score": 7.6,
+          "url": "https://github.com/webbrain-one/webbrain"
+        }
+      ],
+      "usage_flow": [
+        "安装浏览器扩展（Chrome / Firefox / Edge），在侧边栏打开 WebBrain",
+        "选择连接的本地模型来源（如 Ollama、llama.cpp）",
+        "对当前网页提问，或直接下达任务指令（如'把这篇文章的要点列出来'、'帮我填完这个表单'）",
+        "AI 代理自动分析页面、执行点击/输入/导航等操作，结果返回到侧边栏"
+      ],
+      "learning_points": [
+        "Agent（智能代理）：不只是回答问题，还能自己决定下一步操作、使用工具的 AI 系统",
+        "本地 LLM（Ollama/llama.cpp）：把大模型下载到自己电脑运行，不用联网传数据给厂商服务器",
+        "浏览器扩展的权限模型：扩展需要读取/修改网页内容才能自动化操作，这涉及安全沙盒和权限申请"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "浏览器",
+        "本地模型",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-904d51fb57d2998a",
+      "product_name": "DeepSeek",
+      "builder_name": "新浪网",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "DeepSeek首次限制C端用户免费额度，创始人梁文锋可能走向收费，引发用户关注。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "china",
+      "score": 7.2,
+      "summary": "DeepSeek首次限制C端用户免费额度，创始人梁文锋可能走向收费，引发用户关注。",
+      "title": "DeepSeek首次限制C端用户免费额度 创始人梁文锋要会走向收费？ - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnBHU1ZLSHdoMGlobjMxaF9lN1RnLUg1SDdob2ZPcVNRNGJiNDhhdnA5M0NFb2k1ekZfckRtODZZb3AxbmxLYlNWODYyZ3dwOU5pU2NRalcyaEZDbTYzVUw5RW1maGtLeGIwaVQxZjlwVy1XNVVUSEpmTHRfdHhwNkpyV0xGbnBUcWRDa0QwS1kxOWhq?oc=5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnBHU1ZLSHdoMGlobjMxaF9lN1RnLUg1SDdob2ZPcVNRNGJiNDhhdnA5M0NFb2k1ekZfckRtODZZb3AxbmxLYlNWODYyZ3dwOU5pU2NRalcyaEZDbTYzVUw5RW1maGtLeGIwaVQxZjlwVy1XNVVUSEpmTHRfdHhwNkpyV0xGbnBUcWRDa0QwS1kxOWhq?oc=5",
+          "title": "DeepSeek首次限制C端用户免费额度 创始人梁文锋要会走向收费？ - 新浪网",
+          "source_type": "google_news",
+          "published_at": "2026-11-28T07:50:08+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "deepseek_free_quota_limit",
+          "date": "2026-11-29",
+          "title": "DeepSeek首次限制C端用户免费额度 创始人梁文锋要会走向收费？ - 新浪网",
+          "summary": "DeepSeek首次限制C端用户免费额度，创始人梁文锋可能走向收费，引发用户关注。",
+          "score": 7.2,
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnBHU1ZLSHdoMGlobjMxaF9lN1RnLUg1SDdob2ZPcVNRNGJiNDhhdnA5M0NFb2k1ekZfckRtODZZb3AxbmxLYlNWODYyZ3dwOU5pU2NRalcyaEZDbTYzVUw5RW1maGtLeGIwaVQxZjlwVy1XNVVUSEpmTHRfdHhwNkpyV0xGbnBUcWRDa0QwS1kxOWhq?oc=5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "DeepSeek",
+        "免费额度",
+        "商业化"
+      ]
+    },
+    {
+      "product_id": "product-8775b7c42fb883c9",
+      "product_name": "DeepSeek",
+      "builder_name": "财联社",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "财联社报道DeepSeek客户端更新功能，用户可查看对话使用资费，可能预示收费模式变化。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "china",
+      "score": 7.0,
+      "summary": "财联社报道DeepSeek客户端更新功能，用户可查看对话使用资费，可能预示收费模式变化。",
+      "title": "09:19:34【DeepSeek客户端更新功能，可查看对话使用资费】 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96eTBvV05tQlljX2xweGpXeFdsZ0E5WW9JRlBDeE0tOVQzT3NEQW4yMUV6SzJyazJtUXlvOUxGeFJERVFzQW1mWg?oc=5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96eTBvV05tQlljX2xweGpXeFdsZ0E5WW9JRlBDeE0tOVQzT3NEQW4yMUV6SzJyazJtUXlvOUxGeFJERVFzQW1mWg?oc=5",
+          "title": "09:19:34【DeepSeek客户端更新功能，可查看对话使用资费】 - 财联社",
+          "source_type": "google_news",
+          "published_at": "2026-11-29T02:32:08+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "deepseek_client_billing_feature",
+          "date": "2026-11-29",
+          "title": "09:19:34【DeepSeek客户端更新功能，可查看对话使用资费】 - 财联社",
+          "summary": "财联社报道DeepSeek客户端更新功能，用户可查看对话使用资费，可能预示收费模式变化。",
+          "score": 7.0,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96eTBvV05tQlljX2xweGpXeFdsZ0E5WW9JRlBDeE0tOVQzT3NEQW4yMUV6SzJyazJtUXlvOUxGeFJERVFzQW1mWg?oc=5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "DeepSeek",
+        "产品更新",
+        "定价"
       ]
     },
     {
