@@ -114,6 +114,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "0078fd64d160cbfbee4a11081f87bd7fbbc314175c40ab9a93ef2f5c95deae1a": {
+      "created_at": "2026-11-30T08:16:45.331896+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "claude-dwarf-planet-candidate",
+        "evidence_status": "first_party",
+        "follow_up": "Scientific American 报道中 Claude 的具体介入环节",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693649",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "业余天文爱好者用 Claude 辅助发现矮行星候选，属真实使用案例，但 Claude 主要作用是排查轨道代码 bug，AI 在发现中的核心贡献有限，可迁移性一般。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Joshua Wolk 用 Claude 辅助分析天文数据并发现一颗矮行星候选，Claude 主要帮忙找出轨道计算代码的 bug，展示了 LLM 在科研流程中的辅助角色。",
+        "tags": [
+          "Claude",
+          "科研辅助",
+          "真实案例"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "007f166cecd73781a0fee10a8af64af7c048e9bc8db392f3094ce3dc16350e9b": {
       "created_at": "2026-09-29T05:43:16.156411+00:00",
       "model": "deepseek-flash",
@@ -2226,6 +2265,45 @@
           "产品工作流",
           "OpenAI",
           "Amplitude"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "0542b3d5eea96e5b6fb8363f6f1fe3eddb390225d14894b43fb90128a700b5fa": {
+      "created_at": "2026-11-30T08:17:20.366043+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek_pricing_strategy_2025",
+        "evidence_status": "reported",
+        "follow_up": "关注DeepSeek官方定价页面或公告。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:6328412432aeb5e1",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "讨论DeepSeek开始算细账、免费换流量时代收尾，涉及商业模式变化，对产品经理有参考价值，但缺乏具体定价或产品功能细节，证据来自媒体报道。",
+        "region": "china",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "新浪财经报道DeepSeek调整策略，免费换流量模式收尾，反映大模型商业化趋势，但无具体定价信息。",
+        "tags": [
+          "DeepSeek",
+          "商业模式",
+          "定价"
         ],
         "target_user": "",
         "verticals": []
@@ -5215,6 +5293,44 @@
           "OpenAI",
           "ServiceNow",
           "企业Agent"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "0a47a0b1b1995a82c6a227c7e0f17bd7e1afe8a78ef7535221caf5f2fb6919f2": {
+      "created_at": "2026-11-30T08:16:56.868666+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "wideband-flat-fee-inference",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否公开真实用户使用数据与稳定性。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:50690687",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Wideband",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Show HN 发布按速度而非 token 计费的推理服务，构建者公开产品思路与取舍，属于可迁移的产品案例，但处于 0 到 1 阶段且带推广性质。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "开发者 valliveeti 发布 Wideband，按速度而非 token 收费提供 DeepSeek V4.1 Flash 推理 API，试图解决重度用户被按量计费压垮的问题，目前仍在早期。",
+        "tags": [
+          "推理服务",
+          "定价"
         ],
         "target_user": "",
         "verticals": []
@@ -10152,6 +10268,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "14131968cb1d838301ef5889b47714c33d4100aec6616d6d7c60cb02ef218346": {
+      "created_at": "2026-11-30T08:16:45.331515+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "heydot-launch",
+        "evidence_status": "first_party",
+        "follow_up": "唤醒延迟、误触发率等实际体验数据",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:d51428b5297e34e8",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "HeyDot",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "语音唤醒 ChatGPT 的小工具，交互点具体但极简，无技术实现或用户反馈，属轻量发布。",
+        "region": "global",
+        "score": 6.3,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Thanin Kongkiatsophon 发布 HeyDot，用户说“Hey”加设备名就能唤醒 ChatGPT，解决快速唤起问题，但页面信息很少。",
+        "tags": [
+          "语音交互",
+          "ChatGPT"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "141e4b3978e2719055aaf7a8523f980d646d0a11844af5b3a78bbf3e2dcb0462": {
       "created_at": "2026-10-26T04:44:49.849343+00:00",
       "model": "deepseek-flash",
@@ -11920,6 +12074,44 @@
         "tags": [
           "宏观经济",
           "无关"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "17316f7e022f12e9d12bf670d18049045277caa00ae5f5460f598dafa0df2a30": {
+      "created_at": "2026-11-30T08:16:45.331498+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "not24get-me-update",
+        "evidence_status": "first_party",
+        "follow_up": "AI 搜索在书签场景中的具体检索方式",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:c903317e0a658033",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "not24get.me",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "书签工具新增页面存档、死链检查和 AI 搜索，属功能更新，但无使用细节与反馈，增量有限。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Andrei Petrov 为 not24get.me 增加页面存档、死链检查和 AI 搜索，解决书签失效问题，但缺少具体使用说明。",
+        "tags": [
+          "书签",
+          "AI搜索"
         ],
         "target_user": "",
         "verticals": []
@@ -14959,6 +15151,44 @@
           "隐私",
           "零知识证明",
           "Signal"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "1c009e74e5619c6eca3b5b76a8baf58c21693edf64d11843d3db31ebdbf8ca4a": {
+      "created_at": "2026-11-30T08:17:11.322124+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "nio-deepseek-comparison",
+        "evidence_status": "reported",
+        "follow_up": "观察蔚来是否发布可验证的AI功能或产品。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:39f9f299443a64f3",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "车企口号式表态，无AI产品细节、构建过程或用户反馈，属于营销话术。",
+        "region": "china",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "蔚来李斌称要做汽车界的DeepSeek，但未说明具体AI产品功能或落地方式，更像品牌口号。",
+        "tags": [
+          "蔚来",
+          "汽车AI"
         ],
         "target_user": "",
         "verticals": []
@@ -24443,6 +24673,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "2ddc2a8b2470606bb47ca1828b47bdaafc30d2fd3199046cc873751ba6e34426": {
+      "created_at": "2026-11-30T08:17:11.322205+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "deepseek-zhihu-answer",
+        "evidence_status": "reported",
+        "follow_up": "关注知乎是否公开AI搜索产品细节。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:d547a41faf11a362",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "行业观察类文章，讨论DeepSeek在知乎的应用，但缺乏具体产品构建细节或用户反馈数据。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "36Kr讨论DeepSeek成为知乎答案的现象，但未深入产品机制或用户使用案例。",
+        "tags": [
+          "DeepSeek",
+          "知乎"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "2deb4690cdc649acc52ed8a0825f29802ef78a1ddc74c6a82ab0fbf98116e551": {
       "created_at": "2026-11-19T07:22:20.874102+00:00",
       "model": "deepseek-flash",
@@ -30230,6 +30498,44 @@
           "独立开发者",
           "Codex",
           "时尚"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "38a9135541e36343a53aed08cbda840070f250775251952a8d35e62bcb9fe39d": {
+      "created_at": "2026-11-30T08:17:11.322314+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "nio-deepseek-comparison",
+        "evidence_status": "reported",
+        "follow_up": "关注NWM 3.0是否发布可体验版本。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:5def8039e3384324",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "车企智驾表态，提及NWM 3.0但无具体产品功能、用户反馈或构建过程，营销性质强。",
+        "region": "china",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "李斌谈蔚来智驾在算力受限下推进NWM 3.0，并称要做汽车界DeepSeek，但未展示可验证产品。",
+        "tags": [
+          "蔚来",
+          "智能驾驶"
         ],
         "target_user": "",
         "verticals": []
@@ -43325,6 +43631,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "4fe521f1a3dadb63f7aaa067c96e2cabada9f2af68c3ff9d3a90e49860de4418": {
+      "created_at": "2026-11-30T08:16:45.331533+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "dekho-ui-models-launch",
+        "evidence_status": "first_party",
+        "follow_up": "识别准确率、模型体积和接入文档",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:f048758d9764deed",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Dekho UI Models",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "面向桌面 Agent 的端侧图标识别模型，方向具体且与 Agent 落地相关，但无模型指标、Demo 或接入方式，证据不足。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Shikhar Srivastava 发布 Dekho UI Models，为桌面 Agent 提供端侧图标识别模型，解决界面元素理解问题，但缺少效果数据。",
+        "tags": [
+          "端侧模型",
+          "桌面Agent",
+          "UI识别"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "4ffa3c2ce4087f594de8ed94a7f625aebfdf5c81e6b581446c5361a152898f0f": {
       "created_at": "2026-11-28T07:45:53.180789+00:00",
       "model": "deepseek-flash",
@@ -48084,6 +48429,39 @@
       },
       "stage": "candidate_analysis"
     },
+    "57f6d8114488c127ed2646f4cbead21ec46c6a064d648cf12c1cecb3fe4c6c2d": {
+      "created_at": "2026-11-30T08:17:45.599482+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "代码审查员：Claude 没有直接'发现'天体，而是帮作者定位了轨道计算代码中的一个 bug，使后续筛选结果变得可信",
+        "evidence_status": "verified",
+        "hands_on_exercise": "30 分钟练习：找一段自己写过、但已知有 bug 的 Python 脚本（50 行以内），故意不告诉 Claude bug 在哪，只描述'输出和预期不符'，让它逐行审查。对比它找出的问题与实际 bug 是否一致，体会 LLM 在'读代码'和'算数字'上的能力边界",
+        "implementation_idea": "本质是把 LLM 当'会说话的 linter'——作者把 Python 函数和预期逻辑描述给 Claude，Claude 用其代码理解能力指出变量名混淆、公式写错等低级错误。这和让 LLM 直接算天文轨道完全不同，前者是 LLM 的强项（读代码找 bug），后者是弱项（数值计算易幻觉）",
+        "learning_points": [
+          "LLM 的'代码审查'能力：让模型读代码、找 bug，比让它从零写复杂科学计算更靠谱",
+          "RAG（检索增强生成）：这里虽未使用，但类似思路可扩展——把天文数据库文档'喂'给模型，让它帮写查询语句",
+          "Function Calling（函数调用）：LLM 不直接算轨道，而是调用你写好的专业函数，模型只负责生成参数或检查调用逻辑"
+        ],
+        "limitations_or_uncertainties": "Claude 的具体版本号未公开；轨道 bug 的具体细节和修复方式未公开；最终候选体是否被国际天文学联合会（IAU）正式编号未公开；Vera Rubin 天文台数据的具体发布批次未公开",
+        "product_name": "Claude",
+        "sources": [
+          "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/"
+        ],
+        "target_users": "有编程基础的业余天文爱好者、需要处理公开天文数据的科研辅助人员",
+        "title_zh": "业余爱好者用 Claude 排查代码 bug，辅助发现矮行星候选体",
+        "usage_flow": [
+          "从 Vera Rubin 天文台的公开数据库下载巡天图像数据",
+          "用 Python 写代码提取移动天体、拟合轨道参数",
+          "把代码贴给 Claude，让它帮忙检查逻辑错误和 bug",
+          "用修复后的代码重新跑数据，锁定一颗高置信度的矮行星候选体，再交给专业天文学家验证"
+        ],
+        "user_problem": "从海量巡天数据中筛选移动天体时，自己写的轨道拟合代码有 bug，导致结果不可靠；同时需要快速遍历大量轨道假设",
+        "what_it_is": "一篇个人博客记录：业余天文爱好者 Joshua Wolk 借助 Claude（Anthropic 的 LLM）检查轨道计算代码，从公开望远镜数据中筛选出一颗可能的矮行星"
+      },
+      "stage": "deep_analysis"
+    },
     "581137b95f06e1b235b77aec26b74126645fddf012482d894c4f418583dc19f5": {
       "created_at": "2026-09-17T04:51:26.879421+00:00",
       "model": "deepseek-flash",
@@ -49227,6 +49605,43 @@
         "tags": [
           "Datasette",
           "开源工具"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "5a0900ff54c0168fcee4a50cf735e0068905d37f1d901e701052035b8391aad3": {
+      "created_at": "2026-11-30T08:16:56.868743+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-record-token-usage",
+        "evidence_status": "reported",
+        "follow_up": "查找原始数据来源与具体指标。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:d8ba2c30c2dafa8b",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "新浪财经报道 DeepSeek 刷新纪录，但正文仅标题无实质内容，属于转载且信息量低，按规则低于 7 分。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "新浪财经报道 DeepSeek 刷新某项纪录，但正文缺失具体数据，无法判断增量价值。",
+        "tags": [
+          "DeepSeek"
         ],
         "target_user": "",
         "verticals": []
@@ -51773,6 +52188,44 @@
       },
       "stage": "deep_analysis"
     },
+    "5e34f7067124c194c7fb2c60ed7f67d6ce754d913b02b143c96a5d64f80d85c5": {
+      "created_at": "2026-11-30T08:17:11.322146+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-api-volume-record",
+        "evidence_status": "reported",
+        "follow_up": "关注调用量增长是否对应具体产品场景或新功能。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:ad569365aca195c0",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "调用量数据报道，无产品体验或构建细节，且与同批多条重复，信息增量低。",
+        "region": "china",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "搜狐报道DeepSeek全球调用量连续六周登顶，但未提供产品功能或用户案例细节。",
+        "tags": [
+          "DeepSeek",
+          "调用量"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "5e35c01fae95846eecb8bb00899a3b86ecf04bbfa5050c1b06c8bc77f0b5e6e8": {
       "created_at": "2026-08-21T01:56:51.831050+00:00",
       "model": "deepseek-v4-flash",
@@ -52818,6 +53271,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "600f824f89c2e2dc4897d1ffc6ab7ae85d62310d26cbc33347b1610c592e7a65": {
+      "created_at": "2026-11-30T08:16:45.331733+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "vercel-ai-sdk-zai-3-0-60",
+        "evidence_status": "verified",
+        "follow_up": "无",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:462787642",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "仅依赖版本号更新的补丁发布，无功能变化，对产品判断无增量。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "vercel/ai 发布 @ai-sdk/zai 3.0.60 补丁，只更新了依赖版本，没有功能变化。",
+        "tags": [
+          "SDK",
+          "版本更新"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "60239e34e3d26c6ca4e72f15893f354173dde9485495627c5e78e319dc91166f": {
       "created_at": "2026-09-18T04:42:50.213328+00:00",
       "model": "kimi-k2.6",
@@ -53768,6 +54259,44 @@
         "tags": [
           "DeepSeek",
           "定价"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "61fd264bcff27a6cef2f28db0244cfff7b6ce3bf15517631f0a06976a1df8f0f": {
+      "created_at": "2026-11-30T08:16:56.868540+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "anthropic-cryptanalysis-breakthrough-rumor",
+        "evidence_status": "early_signal",
+        "follow_up": "等待 Anthropic 官方研究博客或论文发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50691466",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "关于 Anthropic 密码学突破的传闻，评论区质疑夸大，且为 Twitter 二手转述，无一手证据，属于 early_signal 但证据弱。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "X 上流传 Anthropic 在理论密码分析上取得重大突破，HN 讨论认为可能是夸大或基于此前 Claude 发现密码弱点的研究，尚无官方确认。",
+        "tags": [
+          "Anthropic",
+          "密码学"
         ],
         "target_user": "",
         "verticals": []
@@ -55275,6 +55804,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "646a466e133045835fc7b78232ebe6075fb495b2a52f3b12fd3defe63fcbef94": {
+      "created_at": "2026-11-30T08:16:56.868794+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "china-llm-weekly-token-usage-record",
+        "evidence_status": "reported",
+        "follow_up": "核实数据来源与统计口径。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:2bed5e4eb2f4f2a0",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "每日经济新闻报道中国大模型周调用量增长与 DeepSeek 单模型 100 万亿 token 纪录，属于行业数据观察，但无产品构建增量，按规则低于 7 分。",
+        "region": "china",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "每日经济新闻称中国 AI 大模型周调用量环比增近 50%，为美国 11.9 倍，DeepSeek 单模型达 100 万亿 token 创历史新高，腾讯混元进前二。",
+        "tags": [
+          "DeepSeek",
+          "行业数据"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "6473b3ce1c58694f52a2f924cbf82f56357320baeb273773ed7dd511ea7ad318": {
       "created_at": "2026-10-31T05:38:36.894080+00:00",
       "model": "deepseek-flash",
@@ -55776,6 +56343,45 @@
         "tags": [
           "编程语言",
           "泛观点"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "65168de67c4b05d36683adf2ffdf4a5f27fb0db04b154ee32f44ad1dff418e74": {
+      "created_at": "2026-11-30T08:17:20.366073+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek_weekly_tokens_100t_2025",
+        "evidence_status": "reported",
+        "follow_up": "关注官方是否发布详细数据。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:18dc6e1557d8eea2",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道DeepSeek单周调用量突破100万亿Token，属于市场指标，但缺乏产品构建或用户案例的一手证据，对AI产品经理的迁移价值有限。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "搜狐报道DeepSeek单周调用量突破100万亿Token，刷新纪录，显示其使用规模但无产品细节。",
+        "tags": [
+          "DeepSeek",
+          "调用量",
+          "Token"
         ],
         "target_user": "",
         "verticals": []
@@ -58523,6 +59129,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "69b374e964782835ca9c00cb6af7f332f44701820427a69b034fc08bb19a4e4e": {
+      "created_at": "2026-11-30T08:16:45.331438+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "kogvio-2-0-launch",
+        "evidence_status": "first_party",
+        "follow_up": "是否有 Demo 或用户案例说明视觉副驾驶的具体使用场景",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:320ea6677061c804",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Kogvio",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 发布页，仅一句标语“系统级 AI 视觉副驾驶”，无功能细节、Demo 或用户反馈，属营销式发布，信息量不足以支撑拆解。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Harshit Kataria 发布 Kogvio 2.0，号称系统级 AI 视觉副驾驶，但页面只有一句介绍，看不出具体解决什么问题。",
+        "tags": [
+          "AI视觉",
+          "Copilot"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "69bd03b2745c2d941da3d636c702f0b3302b13806b1a89798ebcd0c7045ed45f": {
       "created_at": "2026-07-31T03:49:41.270786+00:00",
       "model": "deepseek-v4-flash",
@@ -60869,6 +61513,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "6e3f4361396cd658861fa04b2bb888c1e69bc4cab6eddf0dfcdb0ac07db5df31": {
+      "created_at": "2026-11-30T08:16:45.331717+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "simon-willison-lenny-podcast-coding-solved",
+        "evidence_status": "first_party",
+        "follow_up": "播客完整版中关于 Agent 工作流的具体案例",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:e7e8cb3d14ff0aaf",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Simon Willison 一手分享其对编码 Agent 普及后工程师角色变化的判断，观点可直接迁移到 AI 产品经理对能力边界的理解，属高价值构建者洞察。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 在 Lenny 播客中谈编码 Agent 普及一年后工程师角色变化，认为写代码在退场、判断力和权衡能力更重要，对理解 AI 产品边界有参考价值。",
+        "tags": [
+          "编码Agent",
+          "工程师角色",
+          "构建者观点"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "6e46775a8c26d69c2d2ac90bc2469cfabfea88a57959bca8f9e5a57dd561f9e7": {
       "created_at": "2026-08-13T02:46:43.252275+00:00",
       "model": "deepseek-v4-flash",
@@ -61137,6 +61820,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "6eb4577d0f7a5f3d6849bf31d00e65302640d468b5e345a6f2e2490b453c77f0": {
+      "created_at": "2026-11-30T08:16:56.868710+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "rediwm-zig-desktop",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有真实用户试用反馈。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693390",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "rediwm",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Show HN 展示 LLM 生成的 30 万行 Zig 桌面环境，评论区质疑以代码行数宣传且为重复提交，与 AI 产品构建方法关联弱。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者 oxydizer 用 LLM 生成 30 万行 Zig 代码的桌面环境 rediwm，HN 讨论其代码行数宣传方式与重复提交问题，产品本身与 AI 产品思路关系不大。",
+        "tags": [
+          "LLM生成代码",
+          "桌面环境"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "6edb4d26fd3f02a23db730dc51a338169c1623c23bac9953d2836fcf894b7330": {
       "created_at": "2026-10-25T04:39:17.016421+00:00",
       "model": "deepseek-flash",
@@ -61395,6 +62116,45 @@
           "模型选型",
           "成本",
           "行业数据"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "6f82e672f0fa8be70c2d3abcfde6a09220bc06ad92f0415116e7d8b08adc54a3": {
+      "created_at": "2026-11-30T08:17:20.366100+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek_nvidia_visit_2025",
+        "evidence_status": "reported",
+        "follow_up": "无实质后续，可忽略。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:5c221502dd236d5c",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "李开复提及黄仁勋曾登门请教DeepSeek团队，属于轶事性报道，无产品、技术或商业实质增量，对AI产品经理价值低。",
+        "region": "china",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "新浪网报道李开复称黄仁勋曾登门请教DeepSeek团队，属于行业轶事，无产品细节。",
+        "tags": [
+          "DeepSeek",
+          "黄仁勋",
+          "轶事"
         ],
         "target_user": "",
         "verticals": []
@@ -62429,6 +63189,44 @@
           "监管",
           "数据中心",
           "能源"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "716cd413d1745c53017cb064497f72006b41f21d8121a2c50ad8f165d8b97d8c": {
+      "created_at": "2026-11-30T08:17:11.322230+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-api-volume-record",
+        "evidence_status": "reported",
+        "follow_up": "关注V4.1-Flash是否有新能力发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:6a4ba5bc576aa13a",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "重复调用量数据，提及模型版本但无能力细节或产品案例，信息增量低。",
+        "region": "china",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "金融界报道DeepSeek V4.1-Flash周调用量100万亿Token，连续六周居首，但无产品功能说明。",
+        "tags": [
+          "DeepSeek",
+          "调用量"
         ],
         "target_user": "",
         "verticals": []
@@ -65976,6 +66774,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "77c3d32628bacc9ed3e738b201f4771d7e3b4d8f95d866f2baa0dba7fe272ab6": {
+      "created_at": "2026-11-30T08:17:11.322289+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-nvidia-comment",
+        "evidence_status": "reported",
+        "follow_up": "无产品层面后续。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:79b6d2bf9183e6b7",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "名人评论芯片话题，与AI产品构建无关，属于泛行业八卦。",
+        "region": "china",
+        "score": 4.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "李开复称DeepSeek指出英伟达芯片不足，黄仁勋曾登门请教，但无产品技术细节。",
+        "tags": [
+          "DeepSeek",
+          "芯片"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "77cab14bc7155078b21e6e4c3776f5509115a92e10ed939fd2bd3dec33349ff7": {
       "created_at": "2026-08-22T01:50:05.527346+00:00",
       "model": "deepseek-v4-flash",
@@ -69298,6 +70134,45 @@
         "tags": [
           "DeepSeek",
           "定价"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "7dfd578672c5b42e68022f86c1d2da36d57a11993e4facdf6d08b9e408913245": {
+      "created_at": "2026-11-30T08:17:20.366006+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek_usage_9x_2025",
+        "evidence_status": "reported",
+        "follow_up": "关注后续是否有官方数据或第三方分析验证。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:ce9891d5c323889a",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道DeepSeek周调用量是海外模型9倍，属于市场信号，但缺乏产品构建或用户反馈的一手证据，对初学者理解产品价值帮助有限。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "搜狐报道DeepSeek周调用量达海外模型9倍，显示其在中国市场的使用规模，但无产品细节。",
+        "tags": [
+          "DeepSeek",
+          "调用量",
+          "市场对比"
         ],
         "target_user": "",
         "verticals": []
@@ -73089,6 +73964,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "84ba5c96b8de1554a24861c4e9d39d75c3035fcfce3eee1fdf2c0c9d8e8036f7": {
+      "created_at": "2026-11-30T08:17:11.322082+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ai-agent-conference-2025",
+        "evidence_status": "early_signal",
+        "follow_up": "关注大会是否释放可验证的Agent产品案例或技术细节。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:8bd17b07372c4a15",
+        "intelligence_type": "early_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "会议议程预告，无产品、代码、Demo或用户反馈，属于活动宣传，对产品经理学习价值有限。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "智东西公布AI智能体大会议程，前DeepSeek多模态负责人将分享，但无具体产品内容，更像活动预告。",
+        "tags": [
+          "AI Agent",
+          "会议"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "84bfa40313a519bc5846d7d522d204b24094659c4b52d59b0c1b3e62a5c8886f": {
       "created_at": "2026-11-18T07:25:13.642344+00:00",
       "model": "deepseek-flash",
@@ -74044,6 +74957,45 @@
           "开源模型",
           "Newsletter",
           "学习资源"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "863c9fc7936bad32f984ba694d312f7299b8390613ca34ff5df9422ce6ffee59": {
+      "created_at": "2026-11-30T08:17:20.365958+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek_usage_valuation_2025",
+        "evidence_status": "reported",
+        "follow_up": "关注DeepSeek官方是否公布调用量数据及估值确认。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:a43e8f1c83d97531",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道DeepSeek调用量超9大模型之和及估值超6000亿元，属于市场信号，但缺乏产品、代码或用户反馈等一手证据，对AI产品经理的迁移价值有限，且估值信息未经官方确认。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "新浪财经报道DeepSeek周调用量超过其他9大模型之和，公司估值超6000亿元，反映其市场热度但缺乏产品细节。",
+        "tags": [
+          "DeepSeek",
+          "市场数据",
+          "估值"
         ],
         "target_user": "",
         "verticals": []
@@ -78741,6 +79693,44 @@
           "游戏",
           "浏览器",
           "WebGPU"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8d309dbb79ec737f9c21b4c777f2ce0c6a1e00fa3b754e164106e58015ef0a59": {
+      "created_at": "2026-11-30T08:16:45.331807+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "sudoku-hidden-rule",
+        "evidence_status": "reported",
+        "follow_up": "无",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50695539",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "数独解题技巧讨论，与 AI 产品、模型能力或构建实践无关。",
+        "region": "global",
+        "score": 2.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "一篇讲数独唯一性规则的博客在 HN 引发讨论，与 AI 产品无关。",
+        "tags": [
+          "数独",
+          "无关"
         ],
         "target_user": "",
         "verticals": []
@@ -86084,6 +87074,39 @@
       },
       "stage": "candidate_analysis"
     },
+    "98d654c5352ffea1efa2e05986247809dc9323fa0149bebc4101929b45b035e0": {
+      "created_at": "2026-11-30T08:18:08.662495+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "提供文本生成、代码补全等推理能力，用户通过 API 直接调用",
+        "evidence_status": "early_signal",
+        "hands_on_exercise": "对比实验：用同一个 prompt 分别调用 OpenAI/Claude 的按量计费 API 和 Wideband 的免费试用，记录 100 次调用的总成本、平均响应速度、输出质量差异，估算自己项目每月用量下哪种模式更划算",
+        "implementation_idea": "作者自比\"拨号上网时代 vs 自来水模式\"：不是转卖 Claude 等闭源 API（那样会被重度用户亏死），而是自己部署开源模型 DeepSeek V4.1 Flash，通过控制每个用户的推理速度（比如每秒处理多少 token）来平衡成本，换取固定月费的商业模式。",
+        "learning_points": [
+          "Token 计费：LLM 通常按输入+输出的字数（token）收费，长对话或高频调用会很贵",
+          "开源模型 vs 闭源 API：DeepSeek 等开源模型可以自行下载部署，不用按调用次数给上游交钱，是\"固定成本\"模式的基础",
+          "量化（Quantization）：一种压缩模型减少显存占用的技术，作者明确承诺不做量化以保证输出质量"
+        ],
+        "limitations_or_uncertainties": "目前仅支持单一模型 DeepSeek V4.1 Flash；底层托管在 Azure 上，作者承认这仍是过渡方案而非最终自建基础设施；无公开定价页，具体速度档位和月费金额未公开；社区反馈注册后直接跳转到登录页、无产品信息预览；未公开是否会有并发数、总调用次数等隐性限制",
+        "product_name": "Wideband",
+        "sources": [
+          "https://wideband.dev/app?promo=HACKERNEWS",
+          "https://github.com/ValliVeeti/"
+        ],
+        "target_users": "重度使用 LLM API 的开发者和小团队，尤其是被按 token 计费压垮、需要可预测成本的用户",
+        "title_zh": "Wideband：按速度而非 token 收费的 LLM 推理服务",
+        "usage_flow": [
+          "注册账号（目前推广期可免费试用一天，无需绑卡）",
+          "获取 API key，按文档接入自己的应用或脚本",
+          "调用 DeepSeek V4.1 Flash 模型进行推理",
+          "受限于套餐速度档位，不限制总 token 用量"
+        ],
+        "user_problem": "主流 API（如 Claude、OpenAI）按 token 收费，重度用户账单不可预测且容易飙升；订阅制产品（如 Claude Pro）只给网页聊天，不给 API 调用权限",
+        "what_it_is": "一个提供固定月费、不限 token 数量的 DeepSeek 模型 API 服务，用限速代替按量计费。"
+      },
+      "stage": "deep_analysis"
+    },
     "98f65ff80fec00b4aaa38b37c7ae18e34ed373b942f133da6fb3e2945b26c049": {
       "created_at": "2026-09-17T04:51:54.570968+00:00",
       "model": "deepseek-flash",
@@ -90194,6 +91217,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "9ff225645705ce46b19efb56339c4f9bdff0544f6452dd95cafebcd8d8c1f816": {
+      "created_at": "2026-11-30T08:17:11.322188+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gcl-invest-deepseek",
+        "evidence_status": "reported",
+        "follow_up": "无产品层面后续。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:2da44c066550b90f",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "纯融资/投资新闻，无产品、技术或用户价值信息，属于低相关噪音。",
+        "region": "china",
+        "score": 3.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "协鑫能科参投DeepSeek，属于资本层面合作，不涉及AI产品功能或用户体验。",
+        "tags": [
+          "DeepSeek",
+          "融资"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "9ff539bbc41f43700454ae472366803c5d287450dd8be113fa44cf1fa73b9311": {
       "created_at": "2026-07-29T03:52:23.674455+00:00",
       "model": "kimi-k2.6",
@@ -91793,6 +92854,45 @@
         "tags": [
           "AI同事",
           "产品趋势"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "a2bf25f3ba5364bf15c7a067b209b767a3a438addb5d793ecffb3cd559317cf2": {
+      "created_at": "2026-11-30T08:16:45.331477+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "parallel-ai-google-ads-launch",
+        "evidence_status": "first_party",
+        "follow_up": "是否公开审计逻辑、安全机制或投放效果数据",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:019d33c090378746",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Parallel AI for Google Ads",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "垂直广告投放场景的 AI 产品，问题定义清晰（审计、搭建、安全运行广告活动），但仅有标语，无工作流细节或效果证据，暂不达收录线。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Gregory Charles 发布 Parallel AI for Google Ads，帮用户审计和搭建广告活动以避免浪费预算，但页面只有一句宣传语。",
+        "tags": [
+          "广告",
+          "Agent",
+          "垂直AI"
         ],
         "target_user": "",
         "verticals": []
@@ -97308,6 +98408,44 @@
           "Vercel",
           "凭证管理",
           "Agent"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "acbaaac5d93dc1efb8a19b4d8bc85d3eaeb35067f488f712ead249449e59e794": {
+      "created_at": "2026-11-30T08:16:56.868437+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "trojmaxxing-vlm-backdoor-arxiv",
+        "evidence_status": "reported",
+        "follow_up": "观察是否有产品化模型安全检测工具出现。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50689903",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "学术论文讨论 VLM 后门攻击，属于安全研究，与产品构建无直接关系，且为 arXiv 论文，按规则低于 7 分。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "研究者提出 TrojanMaxxing 方法可一次性在 VLM 权重中植入后门，HN 讨论模型应像二进制一样被信任管理，但无产品落地。",
+        "tags": [
+          "安全",
+          "VLM"
         ],
         "target_user": "",
         "verticals": []
@@ -107083,6 +108221,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "bca0e03f256e33dccde4a33bb4b7d5e8f1cd7c7d784a040fec894b0b13f03f46": {
+      "created_at": "2026-11-30T08:17:11.322263+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-api-volume-record",
+        "evidence_status": "reported",
+        "follow_up": "关注中国模型整体生态的产品化进展。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:66f54c8b93ce9d43",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "同批重复的调用量排名报道，无产品构建或用户反馈内容。",
+        "region": "china",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "新浪财经报道DeepSeek连续六周调用量全球第一，前五中四款为中国模型，但无产品细节。",
+        "tags": [
+          "DeepSeek",
+          "调用量"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "bca47c8f644d50ecda5f31e261f66d5f99d6708a2c2a9ccd281cc1018c88fa5c": {
       "created_at": "2026-11-12T07:08:15.082217+00:00",
       "model": "deepseek-flash",
@@ -108914,6 +110090,44 @@
           "Transformer",
           "教学",
           "可视化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "c03ac9089cd64999001d3ae23efacbb5b05444844d4e7fb9ba22dbd09f21422d": {
+      "created_at": "2026-11-30T08:17:11.322170+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-api-volume-record",
+        "evidence_status": "reported",
+        "follow_up": "关注高调用量背后的典型产品场景。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:341e5848e4c2b101",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "与同批调用量报道重复，仅强调数字，无产品案例或构建经验，对初学者迁移价值低。",
+        "region": "china",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "凤凰网报道DeepSeek单周调用量突破100万亿Token，但未说明具体产品应用或用户反馈。",
+        "tags": [
+          "DeepSeek",
+          "调用量"
         ],
         "target_user": "",
         "verticals": []
@@ -112682,6 +113896,44 @@
         "summary_zh": "Hammerspoon 2 用 JavaScript 重写并发布 Beta，是 macOS 自动化工具更新，与 AI 无关。",
         "tags": [
           "开发者工具"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "c770cc89f46542dc09c9dd6cd15703336115a4eca5ce3122be48fd7e3fcbae41": {
+      "created_at": "2026-11-30T08:16:56.868581+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "llamasoft-ios-port",
+        "evidence_status": "first_party",
+        "follow_up": "无。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693631",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "复古游戏移植 iOS 的技术博客，与 AI 产品无关，属于旧闻/弱相关。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "开发者 gingerbeardman 获 Jeff Minter 许可将 Llamasoft 老游戏移植到 iOS，HN 讨论怀旧游戏保存，但与 AI 无关。",
+        "tags": [
+          "游戏",
+          "iOS"
         ],
         "target_user": "",
         "verticals": []
@@ -121518,6 +122770,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "d80b4dc57edad2a281365481013397622c247d1ad540544c6a51a632a121a07c": {
+      "created_at": "2026-11-30T08:16:56.868366+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "self-hosted-dev-factory-kudmitry",
+        "evidence_status": "first_party",
+        "follow_up": "关注作者是否公开代码与真实使用数据。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693617",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Self-hosted software development factory",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者分享自托管 AI 开发工厂的实践，但评论区质疑其增量有限，缺乏可验证用户反馈，属于有明确可迁移增量但证据偏弱。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "开发者 kudmitry 写文介绍自建 AI 软件开发工厂，用 markdown 定义 agent 任务与沙箱，解决多 agent 协作编排问题，但 HN 评论认为不如直接用 Claude Code。",
+        "tags": [
+          "Agent",
+          "开发工具"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "d835bd251979b6f156be21ba00b5f10af6b1af9a042b1d5245b4c5f277503693": {
       "created_at": "2026-08-10T02:34:06.038207+00:00",
       "model": "deepseek-v4-flash",
@@ -125882,6 +127172,44 @@
           "开发者工具",
           "开源",
           "构建者实践"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e00a4e6a994262b3ab40e2efcda2fd5ae93421762ec981aeef03e9e1393615dc": {
+      "created_at": "2026-11-30T08:16:56.868287+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "cloudflare-pq-encryption-adoption",
+        "evidence_status": "reported",
+        "follow_up": "观察是否有 AI 产品将后量子加密纳入默认配置。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693569",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "后量子加密采用率数据与讨论，与 AI 产品构建无直接关系，评论区多为猜测，无产品增量。",
+        "region": "global",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Cloudflare 雷达显示仅 28.7% 站点支持后量子加密，HN 讨论采用率低的原因，但无 AI 产品实践价值。",
+        "tags": [
+          "安全",
+          "加密"
         ],
         "target_user": "",
         "verticals": []
@@ -140411,6 +141739,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "f87e88461e7f8c6918c56ebbea45c43f340491e10533250817e4a5eab4b97db3": {
+      "created_at": "2026-11-30T08:16:45.331549+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "adject-3-0-launch",
+        "evidence_status": "first_party",
+        "follow_up": "Agent 在 listing 生成中的具体步骤和人工介入点",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:7e600a504cd266f5",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Adject",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "电商商品数据、listing 和视觉的 AI Agent，场景明确，但仅有标语，无流程拆解或客户证据。",
+        "region": "global",
+        "score": 6.4,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Saljug Mahmudlu 发布 Adject 3.0，用 AI Agent 处理商品数据、listing 和图片，服务电商运营，但页面只有一句介绍。",
+        "tags": [
+          "电商",
+          "Agent",
+          "商品数据"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "f88cac88bc13edac2fe2d906ca9367198038a60022c0a81cfb2043372a8c536d": {
       "created_at": "2026-10-06T06:19:21.900696+00:00",
       "model": "deepseek-flash",
@@ -142637,6 +144004,43 @@
           "n8n",
           "重复",
           "beta"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "fbb6058a82de9a97253a96b82c4e9957fbe530e2348a5d80560fc9204757f94d": {
+      "created_at": "2026-11-30T08:16:56.868500+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "banned-from-google-site",
+        "evidence_status": "reported",
+        "follow_up": "无。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50693315",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "关于被 Google 封禁的吐槽与讨论，与 AI 产品构建无关，属于平台政策噪音。",
+        "region": "global",
+        "score": 4.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "开发者创建 bannedfromgoogle.com 收集被 Google 封号案例，HN 讨论平台申诉机制差，但与 AI 产品无直接关系。",
+        "tags": [
+          "平台政策"
         ],
         "target_user": "",
         "verticals": []
