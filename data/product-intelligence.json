@@ -1,7 +1,526 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T08:18:08.682140+00:00",
+  "updated_at": "2026-12-01T16:03:25.591714+00:00",
   "products": [
+    {
+      "product_id": "product-11e5d5ce2a4a9b6d",
+      "product_name": "GitHub Copilot code review",
+      "builder_name": "Timothée Defoin",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "使用 GitHub Copilot 的开发者，需要 AI 辅助代码审查",
+      "user_problem": "单一 AI 审查容易漏掉 bug（漏报）或报太多无关问题（误报/噪音），开发者不敢完全信任 AI 审查结果",
+      "what_it_is": "GitHub Copilot 的代码审查功能，用多个独立 AI 审查员协同检查代码，减少漏报和误报",
+      "ai_role": "AI 充当多个独立审查员（Agent），各自独立分析代码并输出结果，再由系统整合",
+      "implementation_idea": "核心思路是「多 Agent 投票+去重」：不依赖单一 AI 的判断，而是让多个 AI 独立审查，然后交叉验证——如果多个 AI 都指出同一问题，可信度更高；如果只有个别 AI 提到，可能是误报。类似让多个评审人分别审代码，再开会统一结论。",
+      "hands_on_exercise": "30 分钟练习：找一段自己写过的 50-100 行代码，用两个不同的 AI（如 GPT-4 和 Claude）分别 prompt「请审查这段代码的潜在 bug」，对比两者的结果——哪些都发现了？哪些只一方提到？体会「多 Agent」如何减少盲区",
+      "limitations_or_uncertainties": "未公开：具体用了几个 Agent、Agent 之间是否有差异化设计（如分别专注安全/性能/逻辑）、聚合算法的具体规则、是否支持自定义审查规则",
+      "region": "global",
+      "score": 7.8,
+      "summary": "GitHub 说明 Copilot 代码审查怎么用多个独立 AI 审查员一起找 bug，减少漏报和误报，帮开发者更放心地把代码审查交给 AI。",
+      "title": "更多 Agent，更少盲区：GitHub Copilot 代码审查内部机制",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "sources": [
+        {
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "source_type": "rss",
+          "published_at": "2026-11-30T17:30:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "github-copilot-code-review-multi-agent",
+          "date": "2026-12-02",
+          "title": "更多 Agent，更少盲区：GitHub Copilot 代码审查内部机制",
+          "summary": "GitHub 说明 Copilot 代码审查怎么用多个独立 AI 审查员一起找 bug，减少漏报和误报，帮开发者更放心地把代码审查交给 AI。",
+          "score": 7.8,
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+        }
+      ],
+      "usage_flow": [
+        "开发者提交代码后触发 Copilot 代码审查",
+        "多个独立 AI 审查员分别从不同角度分析同一段代码",
+        "系统汇总各审查员的发现，过滤重复和噪音",
+        "开发者收到聚合后的审查意见，决定是否修改"
+      ],
+      "learning_points": [
+        "Agent：这里指能独立完成特定任务的 AI 程序，一个 Agent 就是一个「AI 审查员」，有自己的分析视角",
+        "漏报 vs 误报：漏报是「该发现的 bug 没发现」，误报是「没问题却报了问题」，两者往往此消彼长",
+        "集成学习思想：多个弱判断组合成强判断，是 AI 系统设计的常用技巧"
+      ],
+      "verticals": [],
+      "tags": [
+        "Code Review",
+        "Agent",
+        "GitHub Copilot"
+      ]
+    },
+    {
+      "product_id": "product-8392959214a27f32",
+      "product_name": "Clairic",
+      "builder_name": "reddmachine",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Cloudflare 把 Clairic 文档抽取模型开源为开放权重，让开发者能在本地做文档版面识别和字段抽取；值得看的是评论区给出了可复现的 OCR 组合管线，以及用户对其效果弱于竞品的实测反馈。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Cloudflare 把 Clairic 文档抽取模型开源为开放权重，让开发者能在本地做文档版面识别和字段抽取；值得看的是评论区给出了可复现的 OCR 组合管线，以及用户对其效果弱于竞品的实测反馈。",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "sources": [
+        {
+          "url": "https://blog.cloudflare.com/open-clairic/",
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "source_type": "hackernews",
+          "published_at": "2026-12-01T03:08:58+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "cloudflare-clairic-open-weight-release",
+          "date": "2026-12-02",
+          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+          "summary": "Cloudflare 把 Clairic 文档抽取模型开源为开放权重，让开发者能在本地做文档版面识别和字段抽取；值得看的是评论区给出了可复现的 OCR 组合管线，以及用户对其效果弱于竞品的实测反馈。",
+          "score": 7.8,
+          "url": "https://blog.cloudflare.com/open-clairic/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "文档抽取",
+        "OCR",
+        "开源模型"
+      ]
+    },
+    {
+      "product_id": "product-64ac22cae05ec597",
+      "product_name": "Week Progress",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "Claude Code 订阅用户，尤其是配额按周重置、想控制使用节奏的人",
+      "user_problem": "Claude Code 显示配额用掉 72%，但用户不知道这对应一周里的哪个时间点——是才周一就用掉大半，还是已经周五了本来就该用完，缺乏直观对比。",
+      "what_it_is": "一个网页小工具，把「本周已过去百分之几」和「Claude Code 额度已用百分之几」并排显示，让用户一眼判断自己消耗 AI 配额的速度是快还是慢。",
+      "ai_role": "AI 不直接参与这个工具的运行；这个工具是「用 AI 辅助开发」的产物——作者用 Claude Code 写代码，解决自己的实际痛点，属于 AI 作为编程助手的使用案例。",
+      "implementation_idea": "核心就是两个百分比做减法：一个是从周三 11:00 到下周三 11:00 的时间进度，另一个是用户手动去看的 Claude Code 配额数字。工具本身只做时间计算和可视化，不配 API、不自动读配额。",
+      "hands_on_exercise": "用任何 AI 编程工具（如 Claude Code、Cursor、GitHub Copilot），给自己做一个「本月预算进度」小网页：输入你的月预算是多少、已花多少，再显示「本月已过百分之几」，让两个数字并排对比。30 分钟写代码，30 分钟调试和美化。",
+      "limitations_or_uncertainties": "未公开具体技术栈；未公开是否有其他用户在使用；未公开是否开源；Claude Code 配额数字需要用户手动查看、工具无法自动读取。",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Simon Willison 做了个 Week Progress 小工具，把 Claude Code 的配额百分比和一周时间进度放在一起对比，帮自己判断额度用得是不是太快；值得看的是它展示了如何从个人痛点出发做一个极简 AI 辅助工具。",
+      "title": "Week Progress：把 Claude Code 配额和一周进度放一起对比的小工具",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+          "title": "Week Progress",
+          "source_type": "rss",
+          "published_at": "2026-11-30T19:57:27+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "simonwillison-week-progress-tool",
+          "date": "2026-12-02",
+          "title": "Week Progress：把 Claude Code 配额和一周进度放一起对比的小工具",
+          "summary": "Simon Willison 做了个 Week Progress 小工具，把 Claude Code 的配额百分比和一周时间进度放在一起对比，帮自己判断额度用得是不是太快；值得看的是它展示了如何从个人痛点出发做一个极简 AI 辅助工具。",
+          "score": 7.6,
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+        }
+      ],
+      "usage_flow": [
+        "打开工具网页，自动显示当前时间距离下周三 11:00 还剩多少",
+        "查看顶部进度条：蓝色渐变条显示「本周已过百分比」",
+        "对照自己 Claude Code 里显示的「配额已用百分比」",
+        "若配额百分比 > 时间百分比，说明用得太快，需要省着用"
+      ],
+      "learning_points": [
+        "API 配额（quota）：云服务商限制你一段时间内能调用多少次 AI，用百分比显示时容易让人失去时间感",
+        "个人工具（side project）：不需要做大做全，解决一个极具体的小痛点就有价值",
+        "AI 辅助编程：用 Claude Code 这类工具写代码时，开发者自己提需求、验证结果，AI 负责生成和修改代码"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI工具",
+        "个人产品",
+        "Claude Code"
+      ]
+    },
+    {
+      "product_id": "product-4913629fb2fb5dc5",
+      "product_name": "Draftmux",
+      "builder_name": "rane",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "开发者 rane 做了 Draftmux，一个给 coding agent 写出的文本做润色的图形界面，让用户不用反复改 prompt 就能修整 AI 生成的文档；值得看的是它把“AI 生成后的人工精修”单独做成产品，评论区也在争论这个需求是否成立。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "开发者 rane 做了 Draftmux，一个给 coding agent 写出的文本做润色的图形界面，让用户不用反复改 prompt 就能修整 AI 生成的文档；值得看的是它把“AI 生成后的人工精修”单独做成产品，评论区也在争论这个需求是否成立。",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "sources": [
+        {
+          "url": "https://draftmux.raine.dev/",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "source_type": "hackernews",
+          "published_at": "2026-12-01T11:29:50+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "draftmux-showhn-launch",
+          "date": "2026-12-02",
+          "title": "Show HN: A GUI for polishing the text your coding agent writes",
+          "summary": "开发者 rane 做了 Draftmux，一个给 coding agent 写出的文本做润色的图形界面，让用户不用反复改 prompt 就能修整 AI 生成的文档；值得看的是它把“AI 生成后的人工精修”单独做成产品，评论区也在争论这个需求是否成立。",
+          "score": 7.6,
+          "url": "https://draftmux.raine.dev/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "开发者工具",
+        "文本润色"
+      ]
+    },
+    {
+      "product_id": "product-2f7a0ff4b1d6b467",
+      "product_name": "Claude Code",
+      "builder_name": "claude-code-publisher[bot]",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 7,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "有 Claude 订阅的开发者，需要在终端或 VS Code 里用 AI 辅助写代码、跑项目的人",
+      "user_problem": "以前 Claude Code 只能用它内置的工具，开发者想把自家 API、数据库、监控等外部服务接进来，得自己写复杂集成；现在第三方服务只要提供 MCP 服务器，就能像原生功能一样用",
+      "what_it_is": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
+      "ai_role": "Claude 作为编码 Agent，理解用户意图后，自动调用合适的 MCP 技能执行操作（如查数据库、调 API），并把结果带回对话继续推理",
+      "implementation_idea": "MCP（Model Context Protocol，模型上下文协议）是 Anthropic 推的开放标准，相当于给 AI 工具定了「USB-C 接口」。第三方服务按 MCP 标准暴露功能，Claude Code 作为客户端去连，把对方的能力翻译成用户看得懂的斜杠命令。这次更新就是把这个连接器从实验状态推进到 Beta，让用户可用了",
+      "hands_on_exercise": "30 分钟练习：① 安装 Claude Code CLI 并登录；② 找一个开源 MCP 服务器（如官方示例的 filesystem 或 sqlite）；③ 按 MCP 文档启动服务器，在 Claude Code 的 `/` 菜单里看到它；④ 尝试用该技能查一个本地文件或数据库，观察 AI 如何调用外部工具并返回结果",
+      "limitations_or_uncertainties": "MCP 技能功能标记为 beta，稳定性未承诺；PreSkillShellCommand 钩子的具体配置语法和权限粒度未在 release note 中详述；需要用户自行寻找或搭建 MCP 服务器，官方未提供统一市场或目录",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
+      "title": "anthropics/claude-code released v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+          "title": "anthropics/claude-code released v2.1.319",
+          "source_type": "github",
+          "published_at": "2026-11-06T17:04:01+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+          "title": "anthropics/claude-code released v2.1.321",
+          "source_type": "github",
+          "published_at": "2026-11-09T19:22:30+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+          "title": "anthropics/claude-code released v2.1.323",
+          "source_type": "github",
+          "published_at": "2026-11-12T22:12:13+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+          "title": "anthropics/claude-code released v2.1.330",
+          "source_type": "github",
+          "published_at": "2026-11-20T22:32:56+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "title": "anthropics/claude-code released v2.1.331",
+          "source_type": "github",
+          "published_at": "2026-11-23T21:34:41+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+          "title": "anthropics/claude-code released v2.1.332",
+          "source_type": "github",
+          "published_at": "2026-11-25T01:32:14+00:00"
+        },
+        {
+          "url": "https://code.claude.com/",
+          "title": "Claude Code by Anthropic | AI coding agent and assistant",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://code.claude.com/docs/en/quickstart",
+          "title": "Quickstart - Claude Code Docs",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "title": "anthropics/claude-code released v2.1.333",
+          "source_type": "github",
+          "published_at": "2026-11-30T22:30:49+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-code-v2.1.319",
+          "date": "2026-11-07",
+          "title": "anthropics/claude-code released v2.1.319",
+          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
+        },
+        {
+          "update_id": "claude-code-v2.1.321",
+          "date": "2026-11-10",
+          "title": "anthropics/claude-code released v2.1.321",
+          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
+          "score": 7.8,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+        },
+        {
+          "update_id": "claude-code-v2.1.323-code-mode",
+          "date": "2026-11-13",
+          "title": "anthropics/claude-code released v2.1.323",
+          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
+          "score": 7.6,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+        },
+        {
+          "update_id": "claude-code-v2-1-330",
+          "date": "2026-11-21",
+          "title": "anthropics/claude-code released v2.1.330",
+          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+        },
+        {
+          "update_id": "anthropic-claude-code-v2.1.331",
+          "date": "2026-11-24",
+          "title": "anthropics/claude-code released v2.1.331",
+          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+        },
+        {
+          "update_id": "claude-code-v2-1-332-mcp-skills",
+          "date": "2026-11-25",
+          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
+          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+        },
+        {
+          "update_id": "claude-code-v2.1.333",
+          "date": "2026-12-02",
+          "title": "anthropics/claude-code released v2.1.333",
+          "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+        }
+      ],
+      "usage_flow": [
+        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
+        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
+        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
+        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令"
+      ],
+      "learning_points": [
+        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
+        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
+        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "MCP",
+        "开发者工具",
+        "AI 编程",
+        "模型更新",
+        "安全修复",
+        "Coding Agent",
+        "Claude Code",
+        "工具调用",
+        "企业功能",
+        "Coding",
+        "可观测性",
+        "Agent 工具",
+        "AI编程",
+        "代码审查"
+      ]
+    },
+    {
+      "product_id": "product-aa24ec79d018d260",
+      "product_name": "Browser Layer",
+      "builder_name": "Naman Rai",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Naman Rai 发布 Browser Layer，一个给 AI agent 用的终端浏览器，解决 agent 在终端里浏览网页的问题，值得看是因为它展示了 agent 工具链的一个具体产品切口。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Naman Rai 发布 Browser Layer，一个给 AI agent 用的终端浏览器，解决 agent 在终端里浏览网页的问题，值得看是因为它展示了 agent 工具链的一个具体产品切口。",
+      "title": "Browser Layer",
+      "url": "https://www.producthunt.com/products/browser-layer",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/browser-layer",
+          "title": "Browser Layer",
+          "source_type": "rss",
+          "published_at": "2026-11-30T17:02:45+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "browser-layer-launch",
+          "date": "2026-12-02",
+          "title": "Browser Layer",
+          "summary": "Naman Rai 发布 Browser Layer，一个给 AI agent 用的终端浏览器，解决 agent 在终端里浏览网页的问题，值得看是因为它展示了 agent 工具链的一个具体产品切口。",
+          "score": 7.2,
+          "url": "https://www.producthunt.com/products/browser-layer"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "浏览器",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-7e7636e2e5ccd350",
+      "product_name": "FoodMarble",
+      "builder_name": "Aisha Malik",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "FoodMarble 融资 890 万美元，用呼气检测设备加 App 和 AI 帮用户在家了解肠道对食物的反应，值得看是因为它是医疗健康垂直 AI 产品的具体案例。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "FoodMarble 融资 890 万美元，用呼气检测设备加 App 和 AI 帮用户在家了解肠道对食物的反应，值得看是因为它是医疗健康垂直 AI 产品的具体案例。",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+          "source_type": "rss",
+          "published_at": "2026-12-01T14:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "foodmarble-8-9m-gut-microbiome",
+          "date": "2026-12-02",
+          "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+          "summary": "FoodMarble 融资 890 万美元，用呼气检测设备加 App 和 AI 帮用户在家了解肠道对食物的反应，值得看是因为它是医疗健康垂直 AI 产品的具体案例。",
+          "score": 7.0,
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "医疗健康",
+        "硬件",
+        "肠道微生物"
+      ]
+    },
+    {
+      "product_id": "product-ffd61cdd264c657d",
+      "product_name": "DR Tulu 2",
+      "builder_name": "Hugging Face",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Hugging Face 发布开放深度研究 agent DR Tulu 2，在多种模拟环境里训练，可能让做研究类产品的人多一个可用的开源选项。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Hugging Face 发布开放深度研究 agent DR Tulu 2，在多种模拟环境里训练，可能让做研究类产品的人多一个可用的开源选项。",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "source_type": "rss",
+          "published_at": "2026-12-01T15:56:55+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "dr-tulu-2-open-deep-research-agent",
+          "date": "2026-12-02",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "summary": "Hugging Face 发布开放深度研究 agent DR Tulu 2，在多种模拟环境里训练，可能让做研究类产品的人多一个可用的开源选项。",
+          "score": 7.0,
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Deep Research",
+        "Agent",
+        "Open Source"
+      ]
+    },
     {
       "product_id": "product-8e4be0625e567356",
       "product_name": "Claude",
@@ -1513,155 +2032,6 @@
         "小模型",
         "本地部署",
         "Agent 编码"
-      ]
-    },
-    {
-      "product_id": "product-2f7a0ff4b1d6b467",
-      "product_name": "Claude Code",
-      "builder_name": "claude-code-publisher[bot]",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-25",
-      "occurrence_count": 6,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "有 Claude 订阅的开发者，需要在终端或 VS Code 里用 AI 辅助写代码、跑项目的人",
-      "user_problem": "以前 Claude Code 只能用它内置的工具，开发者想把自家 API、数据库、监控等外部服务接进来，得自己写复杂集成；现在第三方服务只要提供 MCP 服务器，就能像原生功能一样用",
-      "what_it_is": "Anthropic 的终端/IDE 编码 Agent，能读代码、改文件、跑命令，这次更新让第三方服务通过 MCP 协议变成可直接调用的「技能」",
-      "ai_role": "Claude 作为编码 Agent，理解用户意图后，自动调用合适的 MCP 技能执行操作（如查数据库、调 API），并把结果带回对话继续推理",
-      "implementation_idea": "MCP（Model Context Protocol，模型上下文协议）是 Anthropic 推的开放标准，相当于给 AI 工具定了「USB-C 接口」。第三方服务按 MCP 标准暴露功能，Claude Code 作为客户端去连，把对方的能力翻译成用户看得懂的斜杠命令。这次更新就是把这个连接器从实验状态推进到 Beta，让用户可用了",
-      "hands_on_exercise": "30 分钟练习：① 安装 Claude Code CLI 并登录；② 找一个开源 MCP 服务器（如官方示例的 filesystem 或 sqlite）；③ 按 MCP 文档启动服务器，在 Claude Code 的 `/` 菜单里看到它；④ 尝试用该技能查一个本地文件或数据库，观察 AI 如何调用外部工具并返回结果",
-      "limitations_or_uncertainties": "MCP 技能功能标记为 beta，稳定性未承诺；PreSkillShellCommand 钩子的具体配置语法和权限粒度未在 release note 中详述；需要用户自行寻找或搭建 MCP 服务器，官方未提供统一市场或目录",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
-      "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "sources": [
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-          "title": "anthropics/claude-code released v2.1.319",
-          "source_type": "github",
-          "published_at": "2026-11-06T17:04:01+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
-          "title": "anthropics/claude-code released v2.1.321",
-          "source_type": "github",
-          "published_at": "2026-11-09T19:22:30+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-          "title": "anthropics/claude-code released v2.1.323",
-          "source_type": "github",
-          "published_at": "2026-11-12T22:12:13+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-          "title": "anthropics/claude-code released v2.1.330",
-          "source_type": "github",
-          "published_at": "2026-11-20T22:32:56+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-          "title": "anthropics/claude-code released v2.1.331",
-          "source_type": "github",
-          "published_at": "2026-11-23T21:34:41+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-          "title": "anthropics/claude-code released v2.1.332",
-          "source_type": "github",
-          "published_at": "2026-11-25T01:32:14+00:00"
-        },
-        {
-          "url": "https://code.claude.com/",
-          "title": "Claude Code by Anthropic | AI coding agent and assistant",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://code.claude.com/docs/en/quickstart",
-          "title": "Quickstart - Claude Code Docs",
-          "source_type": "supplemental",
-          "published_at": ""
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "claude-code-v2.1.319",
-          "date": "2026-11-07",
-          "title": "anthropics/claude-code released v2.1.319",
-          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
-        },
-        {
-          "update_id": "claude-code-v2.1.321",
-          "date": "2026-11-10",
-          "title": "anthropics/claude-code released v2.1.321",
-          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
-          "score": 7.8,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
-        },
-        {
-          "update_id": "claude-code-v2.1.323-code-mode",
-          "date": "2026-11-13",
-          "title": "anthropics/claude-code released v2.1.323",
-          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
-          "score": 7.6,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
-        },
-        {
-          "update_id": "claude-code-v2-1-330",
-          "date": "2026-11-21",
-          "title": "anthropics/claude-code released v2.1.330",
-          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "update_id": "anthropic-claude-code-v2.1.331",
-          "date": "2026-11-24",
-          "title": "anthropics/claude-code released v2.1.331",
-          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-        },
-        {
-          "update_id": "claude-code-v2-1-332-mcp-skills",
-          "date": "2026-11-25",
-          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
-          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        }
-      ],
-      "usage_flow": [
-        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
-        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
-        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
-        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令"
-      ],
-      "learning_points": [
-        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
-        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
-        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "MCP",
-        "开发者工具",
-        "AI 编程",
-        "模型更新",
-        "安全修复",
-        "Coding Agent",
-        "Claude Code",
-        "工具调用",
-        "企业功能",
-        "Coding",
-        "可观测性",
-        "Agent 工具"
       ]
     },
     {
