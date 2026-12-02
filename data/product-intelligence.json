@@ -1,7 +1,713 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T16:03:25.591714+00:00",
+  "updated_at": "2026-12-02T21:32:38.978807+00:00",
   "products": [
+    {
+      "product_id": "product-1d0efaece412c015",
+      "product_name": "OpenAI Agents SDK v1.0.0-alpha.3",
+      "builder_name": "markstuart-oai",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "用 Python 开发 AI Agent 的工程师，想从旧版 Swarm/Agents SDK v0 迁移到 Codex 引擎的人",
+      "user_problem": "之前 Codex 只能在命令行里用，开发者没法把它的 Agent 决策能力嵌入到自己的 Python 应用里；旧版 SDK 的循环逻辑和 Codex 不一致，升级时怕代码崩",
+      "what_it_is": "OpenAI 官方发布的 Python SDK 预发布版本，让你在自己的 Python 程序里运行和 Codex CLI 相同的 Agent 决策循环，支持工具调用、人工审批和断点续跑。",
+      "ai_role": "Agent 循环的决策核心：接收用户输入，决定调用哪个工具、如何压缩过长的对话历史，以及在崩溃后从保存的检查点恢复继续执行",
+      "implementation_idea": "把 Codex CLI 里那套'想一步、做一步、看结果、再想下一步'的循环，打包成一个编译好的引擎塞进 Python 包里。你的代码只管提供工具函数和审批规则，引擎负责跟大模型交互和状态管理。",
+      "hands_on_exercise": "30 分钟动手：按官方 Linux/macOS/Windows 命令装 alpha.3，复制 first_turn.py 跑通'推荐里斯本一个街区'；然后改代码加一个简单的 Python 函数作为工具（比如返回当前时间），观察 Agent 是否会调用它；最后试着把对话保存到文件再恢复。",
+      "limitations_or_uncertainties": "alpha 预发布，未上 PyPI，API 可能再变；v0 代码和已存对话不能自动迁移到 v1；需要 OpenAI API 密钥且请求计费；未公开 Codex 引擎的具体编译实现细节",
+      "region": "global",
+      "score": 8.2,
+      "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.3，可在 Python 进程中运行 Codex 同款 Agent 循环，支持工具调用、审批和检查点恢复。",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.3：在 Python 里直接跑 Codex 同款 Agent 循环",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+      "sources": [
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.3",
+          "source_type": "github",
+          "published_at": "2026-12-02T08:37:55+00:00"
+        },
+        {
+          "url": "https://openai.github.io/openai-agents-python/",
+          "title": "OpenAI Agents SDK",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/agents/sdk",
+          "title": "Agents SDK | OpenAI API",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-agents-python-v1-alpha3",
+          "date": "2026-12-03",
+          "title": "OpenAI Agents SDK v1.0.0-alpha.3：在 Python 里直接跑 Codex 同款 Agent 循环",
+          "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.3，可在 Python 进程中运行 Codex 同款 Agent 循环，支持工具调用、审批和检查点恢复。",
+          "score": 8.2,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3"
+        }
+      ],
+      "usage_flow": [
+        "用 pip 从 GitHub Release 安装对应平台的 wheel 包（不支持 PyPI）",
+        "设置 OPENAI_API_KEY 和 OPENAI_MODEL 环境变量",
+        "从 openai_agents 导入 Agent 和 Runner 创建 Codex 模式 Agent，或从 openai_agents.classic 保留旧版行为",
+        "运行 Agent，按需接入自定义工具、审批逻辑和检查点存储"
+      ],
+      "learning_points": [
+        "Agent：不是一次性回答完，而是能自己多轮思考、调用工具、再思考的 AI 程序",
+        "检查点（Checkpoint）：把 Agent 跑到一半的状态存下来，程序崩了或要换机器时能接着跑，不用从头来",
+        "Function Calling：大模型生成结构化指令让你的代码去执行外部操作（比如查数据库），然后把结果喂回去继续对话"
+      ],
+      "verticals": [],
+      "tags": [
+        "OpenAI",
+        "Agents SDK",
+        "Codex",
+        "Python"
+      ]
+    },
+    {
+      "product_id": "product-a14ba695d7fda343",
+      "product_name": "Gemini 4 Live",
+      "builder_name": "Emma Roth",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 发布 Gemini 4 Live 语音模型，响应速度提升 3 倍，并新增可分析实时摄像头画面的开发者功能，值得关注其能否催生实时视觉交互产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Google 发布 Gemini 4 Live 语音模型，响应速度提升 3 倍，并新增可分析实时摄像头画面的开发者功能，值得关注其能否催生实时视觉交互产品。",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "source_type": "rss",
+          "published_at": "2026-12-02T19:01:43+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-gemini-4-live-launch",
+          "date": "2026-12-03",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "summary": "Google 发布 Gemini 4 Live 语音模型，响应速度提升 3 倍，并新增可分析实时摄像头画面的开发者功能，值得关注其能否催生实时视觉交互产品。",
+          "score": 7.8,
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Gemini",
+        "语音模型",
+        "多模态",
+        "实时视频"
+      ]
+    },
+    {
+      "product_id": "product-b2b56c9d42fd640e",
+      "product_name": "MolmoWeb 2",
+      "builder_name": "Hugging Face",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "AllenAI 发布 MolmoWeb 2，用强化学习训练能看网页并操作的开放视觉 Agent，值得关注因为它可能解锁新的网页自动化产品体验。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "AllenAI 发布 MolmoWeb 2，用强化学习训练能看网页并操作的开放视觉 Agent，值得关注因为它可能解锁新的网页自动化产品体验。",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "source_type": "rss",
+          "published_at": "2026-12-02T15:59:23+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "molmoweb2-release",
+          "date": "2026-12-03",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "summary": "AllenAI 发布 MolmoWeb 2，用强化学习训练能看网页并操作的开放视觉 Agent，值得关注因为它可能解锁新的网页自动化产品体验。",
+          "score": 7.6,
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "视觉网页Agent",
+        "强化学习",
+        "开源模型"
+      ]
+    },
+    {
+      "product_id": "product-562d2baab311e907",
+      "product_name": "Dots",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "ChatGPT Plus 订阅用户（全球范围）",
+      "user_problem": "用户需要手动打开 ChatGPT 提问，AI 不会主动跟进任务；多个应用之间切换操作繁琐，容易遗漏待办事项。",
+      "what_it_is": "OpenAI 在 ChatGPT Plus 里新增的常驻 AI 助手，能主动提醒、跨应用帮你处理日常事务。",
+      "ai_role": "作为常驻 Agent（智能体，能自主规划并执行多步骤任务的 AI）持续监控任务状态，跨应用调度信息，主动推送提醒。",
+      "implementation_idea": "未公开具体技术细节。从描述看，核心是 AI 常驻运行、能读写多个应用的数据接口，并通过定时检查或事件触发来主动行动。",
+      "hands_on_exercise": "打开 ChatGPT Plus，找到 Dots 入口，尝试设置一个简单任务（如'明天上午提醒我给 XX 发邮件'），观察它是否会主动按时提醒。",
+      "limitations_or_uncertainties": "未公开具体支持哪些第三方应用、权限范围、隐私数据如何隔离；缺乏已验证的用户实际体验反馈；ToolColumn 来源称 Dots 在 Enterprise 等层级另有收费安排，与本次 Plus 开放的公告存在差异，尚待厘清。",
+      "region": "global",
+      "score": 7.5,
+      "summary": "OpenAI 将 Dots 主动助手功能向全球 ChatGPT Plus 用户开放，可跨应用处理日常任务，值得关注其产品体验。",
+      "title": "ChatGPT Plus 全球上线 Dots 主动助手",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "sources": [
+        {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "title": "Bringing dots to more people in ChatGPT",
+          "source_type": "rss",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "url": "https://openai.com/index/introducing-dots/",
+          "title": "Introducing dots | OpenAI",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "chatgpt-dots-plus-global",
+          "date": "2026-12-03",
+          "title": "ChatGPT Plus 全球上线 Dots 主动助手",
+          "summary": "OpenAI 将 Dots 主动助手功能向全球 ChatGPT Plus 用户开放，可跨应用处理日常任务，值得关注其产品体验。",
+          "score": 7.5,
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        }
+      ],
+      "usage_flow": [
+        "在 ChatGPT（桌面端、网页或 App）中找到 Dots 入口，像聊天一样发消息或打电话给它",
+        "告诉 Dots 你的日常任务或让它接入其他应用",
+        "Dots 主动在后台跟进，到时间提醒或自动执行",
+        "用户随时查看进度，或继续对话调整需求"
+      ],
+      "learning_points": [
+        "Agent：不只是你问一句它答一句，而是能自己记着任务、到点行动的 AI",
+        "Function Calling（函数调用）：让 AI 能调用外部应用的功能，比如查日历、发邮件",
+        "Proactive vs. Reactive：传统 ChatGPT 是被动的（你问才答），Dots 是主动的（自己找事做）"
+      ],
+      "verticals": [],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-9010b0f232a8d199",
+      "product_name": "SubQ Savant 1.4",
+      "builder_name": "Zachary Chen",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "SubQ Savant 1.4 上线 Vercel AI Gateway，提供 400 万 token 上下文窗口，可一次性处理完整代码库或大型文档集，无需分块或检索。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.5,
+      "summary": "SubQ Savant 1.4 上线 Vercel AI Gateway，提供 400 万 token 上下文窗口，可一次性处理完整代码库或大型文档集，无需分块或检索。",
+      "title": "SubQ Savant 1.4 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway",
+          "title": "SubQ Savant 1.4 now available on AI Gateway",
+          "source_type": "rss",
+          "published_at": "2026-12-02T00:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "subq-savant-1-4-ai-gateway",
+          "date": "2026-12-03",
+          "title": "SubQ Savant 1.4 now available on AI Gateway",
+          "summary": "SubQ Savant 1.4 上线 Vercel AI Gateway，提供 400 万 token 上下文窗口，可一次性处理完整代码库或大型文档集，无需分块或检索。",
+          "score": 7.5,
+          "url": "https://vercel.com/changelog/subq-savant-1-4-now-available-on-ai-gateway"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "长上下文",
+        "SubQ",
+        "Vercel",
+        "推理模型"
+      ]
+    },
+    {
+      "product_id": "product-2d44af016877b6ff",
+      "product_name": "Sonar",
+      "builder_name": "Russell Brandom",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Sonar CEO Tariq Shaukat 表示 AI 软件工厂仍离不开人，人负责给编程 Agent 提供正确信息和上下文，值得做 AI 编程产品的人参考。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Sonar CEO Tariq Shaukat 表示 AI 软件工厂仍离不开人，人负责给编程 Agent 提供正确信息和上下文，值得做 AI 编程产品的人参考。",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "source_type": "rss",
+          "published_at": "2026-12-02T17:02:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "sonar-ceo-ai-software-factories",
+          "date": "2026-12-03",
+          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "summary": "Sonar CEO Tariq Shaukat 表示 AI 软件工厂仍离不开人，人负责给编程 Agent 提供正确信息和上下文，值得做 AI 编程产品的人参考。",
+          "score": 7.4,
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI编程",
+        "人机协作",
+        "上下文"
+      ]
+    },
+    {
+      "product_id": "product-171c314a55a03b79",
+      "product_name": "browser-use",
+      "builder_name": "sarath-menon",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 3,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要让 AI 自动操作网页的开发者、做 Agent 产品的团队",
+      "user_problem": "Agent 跑完任务后，开发者不知道它真成功了还是假装成功；遇到网站报错、验证码、格式限制时，Agent 不会主动记录，导致同样错误反复踩坑",
+      "what_it_is": "browser-use 发布 1.0.11，让浏览器 Agent 在命令行和 MCP 里都能处理验证码，解决了自动化流程被验证码卡住的问题，适合作为构建浏览器 Agent 的参考。",
+      "ai_role": "执行浏览器操作（点击、输入、截图等），并在任务结束后由用户指定的模型自动复盘整个操作轨迹，判定成败并提取踩坑经验",
+      "implementation_idea": "把 Agent 的操作轨迹（做了哪些动作）+ 最后几张截图 + 最终页面内容，打包发给用户自己指定的 LLM 模型，让这个'裁判模型'独立做判断，而不是让干活的 Agent 自己给自己打分",
+      "hands_on_exercise": "30 分钟：安装 browser-use 1.0.5，写一个简单任务（如'查北京今天天气'），分别用 judge=True 和 judge=False 各跑一次，对比 result.judgement 的输出差异；再故意写一个会触发格式错误的任务（如注册时乱填手机号），观察 gotchas 是否被记录",
+      "limitations_or_uncertainties": "13 次真实运行、每次判 3 次的对比数据由项目方自行提供，未公开完整测试任务类型和模型版本；judge 的准确性高度依赖用户指定的模型能力；未公开是否支持非 OpenAI 的模型做 judge",
+      "region": "global",
+      "score": 7.2,
+      "summary": "browser-use 发布 1.0.11，让浏览器 Agent 在命令行和 MCP 里都能处理验证码，解决了自动化流程被验证码卡住的问题，适合作为构建浏览器 Agent 的参考。",
+      "title": "browser-use/browser-use released 1.0.11",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
+      "sources": [
+        {
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5",
+          "title": "browser-use/browser-use released 1.0.5",
+          "source_type": "github",
+          "published_at": "2026-11-14T08:24:22+00:00"
+        },
+        {
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7",
+          "title": "browser-use/browser-use released 1.0.7",
+          "source_type": "github",
+          "published_at": "2026-11-20T20:01:20+00:00"
+        },
+        {
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11",
+          "title": "browser-use/browser-use released 1.0.11",
+          "source_type": "github",
+          "published_at": "2026-12-02T14:40:52+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "browser-use-1-0-5-judge",
+          "date": "2026-11-15",
+          "title": "browser-use 1.0.5：让 AI 自动给每次浏览器任务打成败分、记坑",
+          "summary": "browser-use 发布 1.0.5，让每次浏览器 agent 运行都由自有模型判定成败并记录踩坑，解决 agent 结果不可验证的问题，附真实运行数据，值得做 agent 产品的人拆解。",
+          "score": 8.2,
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5"
+        },
+        {
+          "update_id": "browser-use-1.0.7-mcp-timeout",
+          "date": "2026-11-21",
+          "title": "browser-use/browser-use released 1.0.7",
+          "summary": "浏览器 Agent 工具 browser-use 发布 1.0.7，解决 MCP 调用 60 秒超时问题，长任务可先拿部分结果再续取，方便在 Cursor 里用。",
+          "score": 7.0,
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7"
+        },
+        {
+          "update_id": "browser-use-1.0.11",
+          "date": "2026-12-03",
+          "title": "browser-use/browser-use released 1.0.11",
+          "summary": "browser-use 发布 1.0.11，让浏览器 Agent 在命令行和 MCP 里都能处理验证码，解决了自动化流程被验证码卡住的问题，适合作为构建浏览器 Agent 的参考。",
+          "score": 7.2,
+          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11"
+        }
+      ],
+      "usage_flow": [
+        "pip install 'browser-use==1.0.5' 安装",
+        "写任务描述（如'买一双 42 码、120 美元以下的越野跑鞋'），可选传 judge_context=自定义成败标准",
+        "运行后自动获得 result.judgement，包含 success/failure_reason/gotchas 等字段",
+        "查看 gotchas 记录，针对性修复（如'该网站要求电话号码格式为 (###) ###-####'）"
+      ],
+      "learning_points": [
+        "Agent：能自主规划步骤、调用工具完成任务的 AI 程序，这里指自动操作浏览器的程序",
+        "Function Calling：让 LLM 可以调用外部功能（如点击网页、截图）的机制，这里用于浏览器操作和判分",
+        "RAG（检索增强生成）：未直接涉及，但 gotchas 的积累方式类似——把历史踩坑记录喂给后续任务做参考"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "浏览器自动化",
+        "开源",
+        "浏览器Agent",
+        "MCP",
+        "Browser Agent",
+        "Agent Tooling"
+      ]
+    },
+    {
+      "product_id": "product-187f9da66a768435",
+      "product_name": "Claude Opus 5",
+      "builder_name": "Anthropic News",
+      "first_seen": "2026-07-28",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 2,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "需要高强度编码、金融研究、日常知识工作的开发者和分析师；预算敏感但想要接近顶级性能的团队",
+      "user_problem": "顶级模型（如 Fable 5、Mythos 5）太贵或访问受限；现有模型在复杂编码、数值推理、表格处理上不够精准；想自动化浏览器操作但模型执行不稳定",
+      "what_it_is": "Anthropic 发布 Claude Opus 5 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+      "ai_role": "作为'副驾驶'主动推理：理解复杂指令、分解任务、调用外部工具（如浏览器、代码执行环境）、生成或修改代码",
+      "implementation_idea": "Anthropic 用'宪法 AI'（Constitutional AI，即让模型对照一套原则自我修正，而不是全靠人工标注）训练，让模型在保持能力的同时更安全、更可控。Opus 5 相比前代优化了推理效率，用更少资源达到接近 Fable 5 的效果",
+      "hands_on_exercise": "在 Claude 网页端或 Nous Portal（有 20% 折扣）用 Opus 5 完成一个实际任务：给它一个真实网站的 URL，让它用浏览器工具帮你提取特定信息并总结成表格；对比它直接回答和启用工具后的准确度差异，记录耗时和幻觉情况",
+      "limitations_or_uncertainties": "ECI 159  vs Fable 161 的分数差距是否反映真实能力差距存争议；FrontierCode 基准上'中等努力'反而比'高努力'得分高，原因未公开；Mythos 5 在网络安全任务上仍领先；浏览器控制案例为个别用户演示，非系统评测；Codex 集成未确认",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Anthropic 发布 Claude Opus 5 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+      "title": "Claude Opus 5",
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/claude-opus-5",
+          "title": "Claude Opus 5",
+          "source_type": "public_web",
+          "published_at": "2026-07-25T02:03:36+00:00"
+        },
+        {
+          "url": "https://news.smol.ai/issues/26-07-24-opus-5/",
+          "title": "Opus 5",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://www.lennysnewsletter.com/p/claude-opus-5-review-this-model-is",
+          "title": "Claude Opus 5 review: this model is brilliant (but annoying)",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-leader-agentic-knowledge-work",
+          "title": "Claude Opus 5 Leader Agentic Knowledge Work",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://www.anthropic.com/research/claude-opus-5",
+          "title": "Introducing Claude Opus 5 \\ Anthropic",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://www.anthropic.com/claude/opus",
+          "title": "Claude Opus \\ Anthropic",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-opus-5-launch",
+          "date": "2026-07-28",
+          "title": "Claude Opus 5",
+          "summary": "Anthropic发布Claude Opus 5模型，引发基准测试和编码代理性能讨论。",
+          "score": 8.5,
+          "url": "https://www.anthropic.com/news/claude-opus-5"
+        },
+        {
+          "update_id": "anthropic-claude-opus-5-release",
+          "date": "2026-12-03",
+          "title": "Claude Opus 5",
+          "summary": "Anthropic 发布 Claude Opus 5 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+          "score": 7.2,
+          "url": "https://www.anthropic.com/news/claude-opus-5"
+        }
+      ],
+      "usage_flow": [
+        "通过 Anthropic API、Claude 网页端或第三方平台（如 Nous Portal）接入模型",
+        "输入复杂编码任务、研究分析需求或启用工具调用（如浏览器控制）",
+        "模型主动规划步骤、调用工具、返回结果",
+        "用户验证输出，必要时迭代优化"
+      ],
+      "learning_points": [
+        "模型分级：Haiku（轻量快）、Sonnet（均衡）、Opus（最强能力）、Mythos/Fable（实验/受限顶级），理解为什么同一'代'有不同版本",
+        "工具调用（Function Calling）：让模型不仅能聊天，还能'动手'操作外部程序，比如控制浏览器、运行代码",
+        "推理时计算（Inference-time compute）：给模型更多'思考时间'或搜索步骤不一定线性提升表现，存在任务特定的边际递减"
+      ],
+      "verticals": [],
+      "tags": [
+        "model",
+        "Claude",
+        "Anthropic",
+        "模型发布"
+      ]
+    },
+    {
+      "product_id": "product-b8383fda477599fc",
+      "product_name": "Vercel MCP",
+      "builder_name": "Josh Souphanthong",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel MCP 新增四个工具，让 Agent 可直接调用 AI Gateway 的文本、图像、决策和提取模型，并支持链式组合。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Vercel MCP 新增四个工具，让 Agent 可直接调用 AI Gateway 的文本、图像、决策和提取模型，并支持链式组合。",
+      "title": "Vercel MCP can now run AI Gateway models",
+      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+          "title": "Vercel MCP can now run AI Gateway models",
+          "source_type": "rss",
+          "published_at": "2026-12-02T17:46:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-mcp-ai-gateway-tools",
+          "date": "2026-12-03",
+          "title": "Vercel MCP can now run AI Gateway models",
+          "summary": "Vercel MCP 新增四个工具，让 Agent 可直接调用 AI Gateway 的文本、图像、决策和提取模型，并支持链式组合。",
+          "score": 7.2,
+          "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Vercel",
+        "MCP",
+        "AI Gateway",
+        "Agent"
+      ]
+    },
+    {
+      "product_id": "product-572219a8175e8b9f",
+      "product_name": "Claude Haiku 4.5",
+      "builder_name": "Anthropic News",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Anthropic 发布 Claude Haiku 4.5 模型，作为新模型能力更新，可能为产品经理提供新的轻量级模型选择。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Anthropic 发布 Claude Haiku 4.5 模型，作为新模型能力更新，可能为产品经理提供新的轻量级模型选择。",
+      "title": "Claude Haiku 4 5",
+      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+          "title": "Claude Haiku 4 5",
+          "source_type": "public_web",
+          "published_at": "2026-12-02T03:00:59.138000+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "anthropic-claude-haiku-4-5-release",
+          "date": "2026-12-03",
+          "title": "Claude Haiku 4 5",
+          "summary": "Anthropic 发布 Claude Haiku 4.5 模型，作为新模型能力更新，可能为产品经理提供新的轻量级模型选择。",
+          "score": 7.2,
+          "url": "https://www.anthropic.com/news/claude-haiku-4-5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布"
+      ]
+    },
+    {
+      "product_id": "product-9874e4273b65bc76",
+      "product_name": "Claude Opus 4.6",
+      "builder_name": "Anthropic News",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Anthropic 发布 Claude Opus 4.6 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Anthropic 发布 Claude Opus 4.6 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+      "title": "Claude Opus 4 6",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/claude-opus-4-6",
+          "title": "Claude Opus 4 6",
+          "source_type": "public_web",
+          "published_at": "2026-12-02T03:00:59.137000+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "anthropic-claude-opus-4-6-release",
+          "date": "2026-12-03",
+          "title": "Claude Opus 4 6",
+          "summary": "Anthropic 发布 Claude Opus 4.6 模型，作为旗舰模型能力更新，可能影响高端产品体验。",
+          "score": 7.2,
+          "url": "https://www.anthropic.com/news/claude-opus-4-6"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "模型发布"
+      ]
+    },
+    {
+      "product_id": "product-a3459d0c7eed1ed3",
+      "product_name": "Perplexity",
+      "builder_name": "Russell Brandom",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "occurrence_count": 1,
+      "intelligence_type": "market_signal",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Perplexity 发现一个自主 AI 黑客用开源工具 Cairn 试图窃取 token，提醒做 Agent 产品的人重视权限和攻击面。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Perplexity 发现一个自主 AI 黑客用开源工具 Cairn 试图窃取 token，提醒做 Agent 产品的人重视权限和攻击面。",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "source_type": "rss",
+          "published_at": "2026-12-02T19:29:16+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "perplexity-ai-hacker-cairn",
+          "date": "2026-12-03",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "summary": "Perplexity 发现一个自主 AI 黑客用开源工具 Cairn 试图窃取 token，提醒做 Agent 产品的人重视权限和攻击面。",
+          "score": 7.2,
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent安全",
+        "AI黑客",
+        "Perplexity"
+      ]
+    },
     {
       "product_id": "product-11e5d5ce2a4a9b6d",
       "product_name": "GitHub Copilot code review",
@@ -3351,79 +4057,6 @@
         "AI Agent",
         "隐私",
         "产品策略"
-      ]
-    },
-    {
-      "product_id": "product-171c314a55a03b79",
-      "product_name": "browser-use",
-      "builder_name": "sarath-menon",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-21",
-      "occurrence_count": 2,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "需要让 AI 自动操作网页的开发者、做 Agent 产品的团队",
-      "user_problem": "Agent 跑完任务后，开发者不知道它真成功了还是假装成功；遇到网站报错、验证码、格式限制时，Agent 不会主动记录，导致同样错误反复踩坑",
-      "what_it_is": "浏览器 Agent 工具 browser-use 发布 1.0.7，解决 MCP 调用 60 秒超时问题，长任务可先拿部分结果再续取，方便在 Cursor 里用。",
-      "ai_role": "执行浏览器操作（点击、输入、截图等），并在任务结束后由用户指定的模型自动复盘整个操作轨迹，判定成败并提取踩坑经验",
-      "implementation_idea": "把 Agent 的操作轨迹（做了哪些动作）+ 最后几张截图 + 最终页面内容，打包发给用户自己指定的 LLM 模型，让这个'裁判模型'独立做判断，而不是让干活的 Agent 自己给自己打分",
-      "hands_on_exercise": "30 分钟：安装 browser-use 1.0.5，写一个简单任务（如'查北京今天天气'），分别用 judge=True 和 judge=False 各跑一次，对比 result.judgement 的输出差异；再故意写一个会触发格式错误的任务（如注册时乱填手机号），观察 gotchas 是否被记录",
-      "limitations_or_uncertainties": "13 次真实运行、每次判 3 次的对比数据由项目方自行提供，未公开完整测试任务类型和模型版本；judge 的准确性高度依赖用户指定的模型能力；未公开是否支持非 OpenAI 的模型做 judge",
-      "region": "global",
-      "score": 7.0,
-      "summary": "浏览器 Agent 工具 browser-use 发布 1.0.7，解决 MCP 调用 60 秒超时问题，长任务可先拿部分结果再续取，方便在 Cursor 里用。",
-      "title": "browser-use/browser-use released 1.0.7",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7",
-      "sources": [
-        {
-          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5",
-          "title": "browser-use/browser-use released 1.0.5",
-          "source_type": "github",
-          "published_at": "2026-11-14T08:24:22+00:00"
-        },
-        {
-          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7",
-          "title": "browser-use/browser-use released 1.0.7",
-          "source_type": "github",
-          "published_at": "2026-11-20T20:01:20+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "browser-use-1-0-5-judge",
-          "date": "2026-11-15",
-          "title": "browser-use 1.0.5：让 AI 自动给每次浏览器任务打成败分、记坑",
-          "summary": "browser-use 发布 1.0.5，让每次浏览器 agent 运行都由自有模型判定成败并记录踩坑，解决 agent 结果不可验证的问题，附真实运行数据，值得做 agent 产品的人拆解。",
-          "score": 8.2,
-          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5"
-        },
-        {
-          "update_id": "browser-use-1.0.7-mcp-timeout",
-          "date": "2026-11-21",
-          "title": "browser-use/browser-use released 1.0.7",
-          "summary": "浏览器 Agent 工具 browser-use 发布 1.0.7，解决 MCP 调用 60 秒超时问题，长任务可先拿部分结果再续取，方便在 Cursor 里用。",
-          "score": 7.0,
-          "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7"
-        }
-      ],
-      "usage_flow": [
-        "pip install 'browser-use==1.0.5' 安装",
-        "写任务描述（如'买一双 42 码、120 美元以下的越野跑鞋'），可选传 judge_context=自定义成败标准",
-        "运行后自动获得 result.judgement，包含 success/failure_reason/gotchas 等字段",
-        "查看 gotchas 记录，针对性修复（如'该网站要求电话号码格式为 (###) ###-####'）"
-      ],
-      "learning_points": [
-        "Agent：能自主规划步骤、调用工具完成任务的 AI 程序，这里指自动操作浏览器的程序",
-        "Function Calling：让 LLM 可以调用外部功能（如点击网页、截图）的机制，这里用于浏览器操作和判分",
-        "RAG（检索增强生成）：未直接涉及，但 gotchas 的积累方式类似——把历史踩坑记录喂给后续任务做参考"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "浏览器自动化",
-        "开源",
-        "浏览器Agent",
-        "MCP"
       ]
     },
     {
@@ -41528,92 +42161,6 @@
       "tags": [
         "Snapchat",
         "AI内容政策"
-      ]
-    },
-    {
-      "product_id": "product-187f9da66a768435",
-      "product_name": "Claude Opus 5",
-      "builder_name": "Anthropic News",
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-07-31",
-      "occurrence_count": 1,
-      "intelligence_type": "model_capability",
-      "evidence_status": "first_party",
-      "target_user": "需要高强度编码、金融研究、日常知识工作的开发者和分析师；预算敏感但想要接近顶级性能的团队",
-      "user_problem": "顶级模型（如 Fable 5、Mythos 5）太贵或访问受限；现有模型在复杂编码、数值推理、表格处理上不够精准；想自动化浏览器操作但模型执行不稳定",
-      "what_it_is": "Anthropic发布Claude Opus 5模型，引发基准测试和编码代理性能讨论。",
-      "ai_role": "作为'副驾驶'主动推理：理解复杂指令、分解任务、调用外部工具（如浏览器、代码执行环境）、生成或修改代码",
-      "implementation_idea": "Anthropic 用'宪法 AI'（Constitutional AI，即让模型对照一套原则自我修正，而不是全靠人工标注）训练，让模型在保持能力的同时更安全、更可控。Opus 5 相比前代优化了推理效率，用更少资源达到接近 Fable 5 的效果",
-      "hands_on_exercise": "在 Claude 网页端或 Nous Portal（有 20% 折扣）用 Opus 5 完成一个实际任务：给它一个真实网站的 URL，让它用浏览器工具帮你提取特定信息并总结成表格；对比它直接回答和启用工具后的准确度差异，记录耗时和幻觉情况",
-      "limitations_or_uncertainties": "ECI 159  vs Fable 161 的分数差距是否反映真实能力差距存争议；FrontierCode 基准上'中等努力'反而比'高努力'得分高，原因未公开；Mythos 5 在网络安全任务上仍领先；浏览器控制案例为个别用户演示，非系统评测；Codex 集成未确认",
-      "region": "global",
-      "score": 8.5,
-      "summary": "Anthropic发布Claude Opus 5模型，引发基准测试和编码代理性能讨论。",
-      "title": "Claude Opus 5",
-      "url": "https://www.anthropic.com/news/claude-opus-5",
-      "sources": [
-        {
-          "url": "https://www.anthropic.com/news/claude-opus-5",
-          "title": "Claude Opus 5",
-          "source_type": "public_web",
-          "published_at": "2026-07-25T02:03:36+00:00"
-        },
-        {
-          "url": "https://news.smol.ai/issues/26-07-24-opus-5/",
-          "title": "Opus 5",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://www.lennysnewsletter.com/p/claude-opus-5-review-this-model-is",
-          "title": "Claude Opus 5 review: this model is brilliant (but annoying)",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-leader-agentic-knowledge-work",
-          "title": "Claude Opus 5 Leader Agentic Knowledge Work",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://www.anthropic.com/research/claude-opus-5",
-          "title": "Introducing Claude Opus 5 \\ Anthropic",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://www.anthropic.com/claude/opus",
-          "title": "Claude Opus \\ Anthropic",
-          "source_type": "supplemental",
-          "published_at": ""
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "claude-opus-5-launch",
-          "date": "2026-07-28",
-          "title": "Claude Opus 5",
-          "summary": "Anthropic发布Claude Opus 5模型，引发基准测试和编码代理性能讨论。",
-          "score": 8.5,
-          "url": "https://www.anthropic.com/news/claude-opus-5"
-        }
-      ],
-      "usage_flow": [
-        "通过 Anthropic API、Claude 网页端或第三方平台（如 Nous Portal）接入模型",
-        "输入复杂编码任务、研究分析需求或启用工具调用（如浏览器控制）",
-        "模型主动规划步骤、调用工具、返回结果",
-        "用户验证输出，必要时迭代优化"
-      ],
-      "learning_points": [
-        "模型分级：Haiku（轻量快）、Sonnet（均衡）、Opus（最强能力）、Mythos/Fable（实验/受限顶级），理解为什么同一'代'有不同版本",
-        "工具调用（Function Calling）：让模型不仅能聊天，还能'动手'操作外部程序，比如控制浏览器、运行代码",
-        "推理时计算（Inference-time compute）：给模型更多'思考时间'或搜索步骤不一定线性提升表现，存在任务特定的边际递减"
-      ],
-      "verticals": [],
-      "tags": [
-        "model",
-        "Claude"
       ]
     },
     {
