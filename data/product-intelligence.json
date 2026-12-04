@@ -1,7 +1,582 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T21:32:38.978807+00:00",
+  "updated_at": "2026-12-04T01:04:29.165592+00:00",
   "products": [
+    {
+      "product_id": "product-ef8db552c5ea0e7a",
+      "product_name": "未公开（涉及多家公司的 AI 购物智能体，文中未逐一列明具体产品名）",
+      "builder_name": "Mia Sato",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "希望在购物季让 AI 自动比价、下单的消费者",
+      "user_problem": "黑色星期五促销密集、商品库存变化快，用户想省时间，让 AI 自动搜索商品、走完结账流程并完成购买",
+      "what_it_is": "The Verge 记者对多家科技公司推出的消费级 AI 购物智能体进行的一手实测报道，记录它们在真实大促场景中未能完成代购的结果",
+      "ai_role": "AI 负责浏览网页、比价、填地址、推进结账，并在获得用户批准后尝试完成最终购买",
+      "implementation_idea": "这类智能体本质是'能操作浏览器的 Agent'——Agent（智能体）就是 AI 不只回答问题，还能自己决定下一步动作，比如点击网页、填表单。它需要结合 RAG（让 AI 能查用户邮件里的历史偏好）和 Function Calling（让 AI 能调用'打开网页''点击购买'等外部工具），但实测中它们在复杂的真实电商页面上频繁卡住",
+      "hands_on_exercise": "30 分钟练习：用 Claude 或 GPT-4 的'Projects'功能，上传一份你自己的购物清单（模拟 RAG），然后尝试让它一步步写出'买某款耳机'的执行计划，观察它在哪一步会要求你补充信息——这能体会真实 Agent 需要处理多少模糊决策",
+      "limitations_or_uncertainties": "文中未公开具体测试了哪几家公司的哪几款产品；未公开失败的技术根因（是网页反爬虫、支付安全验证、还是 AI 规划错误）；未公开各产品的具体完成率数据",
+      "region": "global",
+      "score": 8.5,
+      "summary": "The Verge 记者在黑色星期五实测多家 AI 购物智能体，结果它们没能替她完成购买，暴露出自主购物在真实场景中的短板。",
+      "title": "黑色星期五实测：AI 购物智能体集体翻车",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+          "title": "My AI shopping agent failed me on Black Friday",
+          "source_type": "rss",
+          "published_at": "2026-12-03T17:42:52+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "ai-shopping-agent-black-friday-test",
+          "date": "2026-12-04",
+          "title": "黑色星期五实测：AI 购物智能体集体翻车",
+          "summary": "The Verge 记者在黑色星期五实测多家 AI 购物智能体，结果它们没能替她完成购买，暴露出自主购物在真实场景中的短板。",
+          "score": 8.5,
+          "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+        }
+      ],
+      "usage_flow": [
+        "用户向 AI 智能体提出购物需求（如想买的商品、预算）",
+        "AI 读取用户邮件或自行浏览电商网站，搜索匹配商品",
+        "AI 尝试将商品加入购物车并推进结账流程",
+        "用户收到确认请求后批准，AI 理论上应自动完成支付"
+      ],
+      "learning_points": [
+        "Agent：不只是聊天的 AI，而是能自主规划步骤、调用工具去执行任务的系统",
+        "Function Calling：让大模型能'动手'操作外部程序（如浏览器），而不是只输出文字",
+        "RAG（检索增强生成）：让 AI 先查用户的私有信息（如邮件、历史订单），再基于这些记忆来做推荐"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "购物",
+        "用户反馈"
+      ]
+    },
+    {
+      "product_id": "product-132c659977901b8a",
+      "product_name": "Pillowfort",
+      "builder_name": "Jay Peters",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "想快速做原型或完整游戏、但不太会写代码的个人开发者和小型游戏工作室",
+      "user_problem": "传统游戏开发门槛高：要学引擎、写代码、做美术，从想法到可玩原型周期长；单人或小团队资源有限，迭代慢。",
+      "what_it_is": "Google 的一个实验性网页工具，让用户用自然语言和 AI 一起从零开始做 2D/3D 游戏，做完还能直接发布。",
+      "ai_role": "AI（Gemini 4）负责把用户的文字描述转成可运行的游戏代码和资源，并在迭代中根据反馈持续修改。",
+      "implementation_idea": "本质是把 LLM 当'翻译'和'工人'：用户说人话，AI 理解后调用游戏引擎的能力生成画面和逻辑。用户不需要懂编程，只需要会描述和提修改意见。",
+      "hands_on_exercise": "打开 Pillowfort（如已开放），用 3 句话描述一个简单游戏（如'玩家控制小球躲障碍，碰到就输'），观察 AI 生成的第一版；然后故意提出 2 个修改（如'改成太空主题'、'加血条系统'），记录 AI 理解对了哪条、哪条需要重新描述，30 分钟完成并截图对比。",
+      "limitations_or_uncertainties": "未公开具体是否已全面开放注册、免费还是付费、支持导出到哪些平台、Gemini 4 的具体版本号、生成游戏的性能上限和版权归属。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Google 发布实验性 AI 游戏创作工具 Pillowfort，用 Gemini 4 让用户和 AI 一起搭建、修改并发布 2D 和 3D 游戏。",
+      "title": "Google 推出 AI 协作游戏创作实验工具 Pillowfort",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+          "source_type": "rss",
+          "published_at": "2026-12-03T18:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-pillowfort-ai-game-tool",
+          "date": "2026-12-04",
+          "title": "Google 推出 AI 协作游戏创作实验工具 Pillowfort",
+          "summary": "Google 发布实验性 AI 游戏创作工具 Pillowfort，用 Gemini 4 让用户和 AI 一起搭建、修改并发布 2D 和 3D 游戏。",
+          "score": 8.2,
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "usage_flow": [
+        "用自然语言描述游戏想法，AI 生成初始 2D/3D 游戏原型",
+        "通过对话让 AI 修改规则、美术、关卡等，反复迭代",
+        "人工测试玩法，随时调整需求",
+        "完成后直接发布游戏，让别人能玩"
+      ],
+      "learning_points": [
+        "Prompt Engineering（提示工程）：怎么把游戏想法说清楚、说具体，让 AI 生成结果更准",
+        "多模态模型：Gemini 4 能同时理解文字指令、生成代码和图像，不是只会聊天",
+        "AI 协作创作：人负责创意和决策，AI 负责执行，边界在哪、怎么验收质量"
+      ],
+      "verticals": [],
+      "tags": [
+        "Google",
+        "游戏",
+        "Gemini",
+        "AI 创作"
+      ]
+    },
+    {
+      "product_id": "product-939388d80be16909",
+      "product_name": "NightFalcon",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Intuit 与 OpenAI 合作构建 NightFalcon，用 AI 自动调查安全事件并指导修复，值得看是企业安全场景的 AI 落地案例。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Intuit 与 OpenAI 合作构建 NightFalcon，用 AI 自动调查安全事件并指导修复，值得看是企业安全场景的 AI 落地案例。",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/intuit",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "source_type": "rss",
+          "published_at": "2026-12-03T14:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "intuit-openai-nightfalcon-security",
+          "date": "2026-12-04",
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "summary": "Intuit 与 OpenAI 合作构建 NightFalcon，用 AI 自动调查安全事件并指导修复，值得看是企业安全场景的 AI 落地案例。",
+          "score": 7.8,
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "企业AI",
+        "安全",
+        "客户案例"
+      ]
+    },
+    {
+      "product_id": "product-f72e709087406552",
+      "product_name": "Vercel AI SDK",
+      "builder_name": "github-actions[bot]",
+      "first_seen": "2026-07-26",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 8,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel AI SDK 7.1.0 让开发者能统一接入 Cline、Cursor、Copilot 等编程 Agent，并新增类型化决策、实时音频和持久化 Agent 等能力，方便快速搭 AI 产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Vercel AI SDK 7.1.0 让开发者能统一接入 Cline、Cursor、Copilot 等编程 Agent，并新增类型化决策、实时音频和持久化 Agent 等能力，方便快速搭 AI 产品。",
+      "title": "vercel/ai released ai@7.1.0",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0",
+      "sources": [
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%404.0.20",
+          "title": "vercel/ai released @ai-sdk/anthropic@4.0.20",
+          "source_type": "github",
+          "published_at": "2026-07-24T17:25:31+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%403.0.102",
+          "title": "vercel/ai released @ai-sdk/anthropic@3.0.102",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%402.0.91",
+          "title": "vercel/ai released @ai-sdk/anthropic@2.0.91",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%403.1.0",
+          "title": "vercel/ai released @ai-sdk/deepgram@3.1.0",
+          "source_type": "github",
+          "published_at": "2026-08-23T01:45:50+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.272",
+          "title": "vercel/ai released ai@6.0.272",
+          "source_type": "github",
+          "published_at": "2026-08-30T08:52:49+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.85",
+          "title": "vercel/ai released ai@7.0.85",
+          "source_type": "github",
+          "published_at": "2026-08-30T08:04:57+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/openai%404.0.60",
+          "title": "vercel/ai released @ai-sdk/openai@4.0.60",
+          "source_type": "github",
+          "published_at": "2026-09-05T18:26:03+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.102",
+          "title": "vercel/ai released ai@7.0.102",
+          "source_type": "github",
+          "published_at": "2026-09-15T17:21:36+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.179",
+          "title": "vercel/ai released ai@7.0.179",
+          "source_type": "github",
+          "published_at": "2026-11-20T23:17:40+00:00"
+        },
+        {
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0",
+          "title": "vercel/ai released ai@7.1.0",
+          "source_type": "github",
+          "published_at": "2026-12-03T20:32:53+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-ai-sdk-anthropic-4.0.20-features",
+          "date": "2026-07-26",
+          "title": "vercel/ai released @ai-sdk/anthropic@4.0.20",
+          "summary": "Vercel AI SDK 的 Anthropic 包 v4.0.20 新增 Claude Opus 5 模型、安全回退和对话中工具变更支持。",
+          "score": 8.0,
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%404.0.20"
+        },
+        {
+          "update_id": "vercel-ai-deepgram-3.1.0",
+          "date": "2026-08-23",
+          "title": "vercel/ai released @ai-sdk/deepgram@3.1.0",
+          "summary": "Vercel AI SDK 更新了 Deepgram 集成，修复转录参数并调整说话人分离默认行为，开发者需注意配置变化。",
+          "score": 7.5,
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%403.1.0"
+        },
+        {
+          "update_id": "vercel-ai-release-6.0.272",
+          "date": "2026-08-31",
+          "title": "vercel/ai released ai@6.0.272",
+          "summary": "Vercel AI SDK 发布 6.0.272，修复工具调用违规时响应处理并暴露错误内容，方便开发者恢复。",
+          "score": 7.5,
+          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.272"
+        },
+        {
+          "update_id": "vercel-ai-v7.0.85",
+          "date": "2026-08-31",
+          "title": "vercel/ai released ai@7.0.85",
+          "summary": "Vercel AI SDK发布7.0.85版本，修复多项问题并新增图像生成调用功能。",
+          "score": 7.0,
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.85"
+        },
+        {
+          "update_id": "ai-sdk-openai-4.0.60",
+          "date": "2026-09-06",
+          "title": "vercel/ai released @ai-sdk/openai@4.0.60",
+          "summary": "Vercel AI SDK更新，增加GPT-6推理配置支持。",
+          "score": 7.0,
+          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/openai%404.0.60"
+        },
+        {
+          "update_id": "vercel-ai-sdk-7.0.102-realtime-webrtc",
+          "date": "2026-09-16",
+          "title": "vercel/ai released ai@7.0.102",
+          "summary": "Vercel AI SDK 加入实验性浏览器直连 WebRTC 和 OpenAI 实时语音支持，让开发者能在自己的应用里搭建可委托上下文的实时语音 Agent。",
+          "score": 7.6,
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.102"
+        },
+        {
+          "update_id": "vercel-ai-gateway-live-websocket",
+          "date": "2026-11-21",
+          "title": "vercel/ai released ai@7.0.179",
+          "summary": "Vercel AI SDK 发布补丁，让开发者能通过 Gateway 用 WebSocket 直连实时语音模型，省去自建中转服务器，做实时 AI 产品更省事。",
+          "score": 7.2,
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.179"
+        },
+        {
+          "update_id": "vercel-ai-sdk-7.1.0",
+          "date": "2026-12-04",
+          "title": "vercel/ai released ai@7.1.0",
+          "summary": "Vercel AI SDK 7.1.0 让开发者能统一接入 Cline、Cursor、Copilot 等编程 Agent，并新增类型化决策、实时音频和持久化 Agent 等能力，方便快速搭 AI 产品。",
+          "score": 7.6,
+          "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.0"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI SDK",
+        "Vercel",
+        "Anthropic",
+        "Claude Opus 5",
+        "Vercel AI SDK",
+        "Deepgram",
+        "语音识别",
+        "工具调用",
+        "Agent",
+        "Vercel AI",
+        "SDK",
+        "版本发布",
+        "GPT-6",
+        "实时语音",
+        "WebRTC",
+        "WebSocket",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-1caf90addf4f5909",
+      "product_name": "Pillsbury AI",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "律所 Pillsbury 用 OpenAI 让律师调用所内过往工作成果，同时保留法律判断，值得看是法律垂直场景的 AI 知识复用案例。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "律所 Pillsbury 用 OpenAI 让律师调用所内过往工作成果，同时保留法律判断，值得看是法律垂直场景的 AI 知识复用案例。",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/pillsbury",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "source_type": "rss",
+          "published_at": "2026-12-03T08:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "pillsbury-openai-legal-knowledge",
+          "date": "2026-12-04",
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "summary": "律所 Pillsbury 用 OpenAI 让律师调用所内过往工作成果，同时保留法律判断，值得看是法律垂直场景的 AI 知识复用案例。",
+          "score": 7.6,
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "法律AI",
+        "知识管理",
+        "客户案例"
+      ]
+    },
+    {
+      "product_id": "product-c8b05a761c8b1562",
+      "product_name": "Claude Science AI Workbench",
+      "builder_name": "Anthropic News",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Anthropic 推出 Claude Science AI Workbench，帮科研人员用 AI 处理科学工作，值得看是因为这是模型公司直接做垂直科研产品的案例。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.5,
+      "summary": "Anthropic 推出 Claude Science AI Workbench，帮科研人员用 AI 处理科学工作，值得看是因为这是模型公司直接做垂直科研产品的案例。",
+      "title": "Claude Science Ai Workbench",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+          "title": "Claude Science Ai Workbench",
+          "source_type": "public_web",
+          "published_at": "2026-12-03T23:47:46.030000+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "anthropic-claude-science-workbench",
+          "date": "2026-12-04",
+          "title": "Claude Science Ai Workbench",
+          "summary": "Anthropic 推出 Claude Science AI Workbench，帮科研人员用 AI 处理科学工作，值得看是因为这是模型公司直接做垂直科研产品的案例。",
+          "score": 7.5,
+          "url": "https://www.anthropic.com/news/claude-science-ai-workbench"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "科研AI",
+        "垂直产品",
+        "Anthropic"
+      ]
+    },
+    {
+      "product_id": "product-4d17f2709114dc5e",
+      "product_name": "Gemini API",
+      "builder_name": "Daniel Kyme",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "early_signal",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 在 Gemini API 中预览对话中途修改指令和工具的能力，让开发者能构建更动态的对话产品，值得关注其产品化用法。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Google 在 Gemini API 中预览对话中途修改指令和工具的能力，让开发者能构建更动态的对话产品，值得关注其产品化用法。",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source_type": "rss",
+          "published_at": "2026-12-03T18:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "gemini-api-mid-conversation-instructions",
+          "date": "2026-12-04",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "summary": "Google 在 Gemini API 中预览对话中途修改指令和工具的能力，让开发者能构建更动态的对话产品，值得关注其产品化用法。",
+          "score": 7.4,
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Gemini API",
+        "开发者工具",
+        "对话交互"
+      ]
+    },
+    {
+      "product_id": "product-4deaa47c684db0b7",
+      "product_name": "Octant",
+      "builder_name": "Latent.Space",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Octant 创始人 Sri Kosuri 在播客里说，LLM 可能先学会挑下一个实验、再理解细胞内部机制，这对做生物医药 AI 产品的人有思路参考。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Octant 创始人 Sri Kosuri 在播客里说，LLM 可能先学会挑下一个实验、再理解细胞内部机制，这对做生物医药 AI 产品的人有思路参考。",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "sources": [
+        {
+          "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "source_type": "rss",
+          "published_at": "2026-12-03T02:15:24+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "latentspace-octant-kosuri-scientific-method",
+          "date": "2026-12-04",
+          "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+          "summary": "Octant 创始人 Sri Kosuri 在播客里说，LLM 可能先学会挑下一个实验、再理解细胞内部机制，这对做生物医药 AI 产品的人有思路参考。",
+          "score": 7.2,
+          "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "生物医药",
+        "AI for Science",
+        "构建者访谈"
+      ]
+    },
+    {
+      "product_id": "product-3e9dde4974e41a1c",
+      "product_name": "Molmo 3",
+      "builder_name": "Hugging Face",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "AllenAI 发布开源视觉语言模型 Molmo 3，加入 3D 理解和定位能力，可能催生空间交互类 AI 产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "AllenAI 发布开源视觉语言模型 Molmo 3，加入 3D 理解和定位能力，可能催生空间交互类 AI 产品。",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "source_type": "rss",
+          "published_at": "2026-12-03T15:55:32+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "molmo3-3d-vision-language-model",
+          "date": "2026-12-04",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "summary": "AllenAI 发布开源视觉语言模型 Molmo 3，加入 3D 理解和定位能力，可能催生空间交互类 AI 产品。",
+          "score": 7.0,
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "开源模型",
+        "多模态",
+        "3D理解"
+      ]
+    },
     {
       "product_id": "product-1d0efaece412c015",
       "product_name": "OpenAI Agents SDK v1.0.0-alpha.3",
@@ -3852,163 +4427,6 @@
         "AI Agent",
         "企业安全",
         "私有网络"
-      ]
-    },
-    {
-      "product_id": "product-f72e709087406552",
-      "product_name": "Vercel AI SDK",
-      "builder_name": "github-actions[bot]",
-      "first_seen": "2026-07-26",
-      "last_seen": "2026-11-21",
-      "occurrence_count": 7,
-      "intelligence_type": "model_capability",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Vercel AI SDK 发布补丁，让开发者能通过 Gateway 用 WebSocket 直连实时语音模型，省去自建中转服务器，做实时 AI 产品更省事。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Vercel AI SDK 发布补丁，让开发者能通过 Gateway 用 WebSocket 直连实时语音模型，省去自建中转服务器，做实时 AI 产品更省事。",
-      "title": "vercel/ai released ai@7.0.179",
-      "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.179",
-      "sources": [
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%404.0.20",
-          "title": "vercel/ai released @ai-sdk/anthropic@4.0.20",
-          "source_type": "github",
-          "published_at": "2026-07-24T17:25:31+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%403.0.102",
-          "title": "vercel/ai released @ai-sdk/anthropic@3.0.102",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%402.0.91",
-          "title": "vercel/ai released @ai-sdk/anthropic@2.0.91",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%403.1.0",
-          "title": "vercel/ai released @ai-sdk/deepgram@3.1.0",
-          "source_type": "github",
-          "published_at": "2026-08-23T01:45:50+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.272",
-          "title": "vercel/ai released ai@6.0.272",
-          "source_type": "github",
-          "published_at": "2026-08-30T08:52:49+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.85",
-          "title": "vercel/ai released ai@7.0.85",
-          "source_type": "github",
-          "published_at": "2026-08-30T08:04:57+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/openai%404.0.60",
-          "title": "vercel/ai released @ai-sdk/openai@4.0.60",
-          "source_type": "github",
-          "published_at": "2026-09-05T18:26:03+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.102",
-          "title": "vercel/ai released ai@7.0.102",
-          "source_type": "github",
-          "published_at": "2026-09-15T17:21:36+00:00"
-        },
-        {
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.179",
-          "title": "vercel/ai released ai@7.0.179",
-          "source_type": "github",
-          "published_at": "2026-11-20T23:17:40+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "vercel-ai-sdk-anthropic-4.0.20-features",
-          "date": "2026-07-26",
-          "title": "vercel/ai released @ai-sdk/anthropic@4.0.20",
-          "summary": "Vercel AI SDK 的 Anthropic 包 v4.0.20 新增 Claude Opus 5 模型、安全回退和对话中工具变更支持。",
-          "score": 8.0,
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/anthropic%404.0.20"
-        },
-        {
-          "update_id": "vercel-ai-deepgram-3.1.0",
-          "date": "2026-08-23",
-          "title": "vercel/ai released @ai-sdk/deepgram@3.1.0",
-          "summary": "Vercel AI SDK 更新了 Deepgram 集成，修复转录参数并调整说话人分离默认行为，开发者需注意配置变化。",
-          "score": 7.5,
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%403.1.0"
-        },
-        {
-          "update_id": "vercel-ai-release-6.0.272",
-          "date": "2026-08-31",
-          "title": "vercel/ai released ai@6.0.272",
-          "summary": "Vercel AI SDK 发布 6.0.272，修复工具调用违规时响应处理并暴露错误内容，方便开发者恢复。",
-          "score": 7.5,
-          "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.272"
-        },
-        {
-          "update_id": "vercel-ai-v7.0.85",
-          "date": "2026-08-31",
-          "title": "vercel/ai released ai@7.0.85",
-          "summary": "Vercel AI SDK发布7.0.85版本，修复多项问题并新增图像生成调用功能。",
-          "score": 7.0,
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.85"
-        },
-        {
-          "update_id": "ai-sdk-openai-4.0.60",
-          "date": "2026-09-06",
-          "title": "vercel/ai released @ai-sdk/openai@4.0.60",
-          "summary": "Vercel AI SDK更新，增加GPT-6推理配置支持。",
-          "score": 7.0,
-          "url": "https://github.com/vercel/ai/releases/tag/%40ai-sdk/openai%404.0.60"
-        },
-        {
-          "update_id": "vercel-ai-sdk-7.0.102-realtime-webrtc",
-          "date": "2026-09-16",
-          "title": "vercel/ai released ai@7.0.102",
-          "summary": "Vercel AI SDK 加入实验性浏览器直连 WebRTC 和 OpenAI 实时语音支持，让开发者能在自己的应用里搭建可委托上下文的实时语音 Agent。",
-          "score": 7.6,
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.102"
-        },
-        {
-          "update_id": "vercel-ai-gateway-live-websocket",
-          "date": "2026-11-21",
-          "title": "vercel/ai released ai@7.0.179",
-          "summary": "Vercel AI SDK 发布补丁，让开发者能通过 Gateway 用 WebSocket 直连实时语音模型，省去自建中转服务器，做实时 AI 产品更省事。",
-          "score": 7.2,
-          "url": "https://github.com/vercel/ai/releases/tag/ai%407.0.179"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "AI SDK",
-        "Vercel",
-        "Anthropic",
-        "Claude Opus 5",
-        "Vercel AI SDK",
-        "Deepgram",
-        "语音识别",
-        "工具调用",
-        "Agent",
-        "Vercel AI",
-        "SDK",
-        "版本发布",
-        "GPT-6",
-        "实时语音",
-        "WebRTC",
-        "WebSocket"
       ]
     },
     {
