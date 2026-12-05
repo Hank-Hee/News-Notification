@@ -1645,6 +1645,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "047380b7e5ce0863c552657b2f84871423e42a5446d9f212f3843810f32ea77c": {
+      "created_at": "2026-12-05T07:42:44.857456+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-codex-rust-v0-176-0-alpha-14",
+        "evidence_status": "first_party",
+        "follow_up": "等待正式版或带变更说明的发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:469954308",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenAI Codex",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI Codex 的 alpha 版本发布，无任何变更说明，属于低信息量版本噪音，按规则扣至 3 分。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "OpenAI Codex 发布 rust-v0.176.0-alpha.14，没有说明改了什么，对产品判断没有可用信息。",
+        "tags": [
+          "AI编程",
+          "版本发布"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "047537e00e0b3d2948325b8cf9829314af42cc925bb946fc19998a73a0974c74": {
       "created_at": "2026-10-07T05:57:47.486778+00:00",
       "model": "deepseek-flash",
@@ -9756,6 +9794,45 @@
           "OpenAI",
           "基础设施",
           "存储"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "12a5f73e2f62ad19fae157c3bc18d284fb5babe76421b1cd2d44156da5e4913e": {
+      "created_at": "2026-12-05T07:42:44.858587+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "claude-code-v2-1-337",
+        "evidence_status": "first_party",
+        "follow_up": "关注插件生态和后台运行技能的实际使用反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "github:release:469465747",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude Code",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Claude Code 正式版本更新，新增插件安装、后台运行技能和 MCP 服务器 built_in 标记等功能，对 AI 编程工具有明确增量；但属于常规迭代，对产品经理的迁移价值有限，故 6.2 分。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Claude Code 更新到 v2.1.337，支持终端直接安装插件、技能后台运行和 MCP 服务器标记，解决插件扩展和长任务管理问题，值得关注 AI 编程工具的功能演进。",
+        "tags": [
+          "AI编程",
+          "插件",
+          "MCP"
         ],
         "target_user": "",
         "verticals": []
@@ -33148,6 +33225,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "3ba1bd44fe93ced42fac635e17f89694ce215a6d9d6230ca947671f16683516c": {
+      "created_at": "2026-12-05T07:42:34.275367+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-independent-evaluator-restriction",
+        "evidence_status": "reported",
+        "follow_up": "可关注后续是否有OpenAI官方回应或试点规则调整，但优先级低。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:e9aed6391cfa6fc0",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道OpenAI独立评估者试点出现抱怨，属于AI治理与安全政策动态，但缺乏产品、代码、Demo或用户反馈，对AI产品经理的构建实践直接迁移价值有限，且信息来自第三方转述，证据强度一般。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Apollo Research高管称OpenAI限制其独立评估者试点，反映AI安全评估合作中的摩擦，但无产品构建增量。",
+        "tags": [
+          "AI治理",
+          "模型评估",
+          "OpenAI"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "3badff8cadbec866efa588ea92292702c00b04b5cf4fcf9b4de0769945605511": {
       "created_at": "2026-11-01T06:00:00.935797+00:00",
       "model": "deepseek-flash",
@@ -44515,6 +44631,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "4f0525453bf492348fab05f98d10760cab6afbb65b60565a32d11e81bb379a7f": {
+      "created_at": "2026-12-05T07:42:50.477724+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "langchain-openai-release-1.8.7",
+        "evidence_status": "first_party",
+        "follow_up": "无特别后续，关注集成稳定性改进。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:469728413",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "LangChain",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "LangChain 的 OpenAI 集成包小版本修复，仅涉及流超时和代码清理，无产品层面增量。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "LangChain 发布 langchain-openai 1.8.7，修复流式等待超时问题，属于常规维护。",
+        "tags": [
+          "LangChain",
+          "OpenAI"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "4f1f573a63eace7041320bfd430e04efddd672818cbd767478a5fc90134d762f": {
       "created_at": "2026-11-10T07:15:41.744556+00:00",
       "model": "deepseek-flash",
@@ -44819,6 +44973,44 @@
           "LangChain",
           "Anthropic",
           "修复"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "4fdfc7d282c3c9ff589a5970811f6ab2a98f445e6963f07b40dfc8ee799e66d7": {
+      "created_at": "2026-12-05T07:42:50.477678+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "langchain-release-1.5.3.dev1",
+        "evidence_status": "first_party",
+        "follow_up": "关注工具搜索功能是否在正式版中带来更易用的 Agent 构建体验。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:469750533",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "LangChain",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "LangChain 开发版发布，主要是工具搜索相关的重构和修复，属于底层框架迭代，对产品经理和初学者理解产品价值有限，无新模型能力或产品体验解锁。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "LangChain 发布 1.5.3.dev1 开发版，调整工具搜索逻辑，属于框架内部优化，不直接催生新产品。",
+        "tags": [
+          "LangChain",
+          "Agent框架"
         ],
         "target_user": "",
         "verticals": []
@@ -48138,6 +48330,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "55360891684139de36bdcf0f0bd2fc7b9f641736da652852255de0f099cce2e7": {
+      "created_at": "2026-12-05T07:42:44.857395+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-codex-rust-v0-176-0-alpha-16",
+        "evidence_status": "first_party",
+        "follow_up": "等待正式版或带变更说明的发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:470070228",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenAI Codex",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI Codex 的 alpha 版本发布，无任何变更说明，属于低信息量版本噪音，按规则扣至 3 分。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "OpenAI Codex 发布 rust-v0.176.0-alpha.16，没有说明改了什么，对产品判断没有可用信息。",
+        "tags": [
+          "AI编程",
+          "版本发布"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "5543d90a0e0ce429aab0ff98e708104526019b64a8bde3239a5d08b350b8fa92": {
       "created_at": "2026-11-28T07:45:33.056500+00:00",
       "model": "deepseek-flash",
@@ -48364,6 +48594,45 @@
           "模型",
           "OpenAI",
           "网络安全"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "55a492da7b189d05184bf88c60cfc4a913abf25f306e09d566016f2df872f16b": {
+      "created_at": "2026-12-05T07:42:30.997578+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ai-video-reframe-reality",
+        "evidence_status": "reported",
+        "follow_up": "跟踪这些工具是否开放 API 与创作者实测反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:59ee6095544f6da6",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "World Labs / Higgsfield / Seedance",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "介绍 AI 视频工具用真实素材生成假机位，涉及 World Labs、Higgsfield、Seedance 等产品能力，有具体工具但偏趋势综述，缺少一手构建细节。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "The Verge 梳理 World Labs、Higgsfield、Seedance 等工具能用真实视频生成假机位画面，解决视频创作自由度问题，也带来真假难辨的新风险。",
+        "tags": [
+          "AI视频",
+          "世界模型",
+          "内容真实性"
         ],
         "target_user": "",
         "verticals": []
@@ -51687,6 +51956,45 @@
         "tags": [
           "Claude Code",
           "评论"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "5b0140b9324264f18d41c30dca69e119dfd20f6c1c40dde352eec6f4f9289301": {
+      "created_at": "2026-12-05T07:42:30.997756+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ainews-anthropic-pretraining-curve",
+        "evidence_status": "reported",
+        "follow_up": "找原始来源再判断。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:dcca7b3449b661c4",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "AINews 聚合摘要，正文仅一句调侃，无实质内容，属低信噪比聚合。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "AINews 汇总 Anthropic 与 OpenAI、MAI 一同展示预训练曲线，但正文几乎为空，无法提取可用信息。",
+        "tags": [
+          "Anthropic",
+          "预训练",
+          "聚合"
         ],
         "target_user": "",
         "verticals": []
@@ -56571,6 +56879,39 @@
         "verticals": []
       },
       "stage": "candidate_analysis"
+    },
+    "63bad971f3c1e12bb6f60b6cc8a495cbb2950e4d47cadb651ea572b34882589c": {
+      "created_at": "2026-12-05T07:43:05.808624+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "不只回答问题，还会记住用户之前的事，自己上网搜后续信息，主动推送提醒",
+        "evidence_status": "reported",
+        "hands_on_exercise": "用 ChatGPT 或 Claude 做一个简单实验：先告诉 AI '我下周三下午要面试，帮我留意那天的天气和交通'，然后观察它是否会主动提醒你。如果不会，对比需要手动问和 AI 主动提醒的差异，思考需要哪些技术才能实现'主动'",
+        "implementation_idea": "未公开。从表现看，AI 需要长期记住用户上下文、理解用户意图的优先级、自主设定搜索任务、在合适时机触发提醒。Agent（智能体）：让 AI 不只是你问一句它答一句，而是能自己拿主意、自己行动。",
+        "learning_points": [
+          "Agent：AI 从'被动回答'变成'主动办事'的关键概念，能自己规划步骤、调用工具、持续运行",
+          "Function Calling：AI 判断需要查天气、搜网页、发通知时，自己调用外部功能的机制",
+          "长期记忆：AI 要跨对话记住用户的事，才能在你没提的时候主动想起来"
+        ],
+        "limitations_or_uncertainties": "Dot 的具体技术架构未公开；'主动发现'是系统预设规则还是 AI 自主推理不清楚；该案例来自社区用户自述，非官方演示，无法确认是否普遍可用或有无人工干预；OpenAI 未说明 Dot 的主动行为边界和安全限制",
+        "product_name": "Dot (OpenAI)",
+        "sources": [
+          "https://echo.ls/dots-cwc/",
+          "https://openai.com/index/introducing-dots/"
+        ],
+        "target_users": "需要 AI 持续跟进日常事务、不想事事都自己盯着提醒的用户",
+        "title_zh": "OpenAI Dot 主动帮用户发现灭火器该换了",
+        "usage_flow": [
+          "用户拍灭火器照片，在普通 ChatGPT 对话里问是否需要更换",
+          "AI 判断该换了，用户决定处理",
+          "过了几天，AI 自己查到明天早上有免费危险物品回收活动",
+          "AI 主动发消息告诉用户时间、地点、联系电话"
+        ],
+        "user_problem": "用户拍了张灭火器照片让 ChatGPT 查是否需要更换，查完后用户忘了这事，也没人提醒他什么时候去哪处理旧灭火器",
+        "what_it_is": "OpenAI 推出的 AI 助手，能在用户不主动提问的情况下，自己去找信息并提醒用户"
+      },
+      "stage": "deep_analysis"
     },
     "63ca49c7815c3956f33ff54201aac0060b734f4cd8e3fbd60129527992dfcd94": {
       "created_at": "2026-09-16T04:48:06.498746+00:00",
@@ -63125,6 +63466,44 @@
           "AI 抓取",
           "版权",
           "Meta"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "6e6d72d46588196562eeb2566c5608fb0f601d7333df8af5cfff4f46e3fe72f9": {
+      "created_at": "2026-12-05T07:42:30.997730+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "simonwillison-november-sponsors-newsletter",
+        "evidence_status": "first_party",
+        "follow_up": "若公开预览版发布再评估内容质量。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:3b30c8abc8c2eb38",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "赞助者专属 Newsletter 的推广帖，只列标题无正文，属付费墙营销，信息增量低。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Simon Willison 发布 11 月赞助者专属 Newsletter，列出 LLM 拐点、编码 Agent 沙箱等话题，但正文需付费，只能当选题线索。",
+        "tags": [
+          "Newsletter",
+          "LLM"
         ],
         "target_user": "",
         "verticals": []
@@ -70113,6 +70492,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "7b2d7173a809cf9cc820c34761a6edd11ab57b8ed6554dd608ca77785b6c4c19": {
+      "created_at": "2026-12-05T07:42:50.477956+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "n8n-release-3.4.4",
+        "evidence_status": "first_party",
+        "follow_up": "无。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:468865684",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "n8n",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "与 stable 版本内容相同，为同一版本的不同标签发布，无额外增量。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "n8n 发布 3.4.4 版本，内容与稳定版一致，修复 AI builder 等问题。",
+        "tags": [
+          "n8n",
+          "工作流自动化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "7b406684596b13cd25b9c932432c1210934f78881e520de59ddfeecd06290a65": {
       "created_at": "2026-08-30T05:23:17.797013+00:00",
       "model": "deepseek-v4-flash",
@@ -73300,6 +73717,75 @@
         "verticals": []
       },
       "stage": "candidate_analysis"
+    },
+    "8006f5253a0832cb9666160f44da9e931813dfdd13c7e11c4de608f6befaa13d": {
+      "created_at": "2026-12-05T07:42:50.477786+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "n8n-release-v2.50.7",
+        "evidence_status": "first_party",
+        "follow_up": "关注 n8n 在 AI 工作流方面的后续功能。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:468865342",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "n8n",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "n8n 发布 v2.50.7 补丁版本，包含错误修复和少量功能（如暴露 agent 服务账户标志），属于常规迭代，对产品经理学习构建思路价值一般。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "n8n 发布 v2.50.7，修复核心错误并暴露 agent 服务账户标志，属于工作流自动化工具的常规更新。",
+        "tags": [
+          "n8n",
+          "工作流自动化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "800e7633ddf1c2d2376fa6b81beb71136b4807b71326316b801ff426ee59f94f": {
+      "created_at": "2026-12-05T07:43:20.663719+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "让代码变便宜，使小团队能承接原本需要更多人的项目（具体用哪些模型未公开）",
+        "evidence_status": "reported",
+        "hands_on_exercise": "找一个你熟悉的小任务（如做个数据报表脚本），分别记录：①纯手写预估时间 ②用 Claude/GPT 辅助写实际用时 ③按传统外包价 vs 按'你省下的时间'报价，对比两种定价思路",
+        "implementation_idea": "核心思路是'代码变便宜后，重新算一笔账'：同样预算下，AI 能替代部分人力，所以团队可以更小、项目可以更快。Ode 的做法是挑那些'AI 能明显省人天'的项目，然后按传统咨询或开发服务的模式报价，但利润结构因人力减少而改变。",
+        "learning_points": [
+          "AI 服务化：不是卖 AI 工具，而是卖'用 AI 做完的项目成果'",
+          "定价策略：代码成本下降后，服务定价可以按价值而非按人天",
+          "小团队杠杆：LLM 让少量工程师能覆盖更大项目范围"
+        ],
+        "limitations_or_uncertainties": "Ode 的具体团队规模、客户名单、项目案例、使用的具体模型、定价数字均未公开；无产品 Demo 或用户反馈验证；访谈为创始人自述，非独立验证",
+        "product_name": "Ode",
+        "sources": [
+          "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        ],
+        "target_users": "未公开（访谈聚焦 Ode 作为服务商的客户，未明确终端用户画像）",
+        "title_zh": "Anthropic 1.5亿美元押注的 AI 服务公司 Ode 内部访谈",
+        "usage_flow": [
+          "Ode 与客户沟通，判断项目是否值得接（筛选标准未详述）",
+          "小团队（具体人数未公开）用 AI 工具完成代码或系统开发",
+          "按项目价值或工作量向客户收费并交付成果"
+        ],
+        "user_problem": "企业想用 AI 做项目但不知道怎么选场景、怎么定价、怎么用小团队交付",
+        "what_it_is": "一篇播客访谈，讲 Anthropic 投资的 AI 服务公司 Ode 如何挑项目、保持小团队、给 AI 服务定价"
+      },
+      "stage": "deep_analysis"
     },
     "80314aaac2ae26b83f75e36dc84c282204740121ea27825dc196c436f3424dfe": {
       "created_at": "2026-08-29T07:04:23.766418+00:00",
@@ -79607,6 +80093,45 @@
         "what_it_is": "公安部刑侦局指导、上海市公安局自主研发的一款用AI帮老百姓识别电信诈骗的手机应用"
       },
       "stage": "deep_analysis"
+    },
+    "8a615694c6591deb534d8a7c7e232fe04a20338b04f29adade2e3907570f4b95": {
+      "created_at": "2026-12-05T07:42:50.478126+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "openai-dot-proactive-discovery",
+        "evidence_status": "reported",
+        "follow_up": "关注 Dot 产品是否正式发布及更多主动服务案例。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50768834",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenAI Dot",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "用户分享 OpenAI Dot 主动发现并提醒更换灭火器的真实案例，展示了 AI 产品主动服务的新体验，有具体使用场景和用户反馈，对产品经理理解 AI 主动性有启发，但来源为社区讨论，证据强度一般。",
+        "region": "global",
+        "score": 7.5,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "用户分享 OpenAI Dot 主动发现其灭火器需更换并提醒回收时间，展示了 AI 从被动应答转向主动服务的产品体验。",
+        "tags": [
+          "AI助手",
+          "主动服务",
+          "用户反馈"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "8a75e6e6aa8e5e0cef64796af8741ec2c0daa9bb7e934330f064dfe64f842f0f": {
       "created_at": "2026-09-20T04:53:04.057070+00:00",
@@ -88544,6 +89069,45 @@
         "tags": [
           "Claude Code",
           "更新"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "97c3834882f1a6317a73759d2f1159e7f68f72bb0bf5a2393083338d067fbccf": {
+      "created_at": "2026-12-05T07:42:44.857300+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "vercel-token-pass-amazon-ergo-1",
+        "evidence_status": "first_party",
+        "follow_up": "关注 Ergo 1.0 在编码 agent 中的实际表现和 Token Pass 用户反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:vercel.com_changelog_rss:57a96c67cacdc887",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Vercel Token Pass",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Vercel 官方更新将 Amazon Ergo 1.0 纳入 Token Pass，提供 100 万 token 上下文和工具调用，属于新模型能力接入和定价套餐变化，对做 AI 编码产品有直接参考；但本质是渠道分发更新，非产品案例，故 7.2 分。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Vercel 把 Amazon 开源权重模型 Ergo 1.0 接入 Token Pass，每月 30 美元团队套餐可获 150 美元额度，解决开发者低成本试用长上下文编码模型的问题。",
+        "tags": [
+          "AI编程",
+          "模型接入",
+          "定价"
         ],
         "target_user": "",
         "verticals": []
@@ -98916,6 +99480,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "a8bd08ab8c6588a01b09955b8e10cecf31947a2b5b15bb3fd92552e29bb14260": {
+      "created_at": "2026-12-05T07:42:30.997633+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "simonwillison-talk-python-podcast",
+        "evidence_status": "first_party",
+        "follow_up": "无。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:c973dd454d97bfb1",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Datasette",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Simon Willison 播客露面，聊 Datasette 与 Python 版本，属开发者日常，与 LLM 产品构建关联弱。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Simon Willison 做客 Talk Python 播客聊 Datasette Lite、Datasette Agent 和 Python 3.15，属于开发者工具话题，对 AI 产品经理增量有限。",
+        "tags": [
+          "Python",
+          "Datasette",
+          "播客"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "a8c6690f4ce32c1ee115ad9425518268e5918aef81e5ce593466b1d207e281bf": {
       "created_at": "2026-09-16T04:48:24.035193+00:00",
       "model": "deepseek-flash",
@@ -103219,6 +103822,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "affdddc9e0726d2385d43f3b1e1c220879011c73b2687043f139b3db83dd4b9c": {
+      "created_at": "2026-12-05T07:42:44.857107+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "artificial-analysis-v5-rebuild",
+        "evidence_status": "reported",
+        "follow_up": "关注 v5 是否公开评测方法变化及对模型选型的影响。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:b09ad2e51f556d0a",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Artificial Analysis",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 排行榜 v5 重建的访谈，属于高信噪比行业观察，但内容偏基准与评测方法，对初学者做产品直接迁移有限，且无产品功能或用户反馈增量，按规则低于 7 分。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 联合创始人讲述 AI 排行榜 v5 如何重建，值得看评测产品如何设计指标和更新节奏，但对做产品本身帮助间接。",
+        "tags": [
+          "AI评测",
+          "排行榜",
+          "行业观察"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "b009725ee54f2c526cf93a835c6e8fe12fc5f1081b657f95679731a4ccda41f2": {
       "created_at": "2026-09-15T04:54:19.986627+00:00",
       "model": "kimi-k2.6",
@@ -104048,6 +104690,44 @@
         "tags": [
           "学术",
           "社区讨论"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b14caa0364dd59ad6f0f82bb076e78386f99d5b9a9f0eb0fa18f2ad748eb4564": {
+      "created_at": "2026-12-05T07:42:30.997536+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "doordash-breach-automated-ai-tools",
+        "evidence_status": "reported",
+        "follow_up": "关注后续是否披露具体攻击手法与防御方案。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:3b5e85f4fdcf254e",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "安全事件报道，提到攻击者使用自动化 AI 工具，但无产品构建细节，属行业风险信号。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "DoorDash 披露 11 月数据泄露，称黑客用自动化 AI 工具入侵并获取用户地址与联系方式，提醒做 AI 产品要重视安全边界。",
+        "tags": [
+          "AI安全",
+          "数据泄露"
         ],
         "target_user": "",
         "verticals": []
@@ -105698,6 +106378,45 @@
       },
       "stage": "deep_analysis"
     },
+    "b3fa5ed073c91e0f4acb6d2bab68fb48aff12b96423ec6abab215a6e4b3202f9": {
+      "created_at": "2026-12-05T07:42:30.997687+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "datasette-lite-webassembly-video",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有 AI 数据查询场景结合。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:bd25c335c971292a",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Datasette Lite",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Datasette Lite 用 WebAssembly 在浏览器跑完整 Python 服务端，有可运行 Demo 和视频，但非 AI 产品，与 LLM 学习主线弱相关。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Simon Willison 发布 Datasette Lite 视频，演示用 WebAssembly 和 Pyodide 在浏览器里跑完整 Datasette，解决免服务器查数据问题，可作为轻量产品形态参考。",
+        "tags": [
+          "WebAssembly",
+          "Datasette",
+          "浏览器端"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "b3fedb36d1749e089e5ec4e6ec4f7e715541ec1ea5c2f70db009a3e0c35fdaae": {
       "created_at": "2026-08-07T03:15:20.883079+00:00",
       "model": "deepseek-v4-flash",
@@ -106692,6 +107411,44 @@
           "DeepSeek",
           "模型发布",
           "API"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b56af096425a67388f6b55375bcce0b81bbbd4334c9cfd2ed62db68abf50ed66": {
+      "created_at": "2026-12-05T07:42:44.858621+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "vercel-ai-sdk-7-1-1",
+        "evidence_status": "first_party",
+        "follow_up": "无需特别关注，等待有功能增量的版本。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "github:release:469768912",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Vercel AI SDK",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Vercel AI SDK 补丁版本，仅新增只读 settings getter 和依赖更新，属于低信息量技术维护，对产品判断帮助很小，按规则低于 5 分。",
+        "region": "global",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Vercel AI SDK 发布 7.1.1 补丁，给 ToolLoopAgent 加了只读 settings 属性并更新依赖，属于常规维护，对产品决策没有实质影响。",
+        "tags": [
+          "AI SDK",
+          "版本发布"
         ],
         "target_user": "",
         "verticals": []
@@ -110039,6 +110796,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "ba6cf600a20a0c05143487e4ab23b4f517be9e14ff6963ce1f2b2503fc4f4481": {
+      "created_at": "2026-12-05T07:42:30.997482+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "multiverse-ash-edge-physical-ai-model",
+        "evidence_status": "reported",
+        "follow_up": "补读原文，确认模型规模、基准与可运行 Demo。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:huggingface.co_blog_feed.xml:4d233fcb8e8623e4",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Ash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Hugging Face 博客标题指向边缘端物理 AI 模型 Ash，但正文为空，无法判断能力细节、Demo 或用户反馈，证据不足。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Multiverse Computing 在 Hugging Face 发布面向边缘设备的物理 AI 模型 Ash，解决机器人端侧部署问题，但正文缺失，暂时只能当线索看。",
+        "tags": [
+          "物理AI",
+          "边缘计算",
+          "机器人"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "ba9c39abd436a4e4c77df318341e2e24e462fada95af1c584fbb1f890f1d621d": {
       "created_at": "2026-08-04T03:44:34.628073+00:00",
       "model": "deepseek-v4-flash",
@@ -111914,6 +112710,45 @@
           "个人产品",
           "AI编程",
           "独立开发"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "be26dc87c7fd85783f4f5b1b2f436a8225d14c45e9b62e81337155bc95e91f89": {
+      "created_at": "2026-12-05T07:42:44.857056+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "latent-space-ode-anthropic-ai-services",
+        "evidence_status": "reported",
+        "follow_up": "关注 Ode 是否公开具体项目案例、客户反馈和定价结构。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:5057b9fc154b4542",
+        "intelligence_type": "builder_insight",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Ode",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Latent.Space 访谈 Anthropic 支持的 AI 服务公司 Ode 创始人，讨论代码变便宜后的项目选择、小团队和定价方式，属于构建者实践与商业模式一手经验，对准备做 AI 产品的人有可迁移思路；但无产品 Demo 或用户反馈，且为访谈转述，故未进 8 分档。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Ode 创始人讲述在 Anthropic 1.5 亿美元 AI 服务押注下如何挑项目、保持小团队并给服务定价，值得看它如何把 AI 能力变成可交付的生意。",
+        "tags": [
+          "AI服务",
+          "构建者访谈",
+          "商业模式"
         ],
         "target_user": "",
         "verticals": []
@@ -123915,6 +124750,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "d46a35be721f40b527799e4f4d792d4ce5e37978dc519b970a248dfc50214bf9": {
+      "created_at": "2026-12-05T07:42:30.997438+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "openai-california-government-chatgpt-enterprise",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有政府机构公开使用案例与效果数据。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:openai.com_news_rss.xml:7dd96501f27b5a89",
+        "intelligence_type": "business_policy",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "ChatGPT Enterprise",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI 官方公告，面向加州政府机构提供 ChatGPT Enterprise 免平台费、用量五折，属于定价与客户落地增量，但偏 B2G 商务政策，对个人产品构建者迁移价值有限。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "OpenAI 给加州州与地方政府机构提供免月平台费、用量五折的 ChatGPT Enterprise，解决公共部门采购成本问题，值得看的是大模型公司如何用定价打开政企市场。",
+        "tags": [
+          "ChatGPT Enterprise",
+          "政企落地",
+          "定价"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "d4724de2d4c6899cb119bfc0eba76cdf06e92926e274d409073b8bd2e755ebb3": {
       "created_at": "2026-10-28T05:39:57.646585+00:00",
       "model": "deepseek-flash",
@@ -127431,6 +128305,44 @@
         "tags": [
           "Web",
           "闲聊"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "da4590efcb2966fc9d6026a8847540bae78cfac50111cfc4e51eba960ced2efd": {
+      "created_at": "2026-12-05T07:42:44.857432+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-codex-rust-v0-176-0-alpha-15",
+        "evidence_status": "first_party",
+        "follow_up": "等待正式版或带变更说明的发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:470001436",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenAI Codex",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI Codex 的 alpha 版本发布，无任何变更说明，属于低信息量版本噪音，按规则扣至 3 分。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "OpenAI Codex 发布 rust-v0.176.0-alpha.15，没有说明改了什么，对产品判断没有可用信息。",
+        "tags": [
+          "AI编程",
+          "版本发布"
         ],
         "target_user": "",
         "verticals": []
@@ -131458,6 +132370,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "e234007d4cb50bf057a7b34878ebe78d6f3aff584bd3889f840586d180a28fad": {
+      "created_at": "2026-12-05T07:42:44.857195+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "replit-encryption-y2q-readiness",
+        "evidence_status": "first_party",
+        "follow_up": "关注 Replit 是否发布具体加密迁移文档和用户可验证的合规说明。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:blog.replit.com_feed.xml:96e42378c877ada6",
+        "intelligence_type": "business_policy",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Replit",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Replit 官方博客借 NSA 调整量子破解时间线宣传自身加密升级，属于官方安全功能更新，但内容偏营销叙事，对 AI 产品经理的产品思路增量有限，且未给出可验证的用户反馈或具体功能细节，故在 6 分档。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Replit 宣布已为量子计算破解加密的 Y2Q 时间线提前做好准备，解决用户对代码托管安全性的担忧，值得看平台如何把安全合规变成产品卖点。",
+        "tags": [
+          "安全",
+          "加密",
+          "平台更新"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "e252ef7e52b7ad21ee5ad2900913877b24291c2e9b5495fea1d455398cb1047c": {
       "created_at": "2026-09-07T04:39:29.240659+00:00",
       "model": "deepseek-v4-flash",
@@ -132304,6 +133255,45 @@
         "what_it_is": "OpenAI 官方 Python SDK 的一个新版本，新增「程序化工具调用」功能，让 AI 模型能生成 JavaScript 代码来串联多个工具完成任务"
       },
       "stage": "deep_analysis"
+    },
+    "e373c457cb6a79006c0ea9ab8d194d0915e6ba9f56e25d92174f62280eb6a69e": {
+      "created_at": "2026-12-05T07:42:32.659259+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-annualized-revenue-50b-2026q4",
+        "evidence_status": "reported",
+        "follow_up": "无需追踪，除非后续披露与产品定价或新模型发布直接相关的一手信息。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:a2d760632b5641bd",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenAI",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "纯营收传闻与计费问题，无产品、代码、Demo 或用户反馈，对 AI 产品经理和初学者无直接可迁移增量，按规则低于 7 分不收录。",
+        "region": "global",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "TechCrunch 报道 OpenAI 年化收入约 500 亿美元但季度停滞，并出现新模型计费问题；属于财务与运营传闻，对做产品没有直接帮助。",
+        "tags": [
+          "OpenAI",
+          "Revenue",
+          "Business"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "e37b1de5e29e68bd94ff2fdc77b7368d16a6279cc4f8fb1532153aa0ca8116d7": {
       "created_at": "2026-11-26T08:14:09.230512+00:00",
@@ -136838,6 +137828,44 @@
         "what_it_is": "AWS Emulator 是一个能在你电脑上本地运行、模拟 AWS 云服务的开源工具，让你不用连真云就能开发和测试。"
       },
       "stage": "deep_analysis"
+    },
+    "ea690ac27f694c93c79c36246233f450e81a1baf0bb5279f378582134e9b0f2e": {
+      "created_at": "2026-12-05T07:42:50.477871+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "n8n-release-stable-3.4.4",
+        "evidence_status": "first_party",
+        "follow_up": "关注 AI builder 功能的后续改进。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:468865719",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "n8n",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "n8n 稳定版 3.4.4 发布，主要是错误修复，包括 AI builder 相关修复，但无重大新功能或产品思路披露。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "n8n 发布稳定版 3.4.4，修复 AI builder 节点版本和凭证检查问题，属于维护性更新。",
+        "tags": [
+          "n8n",
+          "工作流自动化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "ea7b966ff70a8f5dcf731a10325b9c53ece168b81b360911187846b4627e97e7": {
       "created_at": "2026-07-28T03:48:25.674693+00:00",
@@ -143026,6 +144054,45 @@
           "Claude",
           "模型价格",
           "AINews"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "f532d03be443a3cc64d9e0cb029c1acf000c98fd6e66a22f4456f2d052fb88c3": {
+      "created_at": "2026-12-05T07:42:44.857371+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "vercel-drives-named-snapshots",
+        "evidence_status": "first_party",
+        "follow_up": "关注该功能在 AI 沙箱产品中的实际使用案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:vercel.com_changelog_rss:7e364262e384a928",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Vercel Drives",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Vercel Drives 支持命名快照，属于开发者基础设施功能更新，对构建 AI 沙箱应用有间接帮助，但离 AI 产品思路和初学者理解较远，按规则低于 7 分。",
+        "region": "global",
+        "score": 5.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Vercel Drives 新增命名快照，可只读挂载或 fork 成新盘，解决沙箱环境里保存和复用文件状态的问题，适合做 AI 代码执行类产品的开发者关注。",
+        "tags": [
+          "开发者工具",
+          "沙箱",
+          "存储"
         ],
         "target_user": "",
         "verticals": []

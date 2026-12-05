@@ -1,7 +1,174 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T01:04:29.165592+00:00",
+  "updated_at": "2026-12-05T07:43:20.695540+00:00",
   "products": [
+    {
+      "product_id": "product-5482f577768078ce",
+      "product_name": "Ode",
+      "builder_name": "Basil Chatha",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "reported",
+      "target_user": "未公开（访谈聚焦 Ode 作为服务商的客户，未明确终端用户画像）",
+      "user_problem": "企业想用 AI 做项目但不知道怎么选场景、怎么定价、怎么用小团队交付",
+      "what_it_is": "一篇播客访谈，讲 Anthropic 投资的 AI 服务公司 Ode 如何挑项目、保持小团队、给 AI 服务定价",
+      "ai_role": "让代码变便宜，使小团队能承接原本需要更多人的项目（具体用哪些模型未公开）",
+      "implementation_idea": "核心思路是'代码变便宜后，重新算一笔账'：同样预算下，AI 能替代部分人力，所以团队可以更小、项目可以更快。Ode 的做法是挑那些'AI 能明显省人天'的项目，然后按传统咨询或开发服务的模式报价，但利润结构因人力减少而改变。",
+      "hands_on_exercise": "找一个你熟悉的小任务（如做个数据报表脚本），分别记录：①纯手写预估时间 ②用 Claude/GPT 辅助写实际用时 ③按传统外包价 vs 按'你省下的时间'报价，对比两种定价思路",
+      "limitations_or_uncertainties": "Ode 的具体团队规模、客户名单、项目案例、使用的具体模型、定价数字均未公开；无产品 Demo 或用户反馈验证；访谈为创始人自述，非独立验证",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Ode 创始人讲述在 Anthropic 1.5 亿美元 AI 服务押注下如何挑项目、保持小团队并给服务定价，值得看它如何把 AI 能力变成可交付的生意。",
+      "title": "Anthropic 1.5亿美元押注的 AI 服务公司 Ode 内部访谈",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "sources": [
+        {
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+          "source_type": "rss",
+          "published_at": "2026-12-04T19:48:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "latent-space-ode-anthropic-ai-services",
+          "date": "2026-12-05",
+          "title": "Anthropic 1.5亿美元押注的 AI 服务公司 Ode 内部访谈",
+          "summary": "Ode 创始人讲述在 Anthropic 1.5 亿美元 AI 服务押注下如何挑项目、保持小团队并给服务定价，值得看它如何把 AI 能力变成可交付的生意。",
+          "score": 7.6,
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+      ],
+      "usage_flow": [
+        "Ode 与客户沟通，判断项目是否值得接（筛选标准未详述）",
+        "小团队（具体人数未公开）用 AI 工具完成代码或系统开发",
+        "按项目价值或工作量向客户收费并交付成果"
+      ],
+      "learning_points": [
+        "AI 服务化：不是卖 AI 工具，而是卖'用 AI 做完的项目成果'",
+        "定价策略：代码成本下降后，服务定价可以按价值而非按人天",
+        "小团队杠杆：LLM 让少量工程师能覆盖更大项目范围"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI服务",
+        "构建者访谈",
+        "商业模式"
+      ]
+    },
+    {
+      "product_id": "product-b2ff19b379876bcc",
+      "product_name": "Dot (OpenAI)",
+      "builder_name": "maplet",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "需要 AI 持续跟进日常事务、不想事事都自己盯着提醒的用户",
+      "user_problem": "用户拍了张灭火器照片让 ChatGPT 查是否需要更换，查完后用户忘了这事，也没人提醒他什么时候去哪处理旧灭火器",
+      "what_it_is": "OpenAI 推出的 AI 助手，能在用户不主动提问的情况下，自己去找信息并提醒用户",
+      "ai_role": "不只回答问题，还会记住用户之前的事，自己上网搜后续信息，主动推送提醒",
+      "implementation_idea": "未公开。从表现看，AI 需要长期记住用户上下文、理解用户意图的优先级、自主设定搜索任务、在合适时机触发提醒。Agent（智能体）：让 AI 不只是你问一句它答一句，而是能自己拿主意、自己行动。",
+      "hands_on_exercise": "用 ChatGPT 或 Claude 做一个简单实验：先告诉 AI '我下周三下午要面试，帮我留意那天的天气和交通'，然后观察它是否会主动提醒你。如果不会，对比需要手动问和 AI 主动提醒的差异，思考需要哪些技术才能实现'主动'",
+      "limitations_or_uncertainties": "Dot 的具体技术架构未公开；'主动发现'是系统预设规则还是 AI 自主推理不清楚；该案例来自社区用户自述，非官方演示，无法确认是否普遍可用或有无人工干预；OpenAI 未说明 Dot 的主动行为边界和安全限制",
+      "region": "global",
+      "score": 7.5,
+      "summary": "用户分享 OpenAI Dot 主动发现其灭火器需更换并提醒回收时间，展示了 AI 从被动应答转向主动服务的产品体验。",
+      "title": "OpenAI Dot 主动帮用户发现灭火器该换了",
+      "url": "https://echo.ls/dots-cwc/",
+      "sources": [
+        {
+          "url": "https://echo.ls/dots-cwc/",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "source_type": "hackernews",
+          "published_at": "2026-12-05T00:32:42+00:00"
+        },
+        {
+          "url": "https://openai.com/index/introducing-dots/",
+          "title": "Introducing dots - OpenAI",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-dot-proactive-discovery",
+          "date": "2026-12-05",
+          "title": "OpenAI Dot 主动帮用户发现灭火器该换了",
+          "summary": "用户分享 OpenAI Dot 主动发现其灭火器需更换并提醒回收时间，展示了 AI 从被动应答转向主动服务的产品体验。",
+          "score": 7.5,
+          "url": "https://echo.ls/dots-cwc/"
+        }
+      ],
+      "usage_flow": [
+        "用户拍灭火器照片，在普通 ChatGPT 对话里问是否需要更换",
+        "AI 判断该换了，用户决定处理",
+        "过了几天，AI 自己查到明天早上有免费危险物品回收活动",
+        "AI 主动发消息告诉用户时间、地点、联系电话"
+      ],
+      "learning_points": [
+        "Agent：AI 从'被动回答'变成'主动办事'的关键概念，能自己规划步骤、调用工具、持续运行",
+        "Function Calling：AI 判断需要查天气、搜网页、发通知时，自己调用外部功能的机制",
+        "长期记忆：AI 要跨对话记住用户的事，才能在你没提的时候主动想起来"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI助手",
+        "主动服务",
+        "用户反馈"
+      ]
+    },
+    {
+      "product_id": "product-b2cf857dd34051df",
+      "product_name": "Vercel Token Pass",
+      "builder_name": "Zachary Chen",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 把 Amazon 开源权重模型 Ergo 1.0 接入 Token Pass，每月 30 美元团队套餐可获 150 美元额度，解决开发者低成本试用长上下文编码模型的问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Vercel 把 Amazon 开源权重模型 Ergo 1.0 接入 Token Pass，每月 30 美元团队套餐可获 150 美元额度，解决开发者低成本试用长上下文编码模型的问题。",
+      "title": "Amazon Ergo 1.0 is now available in Token Pass",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+          "title": "Amazon Ergo 1.0 is now available in Token Pass",
+          "source_type": "rss",
+          "published_at": "2026-12-04T21:22:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-token-pass-amazon-ergo-1",
+          "date": "2026-12-05",
+          "title": "Amazon Ergo 1.0 is now available in Token Pass",
+          "summary": "Vercel 把 Amazon 开源权重模型 Ergo 1.0 接入 Token Pass，每月 30 美元团队套餐可获 150 美元额度，解决开发者低成本试用长上下文编码模型的问题。",
+          "score": 7.2,
+          "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI编程",
+        "模型接入",
+        "定价"
+      ]
+    },
     {
       "product_id": "product-ef8db552c5ea0e7a",
       "product_name": "未公开（涉及多家公司的 AI 购物智能体，文中未逐一列明具体产品名）",
