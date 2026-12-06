@@ -1,7 +1,533 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T07:43:20.695540+00:00",
+  "updated_at": "2026-12-06T07:29:43.727242+00:00",
   "products": [
+    {
+      "product_id": "product-9ef25d71abbda0b2",
+      "product_name": "Datasette Agent",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要快速探索 SQLite 数据但不想手写 SQL 的分析师、开发者、数据记者",
+      "user_problem": "面对 SQLite 数据库，用户得自己写 SQL 才能查数据、做图表，对 SQL 不熟的人门槛高；而且做出图表后，发现异常点还得手动分析原因、写注释解释",
+      "what_it_is": "一个直接嵌入 Datasette 的 AI 助手，能用自然语言帮你查询、分析 SQLite 数据库，还能自动生成图表并加注释。",
+      "ai_role": "把用户的自然语言转成可执行的 SQL 查询，并在图表上自动标注数据异常的解释",
+      "implementation_idea": "核心思路是'Function Calling（函数调用）'——AI 模型不直接碰数据库，而是被训练成能生成结构化的 SQL 指令，然后由系统代它执行，再把结果喂回给 AI 生成回答。图表注释也是类似：AI 分析查询结果后，生成标注位置和文字，系统把它画到图上。",
+      "hands_on_exercise": "30 分钟动手：访问 agent.datasette.io，用 GitHub 登录后，找一个示例数据库，先手动写一条简单 SQL（如 SELECT * LIMIT 5）看看表结构，再用自然语言问 AI 同样的问题，对比 AI 生成的 SQL 和你手写的差异；最后让 AI 生成一个带时间轴的图表，并尝试要求它在某个数据低谷处加注释解释",
+      "limitations_or_uncertainties": "目前仅为预览版（preview instance），未公开是否收费、支持多大的数据库、企业私有部署方案；AI 生成 SQL 的准确率未公布具体数字；GitHub 登录是防滥用而非身份验证，说明资源有限可能随时调整",
+      "region": "global",
+      "score": 8.5,
+      "summary": "Simon Willison 发布 Datasette Agent 演示视频，展示 AI 助手如何帮用户分析 SQLite 数据并给图表加注释，可直接试用，适合学习 AI 产品如何嵌入数据分析流程。",
+      "title": "Datasette Agent：内置 AI 助手的 SQLite 数据分析工具",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "source_type": "rss",
+          "published_at": "2026-12-05T23:57:34+00:00"
+        },
+        {
+          "url": "https://agent.datasette.io/",
+          "title": "Datasette Agent : an AI assistant for Datasette to help explore and...",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/datasette/datasette-agent",
+          "title": "GitHub - datasette / datasette - agent : An LLM-powered agent for...",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-agent-launch",
+          "date": "2026-12-06",
+          "title": "Datasette Agent：内置 AI 助手的 SQLite 数据分析工具",
+          "summary": "Simon Willison 发布 Datasette Agent 演示视频，展示 AI 助手如何帮用户分析 SQLite 数据并给图表加注释，可直接试用，适合学习 AI 产品如何嵌入数据分析流程。",
+          "score": 8.5,
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+        }
+      ],
+      "usage_flow": [
+        "打开 agent.datasette.io，用 GitHub 账号登录（仅防滥用）",
+        "用自然语言向 AI 提问，比如'按年份统计发帖量'",
+        "AI 自动生成并执行 SQL，返回数据表格或图表",
+        "发现图表异常时，让 AI 直接添加文字注释解释原因"
+      ],
+      "learning_points": [
+        "Function Calling：AI 不自己干活，而是生成'调用指令'让外部程序执行，这样既安全又能做 AI 本身不会的事（比如精确查数据库）",
+        "Agent（智能体）：不只是回答问题的聊天机器人，而是能自主决定'查数据→看结果→再查→出图表'多步骤任务的系统",
+        "RAG（检索增强生成）：虽然这里不是查文档，但思路相通——AI 生成查询去'检索'数据库，再用检索到的真实数据来'生成'回答，避免胡说"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI助手",
+        "数据分析",
+        "SQLite",
+        "Demo"
+      ]
+    },
+    {
+      "product_id": "product-9c4e1d37fda2988a",
+      "product_name": "Mistral Vibe",
+      "builder_name": "doener",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "需要处理大型代码库的软件开发者，以及希望使用欧洲托管 AI 服务的用户",
+      "user_problem": "大型代码库（几万到几十万行代码）让开发者难以快速定位问题、理解模块关系；现有编程工具要么太贵、要么数据要传到美国服务器，欧洲用户有合规顾虑",
+      "what_it_is": "Mistral 把原来的聊天机器人 Le Chat 改名叫 Vibe，新增了一个专门帮开发者理解和修改大型代码库的编程 Agent 功能，同时保留原来的聊天、搜索等服务。",
+      "ai_role": "Agent（智能体）：不只是回答问题，而是能自主规划多步操作——先读哪些文件、再分析依赖关系、最后生成修改方案。Vibe 内置了 Mistral 自家模型，也接入了 GLM、DeepSeek 等第三方模型，全部由 Mistral 在欧洲的服务器托管。",
+      "implementation_idea": "未公开具体技术细节。已知的是：它把聊天产品 rebranding 成编程工具，核心卖点是'代码库级'理解而非单文件补全；模型推理和数据存储放在欧洲，满足 GDPR 等合规要求。",
+      "hands_on_exercise": "打开 https://mistral.ai/products/vibe/ 注册账号，如果有欧洲手机号/信用卡可以尝试免费月；在 VS Code 搜索安装 Vibe 扩展，导入一个你熟悉的开源项目（比如 5000 行以上的 Python 项目），尝试问三个问题：'这个项目的入口文件在哪''某个函数被哪些地方调用了''把某个功能改成用新库实现'，记录它回答的准确率和修改是否可运行",
+      "limitations_or_uncertainties": "官方未公开 Vibe 的上下文窗口具体多大、支持多大代码库、是否开源核心组件、定价细节；社区反馈 Mistral Large 4 刚发布时有 glitch（小故障）；'chonky codebases'是营销用语，无具体行数定义；与 Claude Code 的对比仅来自个别用户一周体验，非系统评测",
+      "region": "global",
+      "score": 8.5,
+      "summary": "Mistral 发布编码 Agent 产品 Vibe，主打大型代码库，有用户实测一周后和 Claude Code 做对比，做 AI 编程产品的人值得拆解。",
+      "title": "Mistral Vibe：面向大型代码库的编程 Agent",
+      "url": "https://mistral.ai/products/vibe/",
+      "sources": [
+        {
+          "url": "https://mistral.ai/products/vibe/",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "source_type": "hackernews",
+          "published_at": "2026-12-05T15:38:36+00:00"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mistral_Vibe",
+          "title": "Mistral Vibe",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://artificialanalysis.ai/agents/coding-agents/mistral-vibe",
+          "title": "Mistral Vibe : Coding Agent Index Score... | Artificial Analysis",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "mistral-vibe-launch",
+          "date": "2026-12-06",
+          "title": "Mistral Vibe：面向大型代码库的编程 Agent",
+          "summary": "Mistral 发布编码 Agent 产品 Vibe，主打大型代码库，有用户实测一周后和 Claude Code 做对比，做 AI 编程产品的人值得拆解。",
+          "score": 8.5,
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ],
+      "usage_flow": [
+        "在 VS Code 安装 Vibe 扩展，或用网页/桌面端打开",
+        "把本地代码库授权给 Vibe，让它扫描项目结构",
+        "用自然语言描述需求，比如'把这个函数改成异步的'或'找出所有调用这个 API 的地方'",
+        "Vibe 返回修改建议或代码变更，开发者确认后应用"
+      ],
+      "learning_points": [
+        "Coding Agent：不是简单帮你写一行代码，而是能像实习生一样'读'整个项目、'想'怎么改、'执行'多文件修改",
+        "RAG（检索增强生成）：AI 先搜索代码库里的相关文件，再基于搜到的内容回答，避免'瞎编'不存在的函数——Vibe 处理大型代码库时大概率用了类似机制",
+        "模型路由：同一个产品让用户选不同底层模型（Mistral Large 4 / GLM / DeepSeek），根据任务难度和成本自动或手动切换"
+      ],
+      "verticals": [],
+      "tags": [
+        "Coding Agent",
+        "Mistral",
+        "产品发布",
+        "用户实测"
+      ]
+    },
+    {
+      "product_id": "product-b64f72e785243551",
+      "product_name": "I gave Claude a $100 drone and some instructions",
+      "builder_name": "oleksg",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "一位开发者用 100 美元的无人机加上 Claude 指令做室内自主飞行实验，展示了通用模型如何低成本替代过去昂贵的自主导航方案，做 AI 硬件/机器人产品的人值得看。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "一位开发者用 100 美元的无人机加上 Claude 指令做室内自主飞行实验，展示了通用模型如何低成本替代过去昂贵的自主导航方案，做 AI 硬件/机器人产品的人值得看。",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "sources": [
+        {
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "source_type": "hackernews",
+          "published_at": "2026-12-05T23:13:03+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-drone-experiment",
+          "date": "2026-12-06",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "summary": "一位开发者用 100 美元的无人机加上 Claude 指令做室内自主飞行实验，展示了通用模型如何低成本替代过去昂贵的自主导航方案，做 AI 硬件/机器人产品的人值得看。",
+          "score": 8.2,
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Claude",
+        "机器人",
+        "个人项目",
+        "Demo"
+      ]
+    },
+    {
+      "product_id": "product-079759eb44953975",
+      "product_name": "DeepSeek Harness",
+      "builder_name": "财联社",
+      "first_seen": "2026-08-16",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 2,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "AI 应用开发者、需要编排多模型/多工具流程的技术团队",
+      "user_problem": "开发者想快速搭建能调用多种工具、多步骤协作的 AI 应用时，常要自己写大量胶水代码，重复造轮子",
+      "what_it_is": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
+      "ai_role": "DeepSeek 大模型作为「大脑」理解任务、决策调用哪个插件，并生成最终回复",
+      "implementation_idea": "把每个功能（搜索、计算器、文件读取等）都做成独立插件，Harness 作为总调度器，根据用户输入让模型判断该激活哪些插件、按什么顺序执行，再把结果传回模型继续下一步",
+      "hands_on_exercise": "30 分钟：访问 DeepSeek Harness 官网，按文档安装桌面版；尝试运行一个内置示例（如「搜索网页并总结」），观察模型何时触发搜索插件、如何把搜索结果融入最终回答",
+      "limitations_or_uncertainties": "「V4 全系列模型上线」这一说法在提供的原始链接和搜索结果中均未找到官方直接确认，仅见于财联社新闻标题；Harness 与 V4 模型的具体兼容细节、预览版功能边界未公开",
+      "region": "china",
+      "score": 7.8,
+      "summary": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
+      "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
+          "source_type": "google_news",
+          "published_at": "2026-08-15T17:50:46+00:00"
+        },
+        {
+          "url": "https://www.deepseek.com/en/harness/",
+          "title": "DeepSeek Harness | Explore the limits of intelligence",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "title": "GitHub - deepseek -ai/ deepseek - harness : DeepSeek Harness ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "deepseek-harness-preview",
+          "date": "2026-08-16",
+          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
+          "summary": "DeepSeek 在 V4 全系列模型上线后开放 Harness 开发者预览版测试，值得关注其智能体框架能力。",
+          "score": 8.0,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
+        },
+        {
+          "update_id": "deepseek-v4-harness-preview",
+          "date": "2026-10-11",
+          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
+          "summary": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
+          "score": 7.8,
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
+        }
+      ],
+      "usage_flow": [
+        "安装 Harness 桌面端或从代码启动 Web 界面",
+        "按需选择/开发插件（如搜索、代码执行、数据库连接等）",
+        "用 Harness 编排插件与 DeepSeek 模型的交互流程",
+        "运行并调试 Agent 任务，观察多步骤执行结果"
+      ],
+      "learning_points": [
+        "Agent：让 AI 不仅能聊天，还能自主决定「用什么工具、分几步完成」的系统",
+        "Function Calling（工具调用）：模型识别用户意图后，输出结构化指令去调用外部 API 或插件，而非直接生成答案",
+        "插件化架构：把复杂系统拆成可插拔的小模块，方便复用和扩展"
+      ],
+      "verticals": [],
+      "tags": [
+        "DeepSeek",
+        "智能体",
+        "开发者预览",
+        "模型能力",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-3974aadaf867c1a8",
+      "product_name": "MAI Transcribe 2.5",
+      "builder_name": "gmays",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "微软发布 MAI Transcribe 2.5 语音识别模型，有用户实测在之前转错的音频上正确率 78%，比 gpt-4o-mini-transcribe 的 69% 更好，做语音转写产品的人值得看。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "微软发布 MAI Transcribe 2.5 语音识别模型，有用户实测在之前转错的音频上正确率 78%，比 gpt-4o-mini-transcribe 的 69% 更好，做语音转写产品的人值得看。",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "sources": [
+        {
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "source_type": "hackernews",
+          "published_at": "2026-12-06T04:03:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "mai-transcribe-2-5-launch",
+          "date": "2026-12-06",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": "微软发布 MAI Transcribe 2.5 语音识别模型，有用户实测在之前转错的音频上正确率 78%，比 gpt-4o-mini-transcribe 的 69% 更好，做语音转写产品的人值得看。",
+          "score": 7.6,
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "语音识别",
+        "模型发布",
+        "用户实测"
+      ]
+    },
+    {
+      "product_id": "product-0b18c94f6ba3be9d",
+      "product_name": "datasette-llm",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-11-15",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 2,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison 发布 datasette-llm 0.2a0，新增 datasette llm 子命令让用户直接配置 LLM API key，解决安装后 LLM 不在 PATH 的问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.5,
+      "summary": "Simon Willison 发布 datasette-llm 0.2a0，新增 datasette llm 子命令让用户直接配置 LLM API key，解决安装后 LLM 不在 PATH 的问题。",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
+          "title": "datasette-llm 0.1a11",
+          "source_type": "rss",
+          "published_at": "2026-11-14T23:59:28+00:00"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+          "title": "datasette-llm 0.2a0",
+          "source_type": "rss",
+          "published_at": "2026-12-05T23:12:52+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-llm-0-1a11-openai-compatible-endpoints",
+          "date": "2026-11-15",
+          "title": "datasette-llm 0.1a11",
+          "summary": "Simon Willison 发布 datasette-llm 0.1a11，让 Datasette 可以配置任意 OpenAI 兼容端点，从而用本地模型跑数据查询，适合初学者理解 LLM 接入方式。",
+          "score": 7.2,
+          "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/"
+        },
+        {
+          "update_id": "datasette-llm-0.2a0-release",
+          "date": "2026-12-06",
+          "title": "datasette-llm 0.2a0",
+          "summary": "Simon Willison 发布 datasette-llm 0.2a0，新增 datasette llm 子命令让用户直接配置 LLM API key，解决安装后 LLM 不在 PATH 的问题。",
+          "score": 7.5,
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "LLM 工具",
+        "开源",
+        "本地模型",
+        "开发工具",
+        "LLM",
+        "Datasette"
+      ]
+    },
+    {
+      "product_id": "product-9e8f6d67e4d6f3b7",
+      "product_name": "D20 Bench",
+      "builder_name": "johnpolacek",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "开发者把开源5E跑团平台的评估系统做成D20 Bench，用代码评分测试9个模型当游戏主持人的规则裁决能力，展示了如何用真实产品需求驱动AI评测。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "开发者把开源5E跑团平台的评估系统做成D20 Bench，用代码评分测试9个模型当游戏主持人的规则裁决能力，展示了如何用真实产品需求驱动AI评测。",
+      "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com/",
+      "sources": [
+        {
+          "url": "https://d20bench.com/",
+          "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "source_type": "hackernews",
+          "published_at": "2026-12-05T21:38:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "d20-bench-launch",
+          "date": "2026-12-06",
+          "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+          "summary": "开发者把开源5E跑团平台的评估系统做成D20 Bench，用代码评分测试9个模型当游戏主持人的规则裁决能力，展示了如何用真实产品需求驱动AI评测。",
+          "score": 7.2,
+          "url": "https://d20bench.com/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI评测",
+        "游戏",
+        "开源",
+        "Agent"
+      ]
+    },
+    {
+      "product_id": "product-d6944e8953e7d6f2",
+      "product_name": "Ari",
+      "builder_name": "nichochar",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "开发者开源了Ari，让用户用纸笔学习、AI当导师和评分者，支持自定义课程和考试计划，展示了AI在传统学习流程中辅助而非替代的角色。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "开发者开源了Ari，让用户用纸笔学习、AI当导师和评分者，支持自定义课程和考试计划，展示了AI在传统学习流程中辅助而非替代的角色。",
+      "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+      "url": "https://github.com/nichochar/ari",
+      "sources": [
+        {
+          "url": "https://github.com/nichochar/ari",
+          "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+          "source_type": "hackernews",
+          "published_at": "2026-12-05T22:26:13+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "ari-ai-tutor-paper-study",
+          "date": "2026-12-06",
+          "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+          "summary": "开发者开源了Ari，让用户用纸笔学习、AI当导师和评分者，支持自定义课程和考试计划，展示了AI在传统学习流程中辅助而非替代的角色。",
+          "score": 7.0,
+          "url": "https://github.com/nichochar/ari"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "教育",
+        "AI导师",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-ec52b81f57c13a5c",
+      "product_name": "Odyssey",
+      "builder_name": "Nilay Patel",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Odyssey CEO Oliver Cameron 在 Decoder 播客中讲述用世界模型控制机器人的思路和创业经历，对理解具身智能产品有参考价值。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Odyssey CEO Oliver Cameron 在 Decoder 播客中讲述用世界模型控制机器人的思路和创业经历，对理解具身智能产品有参考价值。",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "source_type": "rss",
+          "published_at": "2026-12-05T15:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "odyssey-oliver-cameron-decoder-interview",
+          "date": "2026-12-06",
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "summary": "Odyssey CEO Oliver Cameron 在 Decoder 播客中讲述用世界模型控制机器人的思路和创业经历，对理解具身智能产品有参考价值。",
+          "score": 7.0,
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "机器人",
+        "世界模型",
+        "播客"
+      ]
+    },
     {
       "product_id": "product-5482f577768078ce",
       "product_name": "Ode",
@@ -2205,85 +2731,6 @@
         "SVG",
         "AI 设计",
         "构建实践"
-      ]
-    },
-    {
-      "product_id": "product-079759eb44953975",
-      "product_name": "DeepSeek Harness",
-      "builder_name": "财联社",
-      "first_seen": "2026-08-16",
-      "last_seen": "2026-11-29",
-      "occurrence_count": 2,
-      "intelligence_type": "model_capability",
-      "evidence_status": "reported",
-      "target_user": "AI 应用开发者、需要编排多模型/多工具流程的技术团队",
-      "user_problem": "开发者想快速搭建能调用多种工具、多步骤协作的 AI 应用时，常要自己写大量胶水代码，重复造轮子",
-      "what_it_is": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
-      "ai_role": "DeepSeek 大模型作为「大脑」理解任务、决策调用哪个插件，并生成最终回复",
-      "implementation_idea": "把每个功能（搜索、计算器、文件读取等）都做成独立插件，Harness 作为总调度器，根据用户输入让模型判断该激活哪些插件、按什么顺序执行，再把结果传回模型继续下一步",
-      "hands_on_exercise": "30 分钟：访问 DeepSeek Harness 官网，按文档安装桌面版；尝试运行一个内置示例（如「搜索网页并总结」），观察模型何时触发搜索插件、如何把搜索结果融入最终回答",
-      "limitations_or_uncertainties": "「V4 全系列模型上线」这一说法在提供的原始链接和搜索结果中均未找到官方直接确认，仅见于财联社新闻标题；Harness 与 V4 模型的具体兼容细节、预览版功能边界未公开",
-      "region": "china",
-      "score": 7.8,
-      "summary": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
-      "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
-      "sources": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
-          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
-          "source_type": "google_news",
-          "published_at": "2026-08-15T17:50:46+00:00"
-        },
-        {
-          "url": "https://www.deepseek.com/en/harness/",
-          "title": "DeepSeek Harness | Explore the limits of intelligence",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://github.com/deepseek-ai/deepseek-harness",
-          "title": "GitHub - deepseek -ai/ deepseek - harness : DeepSeek Harness ...",
-          "source_type": "supplemental",
-          "published_at": ""
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "deepseek-harness-preview",
-          "date": "2026-08-16",
-          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
-          "summary": "DeepSeek 在 V4 全系列模型上线后开放 Harness 开发者预览版测试，值得关注其智能体框架能力。",
-          "score": 8.0,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
-        },
-        {
-          "update_id": "deepseek-v4-harness-preview",
-          "date": "2026-10-11",
-          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社",
-          "summary": "DeepSeek 在 V4 全系列模型上线后开放了 Harness 开发者预览版测试，为开发者提供新的模型调用与编排入口。",
-          "score": 7.8,
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5"
-        }
-      ],
-      "usage_flow": [
-        "安装 Harness 桌面端或从代码启动 Web 界面",
-        "按需选择/开发插件（如搜索、代码执行、数据库连接等）",
-        "用 Harness 编排插件与 DeepSeek 模型的交互流程",
-        "运行并调试 Agent 任务，观察多步骤执行结果"
-      ],
-      "learning_points": [
-        "Agent：让 AI 不仅能聊天，还能自主决定「用什么工具、分几步完成」的系统",
-        "Function Calling（工具调用）：模型识别用户意图后，输出结构化指令去调用外部 API 或插件，而非直接生成答案",
-        "插件化架构：把复杂系统拆成可插拔的小模块，方便复用和扩展"
-      ],
-      "verticals": [],
-      "tags": [
-        "DeepSeek",
-        "智能体",
-        "开发者预览",
-        "模型能力",
-        "开发者工具"
       ]
     },
     {
@@ -7350,54 +7797,6 @@
         "Agent",
         "浏览器自动化",
         "开源"
-      ]
-    },
-    {
-      "product_id": "product-0b18c94f6ba3be9d",
-      "product_name": "datasette-llm",
-      "builder_name": "Simon Willison",
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
-      "occurrence_count": 1,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Simon Willison 发布 datasette-llm 0.1a11，让 Datasette 可以配置任意 OpenAI 兼容端点，从而用本地模型跑数据查询，适合初学者理解 LLM 接入方式。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Simon Willison 发布 datasette-llm 0.1a11，让 Datasette 可以配置任意 OpenAI 兼容端点，从而用本地模型跑数据查询，适合初学者理解 LLM 接入方式。",
-      "title": "datasette-llm 0.1a11",
-      "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "sources": [
-        {
-          "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-          "title": "datasette-llm 0.1a11",
-          "source_type": "rss",
-          "published_at": "2026-11-14T23:59:28+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "datasette-llm-0-1a11-openai-compatible-endpoints",
-          "date": "2026-11-15",
-          "title": "datasette-llm 0.1a11",
-          "summary": "Simon Willison 发布 datasette-llm 0.1a11，让 Datasette 可以配置任意 OpenAI 兼容端点，从而用本地模型跑数据查询，适合初学者理解 LLM 接入方式。",
-          "score": 7.2,
-          "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "LLM 工具",
-        "开源",
-        "本地模型"
       ]
     },
     {
