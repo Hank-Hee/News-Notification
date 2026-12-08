@@ -1,7 +1,419 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T08:05:06.534688+00:00",
+  "updated_at": "2026-12-08T10:55:40.691953+00:00",
   "products": [
+    {
+      "product_id": "product-2fa96537f1b94bb6",
+      "product_name": "Cohere Transcribe 2",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "想快速验证语音转录效果的产品经理、开发者，以及需要在本地跑语音识别的用户",
+      "user_problem": "Cohere 新发布的语音转文字模型本身不支持",
+      "what_it_is": "一个能在浏览器里实时把说话转成文字的网页工具，基于 Cohere 新开源的语音模型，由知名开发者 Simon Willison 用 AI 辅助快速搭成。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.5,
+      "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
+      "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "source_type": "rss",
+          "published_at": "2026-12-07T21:46:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "cohere-transcribe-2-web-app",
+          "date": "2026-12-08",
+          "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
+          "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
+          "score": 8.5,
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "语音转录",
+        "Cohere",
+        "快速原型"
+      ]
+    },
+    {
+      "product_id": "product-ad622ec78fff4de7",
+      "product_name": "Hoopsalytics",
+      "builder_name": "Lenny Rachitsky",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "篮球教练（从职业队到业余队）",
+      "user_problem": "一场比赛产生约 120 个数据点，但大多数教练不懂数据分析，看不懂这些数字该用来做什么；以前做一次对手球探分析要花 6 小时",
+      "what_it_is": "一个篮球数据分析平台，用 AI 把比赛统计数字转成教练能直接用的上场建议和训练方案",
+      "ai_role": "把原始数据翻译成教练语言：识别关键模式、推荐五人阵容、指出球员优缺点、生成对手分析；本质是'会篮球的翻译'",
+      "implementation_idea": "核心思路是'领域知识装进提示词里'。教练把自己看重的指标、术语、判断逻辑写成详细指令（prompt），让大模型按教练的思维方式解读数据，而不是让模型自己瞎猜数字什么意思",
+      "hands_on_exercise": "找一个你熟悉的领域（如健身、游戏、股票），用 Claude 或 ChatGPT：① 收集 10 行原始数据；② 写一段详细提示词，说明每个数字什么意思、你关心什么；③ 让 AI 输出一份'给外行看的建议报告'；④ 故意说一个判断错误，看 AI 会不会纠正你",
+      "limitations_or_uncertainties": "未公开具体使用的大模型版本、未公开定价模式、未公开数据上传方式（手动输入还是 API 对接）、Claude Code 在开发中的具体角色未详述",
+      "region": "global",
+      "score": 8.2,
+      "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
+      "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "source_type": "newsletter",
+          "published_at": "2026-12-07T16:01:47+00:00"
+        },
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "hoopsalytics-ai-assistant-coach-lenny",
+          "date": "2026-12-08",
+          "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
+          "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
+          "score": 8.2,
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+        }
+      ],
+      "usage_flow": [
+        "上传比赛数据或 box score（技术统计表）",
+        "AI 自动生成球探报告、阵容推荐、球员评估",
+        "教练查看报告，用球员熟悉的术语理解该练什么",
+        "教练根据实际判断覆盖或修正 AI 建议，再让模型重新生成"
+      ],
+      "learning_points": [
+        "Prompt Engineering（提示工程）：给 AI 的指令质量直接决定输出有没有用，同一组数据，提示词不同，结果可能从废话变成 actionable 建议",
+        "RAG（检索增强生成）：把领域知识（比如'pace 这个数字越大代表越慢'）提前告诉 AI，避免模型凭常识猜错",
+        "Function Calling（函数调用）：AI 不只是聊天，可以按固定格式输出结构化报告（阵容名单、训练要点），方便下游直接使用"
+      ],
+      "verticals": [],
+      "tags": [
+        "垂直AI",
+        "体育",
+        "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-ae4e411b3e03c586",
+      "product_name": "Copilot Fusion",
+      "builder_name": "GitHub Staff",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "GitHub 推出 Copilot Fusion，自动为每轮编码任务选择模型和工作流，解决 agent 编码成本高的问题，并在第三方编码 agent 榜单排名第一。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "GitHub 推出 Copilot Fusion，自动为每轮编码任务选择模型和工作流，解决 agent 编码成本高的问题，并在第三方编码 agent 榜单排名第一。",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "sources": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "source_type": "rss",
+          "published_at": "2026-12-07T16:54:29+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "github-copilot-fusion-launch",
+          "date": "2026-12-08",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "summary": "GitHub 推出 Copilot Fusion，自动为每轮编码任务选择模型和工作流，解决 agent 编码成本高的问题，并在第三方编码 agent 榜单排名第一。",
+          "score": 8.2,
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "Coding",
+        "Model Routing",
+        "GitHub"
+      ]
+    },
+    {
+      "product_id": "product-5327688f46b6cb0c",
+      "product_name": "LLM CLI",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison演示LLM CLI工具新增推理支持和OpenAI端点命令，让用户能一行命令调用兼容API，适合初学者理解工具链。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.0,
+      "summary": "Simon Willison演示LLM CLI工具新增推理支持和OpenAI端点命令，让用户能一行命令调用兼容API，适合初学者理解工具链。",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "source_type": "rss",
+          "published_at": "2026-12-07T23:57:32+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "llm-cli-reasoning-openai-endpoints",
+          "date": "2026-12-08",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "summary": "Simon Willison演示LLM CLI工具新增推理支持和OpenAI端点命令，让用户能一行命令调用兼容API，适合初学者理解工具链。",
+          "score": 8.0,
+          "url": "https://simonwillison.net/2026/Dec/7/llm/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "LLM CLI",
+        "工具",
+        "推理"
+      ]
+    },
+    {
+      "product_id": "product-bfcd34ca3c03c463",
+      "product_name": "Foundry Agent Service",
+      "builder_name": "Muzz Imam",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "微软 Foundry Agent Service 推出公开预览，允许把托管 Agent 部署到企业自己的 AKS 集群，计算跑在用户集群上，方便有合规和基础设施要求的团队落地 Agent。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "微软 Foundry Agent Service 推出公开预览，允许把托管 Agent 部署到企业自己的 AKS 集群，计算跑在用户集群上，方便有合规和基础设施要求的团队落地 Agent。",
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+          "title": "Hosted agents on your own AKS cluster, in public preview",
+          "source_type": "rss",
+          "published_at": "2026-12-07T21:32:38+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "azure-foundry-hosted-agents-aks-preview",
+          "date": "2026-12-08",
+          "title": "Hosted agents on your own AKS cluster, in public preview",
+          "summary": "微软 Foundry Agent Service 推出公开预览，允许把托管 Agent 部署到企业自己的 AKS 集群，计算跑在用户集群上，方便有合规和基础设施要求的团队落地 Agent。",
+          "score": 7.2,
+          "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "Azure",
+        "部署"
+      ]
+    },
+    {
+      "product_id": "product-a7581742fc7b4429",
+      "product_name": "OpenAI Agents SDK",
+      "builder_name": "markstuart-oai",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 5,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI Agents SDK发布v1.0.0-alpha.5，新增沙箱环境变量继承、输出类型验证和子代理交接等功能，方便开发者构建更可控的代理应用。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "OpenAI Agents SDK发布v1.0.0-alpha.5，新增沙箱环境变量继承、输出类型验证和子代理交接等功能，方便开发者构建更可控的代理应用。",
+      "title": "openai/openai-agents-python released v1.0.0-alpha.5",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "sources": [
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
+          "title": "openai/openai-agents-python released v0.24.0-alpha.7",
+          "source_type": "github",
+          "published_at": "2026-11-08T07:05:11+00:00"
+        },
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8",
+          "title": "openai/openai-agents-python released v0.24.0-alpha.8",
+          "source_type": "github",
+          "published_at": "2026-11-16T04:39:19+00:00"
+        },
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.1",
+          "source_type": "github",
+          "published_at": "2026-11-20T20:51:28+00:00"
+        },
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.2",
+          "source_type": "github",
+          "published_at": "2026-11-23T20:11:07+00:00"
+        },
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.5",
+          "source_type": "github",
+          "published_at": "2026-12-07T19:05:24+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-agents-python-v0-24-0-alpha-7",
+          "date": "2026-11-09",
+          "title": "openai/openai-agents-python released v0.24.0-alpha.7",
+          "summary": "OpenAI 发布 Agents SDK v0.24.0-alpha.7，让开发者能把对话存在自己存储里、给 Agent 加语音和文件搜索等工具，并控制上下文和用量，适合想动手搭 Agent 产品的人参考。",
+          "score": 7.6,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7"
+        },
+        {
+          "update_id": "openai-agents-python-v0-24-0-alpha-8",
+          "date": "2026-11-16",
+          "title": "openai/openai-agents-python released v0.24.0-alpha.8",
+          "summary": "OpenAI 发布 Agents SDK v0.24.0-alpha.8，新增 Python 工具调用审批、自定义模型客户端和 Realtime 语音接入；这些能力能帮助开发者构建更可控的 Agent 产品。",
+          "score": 7.6,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8"
+        },
+        {
+          "update_id": "openai-agents-python-v1-alpha1-codex",
+          "date": "2026-11-21",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.1",
+          "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.1，允许在 Python 中按运行选择 Codex 作为模型提供者，并复用 Codex Core。",
+          "score": 7.5,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1"
+        },
+        {
+          "update_id": "openai-agents-python-v1-0-0-alpha-2",
+          "date": "2026-11-24",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.2",
+          "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.2，支持跨 worker 恢复对话和待审批操作、恢复 Codex 命令审批、配置工具执行钩子；这是构建可恢复、可审计 AI 代理的重要一步。",
+          "score": 7.4,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
+        },
+        {
+          "update_id": "openai-agents-python-v1.0.0-alpha.5",
+          "date": "2026-12-08",
+          "title": "openai/openai-agents-python released v1.0.0-alpha.5",
+          "summary": "OpenAI Agents SDK发布v1.0.0-alpha.5，新增沙箱环境变量继承、输出类型验证和子代理交接等功能，方便开发者构建更可控的代理应用。",
+          "score": 7.0,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "SDK",
+        "OpenAI",
+        "Agents SDK",
+        "语音",
+        "Codex",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-d33c723c6279c6b1",
+      "product_name": "Trigger.dev",
+      "builder_name": "Jack Bridger",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Trigger.dev 推出 Agent observability，让开发者查看 AI agent 运行失败原因并修复重放，解决 agent 调试难的问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Trigger.dev 推出 Agent observability，让开发者查看 AI agent 运行失败原因并修复重放，解决 agent 调试难的问题。",
+      "title": "Trigger.dev: Agent observability",
+      "url": "https://www.producthunt.com/products/trigger-dev",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/trigger-dev",
+          "title": "Trigger.dev: Agent observability",
+          "source_type": "rss",
+          "published_at": "2026-12-07T20:39:20+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "trigger-dev-agent-observability-launch",
+          "date": "2026-12-08",
+          "title": "Trigger.dev: Agent observability",
+          "summary": "Trigger.dev 推出 Agent observability，让开发者查看 AI agent 运行失败原因并修复重放，解决 agent 调试难的问题。",
+          "score": 7.0,
+          "url": "https://www.producthunt.com/products/trigger-dev"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "Observability",
+        "Developer Tools"
+      ]
+    },
     {
       "product_id": "product-079759eb44953975",
       "product_name": "DeepSeek Harness",
@@ -4612,100 +5024,6 @@
         "代码评审",
         "Anthropic",
         "Claude"
-      ]
-    },
-    {
-      "product_id": "product-a7581742fc7b4429",
-      "product_name": "OpenAI Agents SDK",
-      "builder_name": "markstuart-oai",
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-24",
-      "occurrence_count": 4,
-      "intelligence_type": "model_capability",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "OpenAI 发布 Agents SDK v1.0.0-alpha.2，支持跨 worker 恢复对话和待审批操作、恢复 Codex 命令审批、配置工具执行钩子；这是构建可恢复、可审计 AI 代理的重要一步。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.4,
-      "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.2，支持跨 worker 恢复对话和待审批操作、恢复 Codex 命令审批、配置工具执行钩子；这是构建可恢复、可审计 AI 代理的重要一步。",
-      "title": "openai/openai-agents-python released v1.0.0-alpha.2",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
-      "sources": [
-        {
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
-          "title": "openai/openai-agents-python released v0.24.0-alpha.7",
-          "source_type": "github",
-          "published_at": "2026-11-08T07:05:11+00:00"
-        },
-        {
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8",
-          "title": "openai/openai-agents-python released v0.24.0-alpha.8",
-          "source_type": "github",
-          "published_at": "2026-11-16T04:39:19+00:00"
-        },
-        {
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1",
-          "title": "openai/openai-agents-python released v1.0.0-alpha.1",
-          "source_type": "github",
-          "published_at": "2026-11-20T20:51:28+00:00"
-        },
-        {
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
-          "title": "openai/openai-agents-python released v1.0.0-alpha.2",
-          "source_type": "github",
-          "published_at": "2026-11-23T20:11:07+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "openai-agents-python-v0-24-0-alpha-7",
-          "date": "2026-11-09",
-          "title": "openai/openai-agents-python released v0.24.0-alpha.7",
-          "summary": "OpenAI 发布 Agents SDK v0.24.0-alpha.7，让开发者能把对话存在自己存储里、给 Agent 加语音和文件搜索等工具，并控制上下文和用量，适合想动手搭 Agent 产品的人参考。",
-          "score": 7.6,
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7"
-        },
-        {
-          "update_id": "openai-agents-python-v0-24-0-alpha-8",
-          "date": "2026-11-16",
-          "title": "openai/openai-agents-python released v0.24.0-alpha.8",
-          "summary": "OpenAI 发布 Agents SDK v0.24.0-alpha.8，新增 Python 工具调用审批、自定义模型客户端和 Realtime 语音接入；这些能力能帮助开发者构建更可控的 Agent 产品。",
-          "score": 7.6,
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8"
-        },
-        {
-          "update_id": "openai-agents-python-v1-alpha1-codex",
-          "date": "2026-11-21",
-          "title": "openai/openai-agents-python released v1.0.0-alpha.1",
-          "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.1，允许在 Python 中按运行选择 Codex 作为模型提供者，并复用 Codex Core。",
-          "score": 7.5,
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1"
-        },
-        {
-          "update_id": "openai-agents-python-v1-0-0-alpha-2",
-          "date": "2026-11-24",
-          "title": "openai/openai-agents-python released v1.0.0-alpha.2",
-          "summary": "OpenAI 发布 Agents SDK v1.0.0-alpha.2，支持跨 worker 恢复对话和待审批操作、恢复 Codex 命令审批、配置工具执行钩子；这是构建可恢复、可审计 AI 代理的重要一步。",
-          "score": 7.4,
-          "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "SDK",
-        "OpenAI",
-        "Agents SDK",
-        "语音",
-        "Codex",
-        "开发者工具"
       ]
     },
     {
