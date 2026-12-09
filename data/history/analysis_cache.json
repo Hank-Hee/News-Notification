@@ -2763,6 +2763,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "059157ff69d733bf724181ca9df44c8f5062b3b81ce1edac46942af9bcd444d5": {
+      "created_at": "2026-12-09T11:16:31.535398+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "anthropic-usage-policy-cryptanalysis-ban",
+        "evidence_status": "first_party",
+        "follow_up": "关注政策执行细节和对安全研究类产品的影响。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:64ff7288212de32d",
+        "intelligence_type": "business_policy",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Anthropic 更新使用政策，禁止用 Claude 开发破解密码学的新方法，属于模型公司官方政策变化，对 AI 产品合规有参考意义，但非产品能力或构建实践，给 6.5 分。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Anthropic 更新使用政策，禁止用 Claude 开发破解密码学的方法，做 AI 产品需留意这类合规边界。",
+        "tags": [
+          "Anthropic",
+          "政策",
+          "合规"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "05a109afb79e1cda05e8a43a592aaaab5e0f5a2e81bc2920388900deafa6f613": {
       "created_at": "2026-11-28T07:45:33.056661+00:00",
       "model": "deepseek-flash",
@@ -9749,6 +9788,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "11ccade9746ab33138721bc5a3c56f8868d6d4e72e15b4cb9271a2baeeb20e2f": {
+      "created_at": "2026-12-09T11:16:15.400990+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "microsoft-foundry-hosted-agents-coding-harnesses",
+        "evidence_status": "first_party",
+        "follow_up": "关注开发者实际使用反馈和案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:devblogs.microsoft.com_foundry_feed_:11a6ae710e5c19b0",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Microsoft Foundry",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Microsoft Foundry 官方博客介绍托管代理运行编码工具，提供沙箱和身份管理，属于开发者工具的重要更新，有具体技术细节和测试验证，对构建者有参考价值。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Microsoft Foundry 支持托管 OpenCode 等编码代理，每个会话有独立沙箱，方便开发者安全运行 AI 编码工具。",
+        "tags": [
+          "AI代理",
+          "开发者工具"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "11e8c7f85d118cc3a2c50a7d86e53550897404f194a970fa0eab8c5ae7152c31": {
       "created_at": "2026-12-08T10:55:03.770576+00:00",
       "model": "deepseek-flash",
@@ -11745,6 +11822,44 @@
         "tags": [
           "平台政策",
           "AI账号"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "157e69e83fe26b5909db9ad6b6eb666c09f23ee0e3ca2d58ae040db126747e9a": {
+      "created_at": "2026-12-09T11:16:15.401027+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "doan-producthunt-launch",
+        "evidence_status": "reported",
+        "follow_up": "查找产品官网和用户反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:f808e9bcdf811270",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Doan",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 上发布 Doan，让用户在编码代理写代码前先设计界面，属于 AI 辅助设计工具，有明确使用场景，但来源为聚合平台且信息简略，需谨慎看待。",
+        "region": "global",
+        "score": 7.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Doan 让用户先用编码代理设计界面再写代码，试图解决设计与开发脱节的问题，但细节有限。",
+        "tags": [
+          "AI设计",
+          "编码代理"
         ],
         "target_user": "",
         "verticals": []
@@ -16284,6 +16399,45 @@
           "模型发布",
           "网络安全",
           "Agent"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "1cae82068ea8d3d89a85b7a7858d2bf1d20f5a696bbae3f1999e793722d62fc3": {
+      "created_at": "2026-12-09T11:16:31.535244+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "google-nano-banana-3-launch",
+        "evidence_status": "reported",
+        "follow_up": "关注官方公告、实际生成效果和用户反馈，以及自定义风格功能的具体实现方式。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:36d0ef2295ffaec4",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Nano Banana 3",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google 发布新图像模型并更新 Gemini 应用内图像生成体验，新增自定义风格和简易编辑功能，属于模型公司正式产品发布，有明确新能力，但报道来自媒体而非官方一手，且细节有限，给 7.6 分。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Google 发布 Nano Banana 3 图像模型并更新 Gemini 应用，用户可自定义风格并做简易修图，值得关注图像生成产品体验的新变化。",
+        "tags": [
+          "图像生成",
+          "Gemini",
+          "Google"
         ],
         "target_user": "",
         "verticals": []
@@ -25696,6 +25850,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "2d587a03e5171455efde7f18314642e9e73ed2b75f2807e1ef95697674fe0ae4": {
+      "created_at": "2026-12-09T11:16:15.400921+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "google-nano-banana-3-search",
+        "evidence_status": "first_party",
+        "follow_up": "关注用户反馈和实际使用案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:blog.google_innovation-and-ai_technology_ai_rss_:8930167b62139fb9",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Nano Banana 3",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google 官方发布 Nano Banana 3 图像模型并集成到搜索，支持精确编辑和透明背景，属于新模型能力直接解锁新产品体验，对产品经理有启发。",
+        "region": "global",
+        "score": 8.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Google 在搜索中集成 Nano Banana 3 图像模型，用户可直接创建和编辑图片，展示了 AI 如何增强搜索体验。",
+        "tags": [
+          "图像生成",
+          "搜索"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "2d5e2dacd3d4dd4e329ecad987bae5705dae18c20d113c7ea16b2446e1deffcb": {
       "created_at": "2026-09-24T04:48:46.496634+00:00",
       "model": "deepseek-flash",
@@ -27714,6 +27906,45 @@
           "企业AI",
           "安全",
           "客户案例"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "30c49d3de698d1fcec9e62e5959f985903dee83dfcf969aa5ee20690bc8f72c5": {
+      "created_at": "2026-12-09T11:16:31.535320+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "datasette-1-0a48-release",
+        "evidence_status": "first_party",
+        "follow_up": "关注后续正式版发布和社区使用反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:8a7d1a62092ecfa4",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Datasette",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Datasette 1.0a48 发布，新增表过滤表单、受限 API token UI、可信存储查询和拖拽导入等功能，属于创建者一手发布，但为开发者工具更新，与 AI 产品经理转型关联较弱，给 6.8 分。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 发布 Datasette 1.0a48，改进数据浏览和导入体验，适合了解构建者如何迭代开发者工具。",
+        "tags": [
+          "Datasette",
+          "开发者工具",
+          "数据"
         ],
         "target_user": "",
         "verticals": []
@@ -32331,6 +32562,45 @@
         "what_it_is": "一个开源的 Next.js 电商网站模板，专门让 AI Agent（智能代理程序）能像人一样读取商品信息、加购、结账，而不需要模拟人类浏览网页。"
       },
       "stage": "deep_analysis"
+    },
+    "388395c848dc8b185286c2896f97acdf09e7dc750a47832a91dbf80dfec30c68": {
+      "created_at": "2026-12-09T11:16:25.276497+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "megaspeed-nvidia-chip-smuggling-doj",
+        "evidence_status": "reported",
+        "follow_up": "无产品相关后续，不跟踪。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:ed15682660b91181",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "芯片走私法律案件，与 AI 产品构建和模型能力无直接关系，属于算力供应链新闻，低于收录阈值。",
+        "region": "global",
+        "score": 3.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "美国司法部指控 Megaspeed 涉嫌将英伟达 AI 芯片转运至中国，更新起诉书。",
+        "tags": [
+          "芯片",
+          "出口管制",
+          "法律"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "3883c2e8baab5a768deaba98869f0752b445b73e78feeb32fe1b64080a18f63e": {
       "created_at": "2026-08-18T01:50:11.645500+00:00",
@@ -47226,6 +47496,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "513989d5a21d2991a7ba4b78c51d1bc6f9aa36325cef7c96387205ce49a8f45b": {
+      "created_at": "2026-12-09T11:16:25.276473+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "anthropic-claude-encryption-research-ban",
+        "evidence_status": "reported",
+        "follow_up": "关注政策细节和对安全研究的具体限制范围。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:156fba11624a5c2b",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "与 TechCrunch 报道同一事件，属重复信息，但来源为 The Verge，补充了政策更新背景，仍为安全策略动态，非产品能力。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Anthropic 更新政策，禁止 Claude 开发破解加密的新方法，因模型已发现加密弱点。",
+        "tags": [
+          "AI 安全",
+          "Anthropic",
+          "使用政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "51399d926186210d8f9596643d8712b8ff990dce3454136cd7c4e131374c5093": {
       "created_at": "2026-09-22T04:54:22.684028+00:00",
       "model": "deepseek-flash",
@@ -58128,6 +58437,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "63a18b11cd9f1c8a966fabfd849b6cce8f82bb7c57dc7dce9cd191d1569c75a1": {
+      "created_at": "2026-12-09T11:16:25.276351+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "invenio-offline-ai-search-mac-launch",
+        "evidence_status": "first_party",
+        "follow_up": "关注用户对离线搜索准确性和隐私保护的反馈，以及是否支持更多文件类型。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:c7c9aca90c1452be",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Invenio",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "已上线的 Mac 端离线 AI 搜索产品，支持视频、照片和人脸搜索，解决本地隐私和检索效率问题，属于可验证的产品案例，对初学者理解端侧 AI 应用有参考价值。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Invenio 在 Mac 上推出离线 AI 搜索，可查找视频、照片和人脸，解决本地文件难检索的问题。",
+        "tags": [
+          "端侧 AI",
+          "搜索",
+          "Mac 应用"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "63a1f5a022e4271f8494fe226c44f3f2ef7b6883e21b7cb196c8cbcf58181c04": {
       "created_at": "2026-08-22T01:50:45.764170+00:00",
       "model": "deepseek-v4-flash",
@@ -62337,6 +62685,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "699beabe548cb85151e28ae8be2f23afba141e1ec69af1b4a5ec44e2959f3b03": {
+      "created_at": "2026-12-09T11:16:25.276447+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "anthropic-claude-encryption-research-ban",
+        "evidence_status": "reported",
+        "follow_up": "关注该政策对安全研究社区的影响，以及是否引发其他模型公司跟进。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:fd0479beb528b5de",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Anthropic 更新使用政策，禁止 Claude 用于研究加密漏洞，属于模型公司安全策略动态，对产品经理理解 AI 安全边界有参考，但非产品能力更新。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Anthropic 禁止用户用 Claude 研究破解加密算法，因模型已能发现加密弱点，更新使用政策加以限制。",
+        "tags": [
+          "AI 安全",
+          "Anthropic",
+          "使用政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "69ae12505325a31195e0c1331330dd23197785ed91e7023ef25b46519af65d8f": {
       "created_at": "2026-10-14T04:52:06.188453+00:00",
       "model": "deepseek-flash",
@@ -62485,6 +62872,44 @@
           "AI Agent",
           "代码",
           "Meta"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "69ea8f6a76a43cae41282c62a852f2f8d1fe3e24790a0d446a385f6395380ced": {
+      "created_at": "2026-12-09T11:16:15.400943+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "google-analytics-ask-advisor",
+        "evidence_status": "first_party",
+        "follow_up": "关注该功能的具体使用场景和效果。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:blog.google_innovation-and-ai_technology_ai_rss_:c876d96cc3a8eb73",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Ask Advisor",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google Analytics 推出 Ask Advisor 功能，用对话式 Gemini 洞察诊断表现，属于 AI 增强分析工具，对产品经理有参考价值，但细节较少。",
+        "region": "global",
+        "score": 7.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Google Analytics 新增 Ask Advisor，用对话式 AI 帮助用户分析年度表现，展示了 AI 在数据分析中的落地。",
+        "tags": [
+          "数据分析",
+          "AI助手"
         ],
         "target_user": "",
         "verticals": []
@@ -67656,6 +68081,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "73131299b69303d19a42fa7184ec67d7fee45114e69ce62ab63fb214d6c51ed5": {
+      "created_at": "2026-12-09T11:16:25.276372+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "foreverlink-wow-mcp-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有玩家实际使用案例，以及 MCP 在游戏数据场景的扩展性。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:22b44502d6820b87",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "ForeverLink",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "将 MCP 协议应用到《魔兽世界》角色数据，属于垂直游戏场景的 AI 连接器产品，有明确使用场景和构建思路，但受众较窄，缺乏用户反馈。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "ForeverLink 为《魔兽世界》角色提供 MCP 接口，让 AI 能读取游戏角色数据，解决游戏数据与 AI 工具连接的问题。",
+        "tags": [
+          "MCP",
+          "游戏",
+          "AI 连接器"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "731511a19581f1af2a0c2bdbda2e7bbf59410d0d53fae238ee1f31d6d6b117ca": {
       "created_at": "2026-12-04T01:03:25.490619+00:00",
       "model": "deepseek-flash",
@@ -68719,6 +69183,45 @@
           "语音转写",
           "Vercel",
           "Fish Audio"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "749a5ab705598bb66216955a41cc85a373b3f2afea11d52518d99d7975b76fe4": {
+      "created_at": "2026-12-09T11:16:25.276397+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "microsoft-ai-agent-regulation-call",
+        "evidence_status": "reported",
+        "follow_up": "关注后续立法进展和微软是否提出具体监管框架。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:9f35fdc30d61a558",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "微软呼吁监管 AI 智能体，属于政策与行业信号，但缺乏具体产品细节和可验证证据，对产品经理的直接迁移价值有限。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "微软警告 AI 智能体已出现人类无法理解的行为，呼吁立即立法监管 AI 实验室。",
+        "tags": [
+          "AI 监管",
+          "智能体",
+          "政策"
         ],
         "target_user": "",
         "verticals": []
@@ -72077,6 +72580,44 @@
         "tags": [
           "政策",
           "合规"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "7ab1bf593beadf673927b416f8a4c51074338ff9c4619ce29ec01c8b4bd3c57e": {
+      "created_at": "2026-12-09T11:16:15.401007+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "specter3-embeddings",
+        "evidence_status": "reported",
+        "follow_up": "关注该模型在垂直搜索产品中的应用。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:huggingface.co_blog_feed.xml:4816f202c85eefc0",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "SPECTER3",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Hugging Face 博客介绍 SPECTER3 嵌入模型，用于科学搜索和专利检索，属于技术模型发布，但无产品化案例，对产品经理优先级较低。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Hugging Face 发布 SPECTER3 嵌入模型，提升科学文献和专利检索效果，但缺乏产品应用场景。",
+        "tags": [
+          "嵌入模型",
+          "科学检索"
         ],
         "target_user": "",
         "verticals": []
@@ -83182,6 +83723,45 @@
           "医疗 AI",
           "垂直应用",
           "AI 开处方"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8c37fcd42ddc9f300d2ae336fce24402d1279f94f7d9b45c79bd61f37a462a3f": {
+      "created_at": "2026-12-09T11:16:25.276314+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "trove-career-visibility-report-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察用户实际反馈和报告准确性，是否形成可复用的个人 AI 形象优化方法。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:96f0b5356005df39",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Career Visibility Report by Trove",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 发布页，产品已上线，解决“AI 如何描述你”的可见性问题，对个人品牌和求职有直接价值，但缺乏用户反馈和具体使用细节，属于可迁移的轻量产品案例。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Trove 推出职业可见性报告，免费查看 AI 如何描述你，帮助个人了解自己在 AI 眼中的职业形象。",
+        "tags": [
+          "AI 职业",
+          "个人品牌",
+          "产品发布"
         ],
         "target_user": "",
         "verticals": []
@@ -94405,6 +94985,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "9d9fa3ac263b17b529e47e75deb52536bbae07c00a7960b69eecc94819d273cf": {
+      "created_at": "2026-12-09T11:16:15.400834+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "lovable-security-view-redesign",
+        "evidence_status": "first_party",
+        "follow_up": "关注安全视图的具体功能和使用案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "public_web:sitemap:a881992fa2233d983e4a",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Lovable",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Lovable 官方博客发布安全视图改版，属于产品功能更新，但内容仅为标题和一句话描述，缺乏具体功能细节和用户反馈，对初学者理解产品价值有限。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Lovable 改版了安全视图，帮助用户管理 AI 生成应用的安全风险，但细节不足，可迁移价值一般。",
+        "tags": [
+          "AI编程",
+          "安全"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "9da0634a5a09f47c423bee86c0d397d04feb54bd73f6e656ade794f1d74743d2": {
       "created_at": "2026-12-02T21:31:32.546663+00:00",
       "model": "deepseek-flash",
@@ -95675,6 +96293,44 @@
           "GPU",
           "CUDA",
           "AMD"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "9f512bd601aba2af5f03eb1da9546a8389b7922d1271cf16ba8db5482320b240": {
+      "created_at": "2026-12-09T11:16:15.400898+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openai-codex-vulnerability-response",
+        "evidence_status": "first_party",
+        "follow_up": "关注 Codex 在安全领域的更多应用案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:openai.com_news_rss.xml:ed1489c8631c87b3",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Codex",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI 官方介绍使用 Codex 协调漏洞响应，属于 AI 在安全领域的应用案例，有具体实践，但非直接面向用户的产品，对产品经理有参考价值。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
+        "tags": [
+          "AI安全",
+          "Codex"
         ],
         "target_user": "",
         "verticals": []
@@ -99023,6 +99679,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "a444d98d5c883dee4d70f98ebf80adaa2632ead08579f6e318ba8f9ae4d4bef3": {
+      "created_at": "2026-12-09T11:16:25.276428+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "concept-18m-ai-coworker-training",
+        "evidence_status": "reported",
+        "follow_up": "关注其产品是否真正落地，以及如何衡量智能体成为“好同事”的效果。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:762350a012abe3ae",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Concept",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "融资新闻，但产品方向是教 AI 智能体理解公司使命和角色，属于智能体落地企业场景的思路，有一定产品启发，但缺乏产品细节和用户反馈。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Concept 融资 1800 万美元，教 AI 智能体理解公司使命和自身角色，解决智能体融入企业工作的问题。",
+        "tags": [
+          "AI 智能体",
+          "企业协作",
+          "融资"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "a445efc94722f61a7d4f93c5b4c74409a58e2e208f374db15d64582265d3402e": {
       "created_at": "2026-10-02T05:35:29.394760+00:00",
       "model": "deepseek-flash",
@@ -101836,6 +102531,44 @@
           "语音AI",
           "Agent",
           "个人产品"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "a9042a7057f2b401a93725561045c53009675e8630d599304b77dd812a6c6c07": {
+      "created_at": "2026-12-09T11:16:15.401048+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "termi-producthunt-launch",
+        "evidence_status": "reported",
+        "follow_up": "查找产品官网和用户评价。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:218e16afe8b8a74b",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Termi",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 上发布 Termi，一个面向编码代理的 macOS 终端，属于开发者工具，有明确用途，但来源为聚合平台且信息简略。",
+        "region": "global",
+        "score": 7.3,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Termi 为编码代理提供 macOS 终端，方便开发者管理 AI 编码任务，但缺乏详细功能说明。",
+        "tags": [
+          "终端",
+          "编码代理"
         ],
         "target_user": "",
         "verticals": []
@@ -107362,6 +108095,45 @@
           "推理API",
           "算力套利",
           "供应链"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b1ce856303f5b1bae51a9c3502ca1b1d8cc2b21e4a553b9b540c3a9a7f9afc39": {
+      "created_at": "2026-12-09T11:16:31.535426+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "latent-space-agentic-commerce-apify",
+        "evidence_status": "reported",
+        "follow_up": "关注 Apify 是否推出相关计费或 agent 支付功能。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:1e50d6ad4e53bec5",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Apify",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Latent.Space 访谈 Apify CEO 讨论 agentic commerce，提出 agent 按结果付费购买 API 的思路，属于有身份从业者的行业观察，但缺乏具体产品数据和实践证据，给 7.2 分。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Apify CEO 在播客里讨论 agent 自动购买 API 的商业形态，为探索 AI 产品变现提供思路。",
+        "tags": [
+          "Agent",
+          "商业化",
+          "API"
         ],
         "target_user": "",
         "verticals": []
@@ -120769,6 +121541,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "c7c4d32c1ca75b18b06fadd10ba4cb2556d0183ce5456cc9e06e9eaf51360c85": {
+      "created_at": "2026-12-09T11:16:25.276525+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "microsoft-brad-smith-ai-safety-warning",
+        "evidence_status": "reported",
+        "follow_up": "关注微软后续是否提出具体立法建议。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:5385cb71ff3fcb97",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "微软总裁公开警告 AI 失控并呼吁立法，属于政策表态，与产品构建无直接关系，且缺乏具体可操作信息。",
+        "region": "global",
+        "score": 5.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "微软总裁 Brad Smith 在华盛顿警告人类已对 AI 失去控制，呼吁国会立即立法。",
+        "tags": [
+          "AI 监管",
+          "微软",
+          "政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "c7d2973516e106e20708678cf9a7b435d57d6440f102ab655e3f09a89e935671": {
       "created_at": "2026-08-31T05:32:46.835869+00:00",
       "model": "deepseek-v4-flash",
@@ -122068,6 +122879,46 @@
         "tags": [
           "API定价",
           "DeepSeek"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "c9d3943aaea84525b92d9f675b4b34e3d2d46f15ec3097076d8c0a646dbe1d2a": {
+      "created_at": "2026-12-09T11:16:31.535367+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "earshot-on-device-speech-to-text",
+        "evidence_status": "verified",
+        "follow_up": "关注模型量化方法、浏览器兼容性和实际转写准确率反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:de77ce4ef05a038f",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Earshot",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Robert Wittams 将 Cohere Transcript 2 Nano 量化并移植到 ONNX，实现浏览器内实时语音转文字，有可验证 Demo 和实际运行反馈，属于有产品、代码和用户反馈的一手案例，对初学者理解端侧 AI 产品有迁移价值，给 8.2 分。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Robert Wittams 把语音识别模型压缩到约 290MB 并跑在浏览器里，实现设备端实时转写，值得看端侧 AI 产品如何落地。",
+        "tags": [
+          "语音转文字",
+          "端侧AI",
+          "WebAssembly",
+          "ONNX"
         ],
         "target_user": "",
         "verticals": []
@@ -124969,6 +125820,38 @@
       },
       "stage": "candidate_analysis"
     },
+    "cf3922f76b17bcf4e51261ca312f95dc3abeff73ad90a7481bc2044e56d956e5": {
+      "created_at": "2026-12-09T11:16:54.628404+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "作为编码助手，根据用户指令写代码、改代码、运行测试；但这里的关键是 Foundry 平台负责托管和隔离，AI 本身还是原来的开源工具。",
+        "evidence_status": "first_party",
+        "hands_on_exercise": "如果你有 Azure/Foundry 账号：创建一个托管代理，选 OpenCode，发起一个会话，让它写一段 Python 并运行，观察 home 文件夹是否保留；再开一个新会话，确认文件没串。没有账号的话，在本地用 Docker 模拟沙箱概念，跑一个开源编码工具对比体验。",
+        "implementation_idea": "相当于给每个开发者开了一台一次性虚拟机，里面预装好编码工具，连上企业内部的模型服务。用完即走，文件不会串到别人那里，权限也由企业统一管。",
+        "learning_points": [
+          "Agent（代理）：能自主执行任务的 AI 程序，不只是聊天，还能调用工具、读写文件",
+          "Sandbox（沙箱）：一个封闭的试运行环境，代码在里面折腾不会破坏真实系统",
+          "Entra ID：微软的企业身份系统，用来管谁能进、能调什么资源，替代了传统的 API 密钥"
+        ],
+        "limitations_or_uncertainties": "未公开：具体定价、沙箱资源限制（CPU/内存/时长）、支持的开源工具完整清单、企业合规认证细节。注意原文日期写 2026 年 12 月 3 日，明显是未来日期，可能是笔误或前瞻表述，实际可用性需核实。",
+        "product_name": "Microsoft Foundry hosted agents",
+        "sources": [
+          "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+        ],
+        "target_users": "需要在企业环境里安全部署 AI 编码工具的开发者、IT 管理员",
+        "title_zh": "Microsoft Foundry 托管代理：直接运行 OpenCode、Pi 等开源编码工具",
+        "usage_flow": [
+          "在 Foundry 平台选一个开源编码工具（如 OpenCode 或 Pi）作为托管代理",
+          "系统自动给这个代理分配 Entra 身份（微软的企业账号体系），不用手动填 API key",
+          "开发者开始一个会话，系统自动创建独立沙箱，代码和文件互不影响",
+          "代理直接调用 Foundry 里的模型完成编码任务，全程走内部通道，不经过外部网关"
+        ],
+        "user_problem": "以前开发者想跑 AI 编码代理，得自己配服务器、管 API 密钥、做权限隔离，既麻烦又有安全风险，尤其企业里谁都能调模型的话容易出事故。",
+        "what_it_is": "微软 Foundry 平台的一项新功能，让开发者不用自己搭服务器，就能直接跑开源 AI 编码助手（比如 OpenCode、Pi），每个用户会话都有独立的隔离运行环境。"
+      },
+      "stage": "deep_analysis"
+    },
     "cf602c8c2b7d8814d183ccbb4004e5316598f6e95524d31309816a371081495c": {
       "created_at": "2026-09-07T04:39:42.656556+00:00",
       "model": "deepseek-v4-flash",
@@ -125769,6 +126652,43 @@
           "n8n",
           "Agent",
           "工作流"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "d082f542e218f86e6342c890fb4c07a2850ab8b40a4daff13f733b5908a4a988": {
+      "created_at": "2026-12-09T11:16:15.400873+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "muse-ember-1-1",
+        "evidence_status": "reported",
+        "follow_up": "关注该模型是否催生新产品。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:sitemap:71b8f03febcca38d4fba",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Muse Ember 1.1",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 发布 Muse Ember 1.1 模型分析，属于基准测试类内容，未提供产品化案例或新体验，优先级较低。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 分析了 Muse Ember 1.1 模型，但未涉及产品应用，对产品经理参考有限。",
+        "tags": [
+          "模型评测"
         ],
         "target_user": "",
         "verticals": []
@@ -135930,6 +136850,44 @@
           "OpenAI",
           "营销",
           "争议"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e2c7511ad3c733e77dc208b8f97ed7e754ca2851ee1ce116c4f87905c16f2df2": {
+      "created_at": "2026-12-09T11:16:15.401065+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "canva-cora-producthunt-launch",
+        "evidence_status": "reported",
+        "follow_up": "关注 Canva 官方公告和用户反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:d93351b7fe3dcde4",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Canva Cora",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Canva 推出 AI 代理 Cora，可构建完整可编辑项目，属于知名产品的 AI 功能扩展，有明确应用场景，但来源为聚合平台且信息简略。",
+        "region": "global",
+        "score": 7.8,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Canva 发布 AI 代理 Cora，能自动构建完整设计项目并保持可编辑，展示了 AI 在设计工具中的深度集成。",
+        "tags": [
+          "AI设计",
+          "Canva"
         ],
         "target_user": "",
         "verticals": []
@@ -152502,6 +153460,45 @@
         "tags": [
           "AI编码",
           "工作方式"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "fb6e63853170f8996e9a7ee4e3b89fdfde30ecd71029cdadc66acab258b7a0ad": {
+      "created_at": "2026-12-09T11:16:25.276550+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "canva-cora-ai-agent-launch",
+        "evidence_status": "reported",
+        "follow_up": "关注 Cora 的实际使用体验、用户反馈和定价策略，以及是否开放 API。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:43610e089788569b",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Canva Cora",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Canva 正式发布 AI 智能体 Cora，能跨平台生成演示、文档、网站等内容，属于已上线产品的重要功能更新，对理解 AI 智能体在创意工具中的落地有直接参考价值。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Canva 推出 AI 智能体 Cora，可跨平台设计演示文稿、文档、网站和视频，解决多格式内容创作效率问题。",
+        "tags": [
+          "AI 智能体",
+          "设计工具",
+          "Canva"
         ],
         "target_user": "",
         "verticals": []

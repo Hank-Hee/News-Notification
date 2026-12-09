@@ -1,61 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T10:55:40.691953+00:00",
+  "updated_at": "2026-12-09T11:16:54.653449+00:00",
   "products": [
-    {
-      "product_id": "product-2fa96537f1b94bb6",
-      "product_name": "Cohere Transcribe 2",
-      "builder_name": "Simon Willison",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "occurrence_count": 1,
-      "intelligence_type": "product_case",
-      "evidence_status": "reported",
-      "target_user": "想快速验证语音转录效果的产品经理、开发者，以及需要在本地跑语音识别的用户",
-      "user_problem": "Cohere 新发布的语音转文字模型本身不支持",
-      "what_it_is": "一个能在浏览器里实时把说话转成文字的网页工具，基于 Cohere 新开源的语音模型，由知名开发者 Simon Willison 用 AI 辅助快速搭成。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 8.5,
-      "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
-      "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "sources": [
-        {
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-          "title": "A web app for running live transcription through Cohere Transcribe 2",
-          "source_type": "rss",
-          "published_at": "2026-12-07T21:46:56+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "cohere-transcribe-2-web-app",
-          "date": "2026-12-08",
-          "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
-          "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
-          "score": 8.5,
-          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "语音转录",
-        "Cohere",
-        "快速原型"
-      ]
-    },
     {
       "product_id": "product-ad622ec78fff4de7",
       "product_name": "Hoopsalytics",
       "builder_name": "Lenny Rachitsky",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "occurrence_count": 1,
       "intelligence_type": "product_case",
       "evidence_status": "first_party",
@@ -111,6 +63,566 @@
         "垂直AI",
         "体育",
         "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-3ccd91d48161b335",
+      "product_name": "Microsoft Foundry hosted agents",
+      "builder_name": "Muzz Imam",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要在企业环境里安全部署 AI 编码工具的开发者、IT 管理员",
+      "user_problem": "以前开发者想跑 AI 编码代理，得自己配服务器、管 API 密钥、做权限隔离，既麻烦又有安全风险，尤其企业里谁都能调模型的话容易出事故。",
+      "what_it_is": "微软 Foundry 平台的一项新功能，让开发者不用自己搭服务器，就能直接跑开源 AI 编码助手（比如 OpenCode、Pi），每个用户会话都有独立的隔离运行环境。",
+      "ai_role": "作为编码助手，根据用户指令写代码、改代码、运行测试；但这里的关键是 Foundry 平台负责托管和隔离，AI 本身还是原来的开源工具。",
+      "implementation_idea": "相当于给每个开发者开了一台一次性虚拟机，里面预装好编码工具，连上企业内部的模型服务。用完即走，文件不会串到别人那里，权限也由企业统一管。",
+      "hands_on_exercise": "如果你有 Azure/Foundry 账号：创建一个托管代理，选 OpenCode，发起一个会话，让它写一段 Python 并运行，观察 home 文件夹是否保留；再开一个新会话，确认文件没串。没有账号的话，在本地用 Docker 模拟沙箱概念，跑一个开源编码工具对比体验。",
+      "limitations_or_uncertainties": "未公开：具体定价、沙箱资源限制（CPU/内存/时长）、支持的开源工具完整清单、企业合规认证细节。注意原文日期写 2026 年 12 月 3 日，明显是未来日期，可能是笔误或前瞻表述，实际可用性需核实。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Microsoft Foundry 支持托管 OpenCode 等编码代理，每个会话有独立沙箱，方便开发者安全运行 AI 编码工具。",
+      "title": "Microsoft Foundry 托管代理：直接运行 OpenCode、Pi 等开源编码工具",
+      "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "sources": [
+        {
+          "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+          "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+          "source_type": "rss",
+          "published_at": "2026-12-08T14:34:28+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "microsoft-foundry-hosted-agents-coding-harnesses",
+          "date": "2026-12-09",
+          "title": "Microsoft Foundry 托管代理：直接运行 OpenCode、Pi 等开源编码工具",
+          "summary": "Microsoft Foundry 支持托管 OpenCode 等编码代理，每个会话有独立沙箱，方便开发者安全运行 AI 编码工具。",
+          "score": 8.2,
+          "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+        }
+      ],
+      "usage_flow": [
+        "在 Foundry 平台选一个开源编码工具（如 OpenCode 或 Pi）作为托管代理",
+        "系统自动给这个代理分配 Entra 身份（微软的企业账号体系），不用手动填 API key",
+        "开发者开始一个会话，系统自动创建独立沙箱，代码和文件互不影响",
+        "代理直接调用 Foundry 里的模型完成编码任务，全程走内部通道，不经过外部网关"
+      ],
+      "learning_points": [
+        "Agent（代理）：能自主执行任务的 AI 程序，不只是聊天，还能调用工具、读写文件",
+        "Sandbox（沙箱）：一个封闭的试运行环境，代码在里面折腾不会破坏真实系统",
+        "Entra ID：微软的企业身份系统，用来管谁能进、能调什么资源，替代了传统的 API 密钥"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI代理",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-94ba6fd00495567f",
+      "product_name": "Canva Cora",
+      "builder_name": "Emma Roth",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Canva 推出 AI 智能体 Cora，可跨平台设计演示文稿、文档、网站和视频，解决多格式内容创作效率问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Canva 推出 AI 智能体 Cora，可跨平台设计演示文稿、文档、网站和视频，解决多格式内容创作效率问题。",
+      "title": "Canva’s new AI agent can design across its entire platform",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "source_type": "rss",
+          "published_at": "2026-12-08T18:00:00+00:00"
+        },
+        {
+          "url": "https://www.producthunt.com/products/canva",
+          "title": "Canva Cora",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "canva-cora-ai-agent-launch",
+          "date": "2026-12-09",
+          "title": "Canva’s new AI agent can design across its entire platform",
+          "summary": "Canva 推出 AI 智能体 Cora，可跨平台设计演示文稿、文档、网站和视频，解决多格式内容创作效率问题。",
+          "score": 8.2,
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI 智能体",
+        "设计工具",
+        "Canva"
+      ]
+    },
+    {
+      "product_id": "product-288bf18eda4150ec",
+      "product_name": "Earshot",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Robert Wittams 把语音识别模型压缩到约 290MB 并跑在浏览器里，实现设备端实时转写，值得看端侧 AI 产品如何落地。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Robert Wittams 把语音识别模型压缩到约 290MB 并跑在浏览器里，实现设备端实时转写，值得看端侧 AI 产品如何落地。",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "title": "Earshot: speech to text that stays on your device",
+          "source_type": "rss",
+          "published_at": "2026-12-08T22:38:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "earshot-on-device-speech-to-text",
+          "date": "2026-12-09",
+          "title": "Earshot: speech to text that stays on your device",
+          "summary": "Robert Wittams 把语音识别模型压缩到约 290MB 并跑在浏览器里，实现设备端实时转写，值得看端侧 AI 产品如何落地。",
+          "score": 8.2,
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "语音转文字",
+        "端侧AI",
+        "WebAssembly",
+        "ONNX"
+      ]
+    },
+    {
+      "product_id": "product-c107bf6165edde29",
+      "product_name": "Nano Banana 3",
+      "builder_name": "Google AI",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 在搜索中集成 Nano Banana 3 图像模型，用户可直接创建和编辑图片，展示了 AI 如何增强搜索体验。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.0,
+      "summary": "Google 在搜索中集成 Nano Banana 3 图像模型，用户可直接创建和编辑图片，展示了 AI 如何增强搜索体验。",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "source_type": "rss",
+          "published_at": "2026-12-08T17:00:00+00:00"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-nano-banana-3-search",
+          "date": "2026-12-09",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "summary": "Google 在搜索中集成 Nano Banana 3 图像模型，用户可直接创建和编辑图片，展示了 AI 如何增强搜索体验。",
+          "score": 8.0,
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "图像生成",
+        "搜索"
+      ]
+    },
+    {
+      "product_id": "product-301a8abd6832569c",
+      "product_name": "Doan",
+      "builder_name": "Sinhyeok Kang",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Doan 让用户先用编码代理设计界面再写代码，试图解决设计与开发脱节的问题，但细节有限。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.5,
+      "summary": "Doan 让用户先用编码代理设计界面再写代码，试图解决设计与开发脱节的问题，但细节有限。",
+      "title": "Doan",
+      "url": "https://www.producthunt.com/products/doan",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/doan",
+          "title": "Doan",
+          "source_type": "rss",
+          "published_at": "2026-12-08T12:46:42+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "doan-producthunt-launch",
+          "date": "2026-12-09",
+          "title": "Doan",
+          "summary": "Doan 让用户先用编码代理设计界面再写代码，试图解决设计与开发脱节的问题，但细节有限。",
+          "score": 7.5,
+          "url": "https://www.producthunt.com/products/doan"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI设计",
+        "编码代理"
+      ]
+    },
+    {
+      "product_id": "product-9dfc8cc3855eb438",
+      "product_name": "Termi",
+      "builder_name": "Leonardo Lemos",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Termi 为编码代理提供 macOS 终端，方便开发者管理 AI 编码任务，但缺乏详细功能说明。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.3,
+      "summary": "Termi 为编码代理提供 macOS 终端，方便开发者管理 AI 编码任务，但缺乏详细功能说明。",
+      "title": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/termi-3",
+          "title": "Termi",
+          "source_type": "rss",
+          "published_at": "2026-12-08T17:51:12+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "termi-producthunt-launch",
+          "date": "2026-12-09",
+          "title": "Termi",
+          "summary": "Termi 为编码代理提供 macOS 终端，方便开发者管理 AI 编码任务，但缺乏详细功能说明。",
+          "score": 7.3,
+          "url": "https://www.producthunt.com/products/termi-3"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "终端",
+        "编码代理"
+      ]
+    },
+    {
+      "product_id": "product-e3f2a79678304c5f",
+      "product_name": "Codex",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-08-19",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 2,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "sources": [
+        {
+          "url": "https://openai.com/index/asana",
+          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
+          "source_type": "rss",
+          "published_at": "2026-08-18T07:00:00+00:00"
+        },
+        {
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "source_type": "rss",
+          "published_at": "2026-12-08T18:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "asana-codex-case-study",
+          "date": "2026-08-19",
+          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
+          "summary": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
+          "score": 8.0,
+          "url": "https://openai.com/index/asana"
+        },
+        {
+          "update_id": "openai-codex-vulnerability-response",
+          "date": "2026-12-09",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "summary": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
+          "score": 7.2,
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "案例",
+        "Codex",
+        "效率",
+        "AI安全"
+      ]
+    },
+    {
+      "product_id": "product-f1633055b81793cd",
+      "product_name": "Invenio",
+      "builder_name": "Igor Yusupov",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Invenio 在 Mac 上推出离线 AI 搜索，可查找视频、照片和人脸，解决本地文件难检索的问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Invenio 在 Mac 上推出离线 AI 搜索，可查找视频、照片和人脸，解决本地文件难检索的问题。",
+      "title": "Invenio",
+      "url": "https://www.producthunt.com/products/invenio",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/invenio",
+          "title": "Invenio",
+          "source_type": "rss",
+          "published_at": "2026-12-08T14:18:20+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "invenio-offline-ai-search-mac-launch",
+          "date": "2026-12-09",
+          "title": "Invenio",
+          "summary": "Invenio 在 Mac 上推出离线 AI 搜索，可查找视频、照片和人脸，解决本地文件难检索的问题。",
+          "score": 7.2,
+          "url": "https://www.producthunt.com/products/invenio"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "端侧 AI",
+        "搜索",
+        "Mac 应用"
+      ]
+    },
+    {
+      "product_id": "product-007f71a84141b91f",
+      "product_name": "Apify",
+      "builder_name": "Latent.Space",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "market_signal",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Apify CEO 在播客里讨论 agent 自动购买 API 的商业形态，为探索 AI 产品变现提供思路。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Apify CEO 在播客里讨论 agent 自动购买 API 的商业形态，为探索 AI 产品变现提供思路。",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "sources": [
+        {
+          "url": "https://latent.space/p/apify/",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "source_type": "rss",
+          "published_at": "2026-12-08T16:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "latent-space-agentic-commerce-apify",
+          "date": "2026-12-09",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "summary": "Apify CEO 在播客里讨论 agent 自动购买 API 的商业形态，为探索 AI 产品变现提供思路。",
+          "score": 7.2,
+          "url": "https://latent.space/p/apify/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "商业化",
+        "API"
+      ]
+    },
+    {
+      "product_id": "product-7e0a823188738f04",
+      "product_name": "Ask Advisor",
+      "builder_name": "Google AI",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google Analytics 新增 Ask Advisor，用对话式 AI 帮助用户分析年度表现，展示了 AI 在数据分析中的落地。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Google Analytics 新增 Ask Advisor，用对话式 AI 帮助用户分析年度表现，展示了 AI 在数据分析中的落地。",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sources": [
+        {
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "source_type": "rss",
+          "published_at": "2026-12-08T17:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-analytics-ask-advisor",
+          "date": "2026-12-09",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "summary": "Google Analytics 新增 Ask Advisor，用对话式 AI 帮助用户分析年度表现，展示了 AI 在数据分析中的落地。",
+          "score": 7.0,
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "数据分析",
+        "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-2fa96537f1b94bb6",
+      "product_name": "Cohere Transcribe 2",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "想快速验证语音转录效果的产品经理、开发者，以及需要在本地跑语音识别的用户",
+      "user_problem": "Cohere 新发布的语音转文字模型本身不支持",
+      "what_it_is": "一个能在浏览器里实时把说话转成文字的网页工具，基于 Cohere 新开源的语音模型，由知名开发者 Simon Willison 用 AI 辅助快速搭成。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.5,
+      "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
+      "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "source_type": "rss",
+          "published_at": "2026-12-07T21:46:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "cohere-transcribe-2-web-app",
+          "date": "2026-12-08",
+          "title": "Simon Willison 用 Cohere Transcribe 2 搭建实时语音转录 Web 应用",
+          "summary": "Simon Willison用Cohere新发布的Transcribe 2模型快速搭建实时转录Web应用，展示了从模型到产品的构建过程。",
+          "score": 8.5,
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "语音转录",
+        "Cohere",
+        "快速原型"
       ]
     },
     {
@@ -36566,54 +37078,6 @@
         "编程语言",
         "开源",
         "GPU编程"
-      ]
-    },
-    {
-      "product_id": "product-e3f2a79678304c5f",
-      "product_name": "Codex",
-      "builder_name": "OpenAI News",
-      "first_seen": "2026-08-19",
-      "last_seen": "2026-08-19",
-      "occurrence_count": 1,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 8.0,
-      "summary": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
-      "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-      "url": "https://openai.com/index/asana",
-      "sources": [
-        {
-          "url": "https://openai.com/index/asana",
-          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-          "source_type": "rss",
-          "published_at": "2026-08-18T07:00:00+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "asana-codex-case-study",
-          "date": "2026-08-19",
-          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-          "summary": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
-          "score": 8.0,
-          "url": "https://openai.com/index/asana"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "案例",
-        "Codex",
-        "效率"
       ]
     },
     {
