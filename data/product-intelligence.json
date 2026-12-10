@@ -1,13 +1,62 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T11:16:54.653449+00:00",
+  "updated_at": "2026-12-10T14:27:40.078115+00:00",
   "products": [
+    {
+      "product_id": "product-8a6e67199985e9f9",
+      "product_name": "datasette-llama-server",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.8,
+      "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "source_type": "rss",
+          "published_at": "2026-12-09T23:56:27+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-llama-server-local-llm-plugin",
+          "date": "2026-12-10",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+          "score": 8.8,
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "本地LLM",
+        "Datasette",
+        "Qwen",
+        "开源"
+      ]
+    },
     {
       "product_id": "product-ad622ec78fff4de7",
       "product_name": "Hoopsalytics",
       "builder_name": "Lenny Rachitsky",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "occurrence_count": 1,
       "intelligence_type": "product_case",
       "evidence_status": "first_party",
@@ -63,6 +112,327 @@
         "垂直AI",
         "体育",
         "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-1afc674244f4fc8b",
+      "product_name": "Gemini agent（工作版）",
+      "builder_name": "Jay Peters",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "企业用户、团队、个人办公者；需要 Google Workspace 环境",
+      "user_problem": "日常办公要在多个工具（邮件、日历、聊天、文档）之间反复切换，手动处理重复性任务（整理邮件、安排会议、查找信息）耗时且容易遗漏。",
+      "what_it_is": "Google 发布的云端 AI 代理，能在 Workspace、Slack 等办公工具里自动执行任务，还能让用户或团队创建小型专用代理（Minis）。",
+      "ai_role": "理解用户意图、拆解任务步骤、调用外部工具 API 执行操作、汇总结果返回给用户。",
+      "implementation_idea": "核心思路是'大模型 + 工具调用'：Gemini 作为大脑理解你说的话，然后像调度员一样自动调用 Gmail、Calendar、Slack 等工具的接口来完成动作，不需要你逐个打开 App 手动操作。Minis 则是把这套能力打包成针对特定场景的小模板。",
+      "hands_on_exercise": "30 分钟体验：打开 Gemini（个人免费版），尝试用自然语言指令让它帮你'总结这封邮件的重点并创建待办'，观察它是否能调用 Gmail/Calendar。若无法执行，记录它给出的回应方式，对比工作版 Agent 的自动化差异。",
+      "limitations_or_uncertainties": "具体支持哪些 Workspace 功能未详细列出；Minis 的创建方式、权限管控细节未公开；是否额外收费、企业版与个人版能力差异未说明；'云端运行'的具体数据安全机制未披露。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Google全球推出工作版Gemini代理，能在Workspace和Slack里执行任务，还允许用户自建专用Minis代理，值得看AI代理如何落地办公场景。",
+      "title": "Google 全球推出面向工作的 Gemini AI 代理，支持自建 Minis 专用代理",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "source_type": "rss",
+          "published_at": "2026-12-09T14:30:00+00:00"
+        },
+        {
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "title": "Gemini agent for business expands globally - The Keyword",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-gemini-agent-work-rollout",
+          "date": "2026-12-10",
+          "title": "Google 全球推出面向工作的 Gemini AI 代理，支持自建 Minis 专用代理",
+          "summary": "Google全球推出工作版Gemini代理，能在Workspace和Slack里执行任务，还允许用户自建专用Minis代理，值得看AI代理如何落地办公场景。",
+          "score": 8.2,
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        }
+      ],
+      "usage_flow": [
+        "用户在 Gemini 界面用自然语言下达任务指令，比如'整理本周重要邮件并安排跟进'",
+        "AI 代理自动调用 Workspace、Slack 等连接服务的权限，在云端执行多步骤操作",
+        "用户收到执行结果，可确认、修改或撤销",
+        "进阶：用户或团队配置专用 Minis 代理，针对特定重复场景自动化"
+      ],
+      "learning_points": [
+        "Agent（智能体）：不只是聊天回答，而是能'动手'执行多步骤任务的 AI，会自己调用工具完成目标",
+        "Function Calling（函数调用）：AI 识别出需要做什么后，自动触发外部程序接口（如发邮件、查日历）的机制",
+        "RAG（检索增强生成）：未明确提及，但办公场景常涉及先搜索企业内文档再回答，属于可能的支撑技术"
+      ],
+      "verticals": [],
+      "tags": [
+        "Gemini",
+        "AI Agent",
+        "办公自动化"
+      ]
+    },
+    {
+      "product_id": "product-a4ab1744dc50f056",
+      "product_name": "Metaview",
+      "builder_name": "Claire Vo",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Metaview CTO 讲述公司如何用Claude Code和内部编码代理Rook把AI采用率做到90%，并演示用自然语言查询实时公司数据。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Metaview CTO 讲述公司如何用Claude Code和内部编码代理Rook把AI采用率做到90%，并演示用自然语言查询实时公司数据。",
+      "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "source_type": "newsletter",
+          "published_at": "2026-12-09T13:02:44+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "metaview-ai-adoption-90pct",
+          "date": "2026-12-10",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "summary": "Metaview CTO 讲述公司如何用Claude Code和内部编码代理Rook把AI采用率做到90%，并演示用自然语言查询实时公司数据。",
+          "score": 8.2,
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI采用",
+        "内部工具",
+        "Agent",
+        "Claude Code"
+      ]
+    },
+    {
+      "product_id": "product-9907c9674a376f70",
+      "product_name": "ChatGPT",
+      "builder_name": "Stevie Bonifield",
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 2,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI给ChatGPT加了暴力风险对话干预功能，会警告、结束对话甚至暂停账户，测试中风险消息减少43%，值得看AI产品如何做安全干预。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "OpenAI给ChatGPT加了暴力风险对话干预功能，会警告、结束对话甚至暂停账户，测试中风险消息减少43%，值得看AI产品如何做安全干预。",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act",
+          "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
+          "source_type": "rss",
+          "published_at": "2026-10-05T18:08:39+00:00"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "source_type": "rss",
+          "published_at": "2026-12-09T23:19:04+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-textgrain-watermark-eu",
+          "date": "2026-10-06",
+          "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
+          "summary": "OpenAI 在 ChatGPT 和 Codex 里上线不可见文本水印，先面向欧盟用户，值得看 AI 生成内容溯源要求如何变成产品里的默认功能。",
+          "score": 7.2,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act"
+        },
+        {
+          "update_id": "chatgpt-violence-risk-interventions",
+          "date": "2026-12-10",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "summary": "OpenAI给ChatGPT加了暴力风险对话干预功能，会警告、结束对话甚至暂停账户，测试中风险消息减少43%，值得看AI产品如何做安全干预。",
+          "score": 7.2,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "水印",
+        "合规",
+        "ChatGPT",
+        "AI安全",
+        "产品功能"
+      ]
+    },
+    {
+      "product_id": "product-a5feae413ab2bd4a",
+      "product_name": "Astra",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "马自达与OpenAI合作，用Astra代理在汽车设计中做碰撞部件仿真和空气动力学改进，探索AI辅助工程设计。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "马自达与OpenAI合作，用Astra代理在汽车设计中做碰撞部件仿真和空气动力学改进，探索AI辅助工程设计。",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sources": [
+        {
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "source_type": "rss",
+          "published_at": "2026-12-09T16:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "mazda-openai-astra-automotive-design",
+          "date": "2026-12-10",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "summary": "马自达与OpenAI合作，用Astra代理在汽车设计中做碰撞部件仿真和空气动力学改进，探索AI辅助工程设计。",
+          "score": 7.2,
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "垂直AI",
+        "汽车设计",
+        "Agent",
+        "仿真"
+      ]
+    },
+    {
+      "product_id": "product-05dd02c3d538fb3c",
+      "product_name": "Policy Compass",
+      "builder_name": "Google AI",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 与南非合作设计Policy Compass，一个帮助政策制定者测试草案政策的AI研究助手。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Google 与南非合作设计Policy Compass，一个帮助政策制定者测试草案政策的AI研究助手。",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "source_type": "rss",
+          "published_at": "2026-12-09T17:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-policy-compass-south-africa",
+          "date": "2026-12-10",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "summary": "Google 与南非合作设计Policy Compass，一个帮助政策制定者测试草案政策的AI研究助手。",
+          "score": 7.0,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "垂直AI",
+        "政策",
+        "研究助手"
+      ]
+    },
+    {
+      "product_id": "product-b32066ba19bbff19",
+      "product_name": "Tavus PAL Portal",
+      "builder_name": "Rohan Chaubey",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Tavus 发布 PAL Portal，一个能对话、倾听和接单的线下 AI 终端，展示 AI 在实体门店点单场景的用法。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Tavus 发布 PAL Portal，一个能对话、倾听和接单的线下 AI 终端，展示 AI 在实体门店点单场景的用法。",
+      "title": "Tavus PAL Portal",
+      "url": "https://www.producthunt.com/products/tavus",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/tavus",
+          "title": "Tavus PAL Portal",
+          "source_type": "rss",
+          "published_at": "2026-12-09T17:58:32+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "tavus-pal-portal",
+          "date": "2026-12-10",
+          "title": "Tavus PAL Portal",
+          "summary": "Tavus 发布 PAL Portal，一个能对话、倾听和接单的线下 AI 终端，展示 AI 在实体门店点单场景的用法。",
+          "score": 7.0,
+          "url": "https://www.producthunt.com/products/tavus"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI终端",
+        "线下场景",
+        "Product Hunt"
       ]
     },
     {
@@ -23178,54 +23548,6 @@
         "群聊协作",
         "权限隔离",
         "产品设计"
-      ]
-    },
-    {
-      "product_id": "product-9907c9674a376f70",
-      "product_name": "ChatGPT",
-      "builder_name": "Stevie Bonifield",
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-10-06",
-      "occurrence_count": 1,
-      "intelligence_type": "model_capability",
-      "evidence_status": "reported",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "OpenAI 在 ChatGPT 和 Codex 里上线不可见文本水印，先面向欧盟用户，值得看 AI 生成内容溯源要求如何变成产品里的默认功能。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.2,
-      "summary": "OpenAI 在 ChatGPT 和 Codex 里上线不可见文本水印，先面向欧盟用户，值得看 AI 生成内容溯源要求如何变成产品里的默认功能。",
-      "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act",
-      "sources": [
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act",
-          "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
-          "source_type": "rss",
-          "published_at": "2026-10-05T18:08:39+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "openai-textgrain-watermark-eu",
-          "date": "2026-10-06",
-          "title": "OpenAI is adding text watermarking in ChatGPT and Codex",
-          "summary": "OpenAI 在 ChatGPT 和 Codex 里上线不可见文本水印，先面向欧盟用户，值得看 AI 生成内容溯源要求如何变成产品里的默认功能。",
-          "score": 7.2,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1004880/openai-chatgpt-text-watermarks-eu-ai-act"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "水印",
-        "合规",
-        "ChatGPT"
       ]
     },
     {
