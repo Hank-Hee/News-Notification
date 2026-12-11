@@ -1,7 +1,256 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:02:09.209006+00:00",
+  "updated_at": "2026-12-11T16:19:25.794742+00:00",
   "products": [
+    {
+      "product_id": "product-ad622ec78fff4de7",
+      "product_name": "Hoopsalytics",
+      "builder_name": "Lenny Rachitsky",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-12",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "篮球教练（从职业队到业余队）",
+      "user_problem": "一场比赛产生约 120 个数据点，但大多数教练不懂数据分析，看不懂这些数字该用来做什么；以前做一次对手球探分析要花 6 小时",
+      "what_it_is": "一个篮球数据分析平台，用 AI 把比赛统计数字转成教练能直接用的上场建议和训练方案",
+      "ai_role": "把原始数据翻译成教练语言：识别关键模式、推荐五人阵容、指出球员优缺点、生成对手分析；本质是'会篮球的翻译'",
+      "implementation_idea": "核心思路是'领域知识装进提示词里'。教练把自己看重的指标、术语、判断逻辑写成详细指令（prompt），让大模型按教练的思维方式解读数据，而不是让模型自己瞎猜数字什么意思",
+      "hands_on_exercise": "找一个你熟悉的领域（如健身、游戏、股票），用 Claude 或 ChatGPT：① 收集 10 行原始数据；② 写一段详细提示词，说明每个数字什么意思、你关心什么；③ 让 AI 输出一份'给外行看的建议报告'；④ 故意说一个判断错误，看 AI 会不会纠正你",
+      "limitations_or_uncertainties": "未公开具体使用的大模型版本、未公开定价模式、未公开数据上传方式（手动输入还是 API 对接）、Claude Code 在开发中的具体角色未详述",
+      "region": "global",
+      "score": 8.2,
+      "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
+      "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "source_type": "newsletter",
+          "published_at": "2026-12-07T16:01:47+00:00"
+        },
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "hoopsalytics-ai-assistant-coach-lenny",
+          "date": "2026-12-08",
+          "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
+          "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
+          "score": 8.2,
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+        }
+      ],
+      "usage_flow": [
+        "上传比赛数据或 box score（技术统计表）",
+        "AI 自动生成球探报告、阵容推荐、球员评估",
+        "教练查看报告，用球员熟悉的术语理解该练什么",
+        "教练根据实际判断覆盖或修正 AI 建议，再让模型重新生成"
+      ],
+      "learning_points": [
+        "Prompt Engineering（提示工程）：给 AI 的指令质量直接决定输出有没有用，同一组数据，提示词不同，结果可能从废话变成 actionable 建议",
+        "RAG（检索增强生成）：把领域知识（比如'pace 这个数字越大代表越慢'）提前告诉 AI，避免模型凭常识猜错",
+        "Function Calling（函数调用）：AI 不只是聊天，可以按固定格式输出结构化报告（阵容名单、训练要点），方便下游直接使用"
+      ],
+      "verticals": [],
+      "tags": [
+        "垂直AI",
+        "体育",
+        "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-2f7a0ff4b1d6b467",
+      "product_name": "Claude Code",
+      "builder_name": "claude-code-publisher[bot]",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-12",
+      "occurrence_count": 8,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要在终端里用自然语言操作代码的开发者，以及需要集中管控权限的企业团队",
+      "user_problem": "AI 编程时工作流中途崩溃或手动停止后得从头重来；企业里谁用什么模型、能访问哪些网站、哪些命令能跳过沙箱，缺乏统一管控入口",
+      "what_it_is": "Anthropic 出品的终端 AI 编程助手，能在命令行里理解代码库、改文件、跑命令",
+      "ai_role": "在终端里扮演'能读能写能跑命令的协作者'，同时受企业策略约束（模型切换、权限审批、沙箱限制）",
+      "implementation_idea": "把 Claude 模型包进一个终端应用里，通过 MCP（Model Context Protocol，一种让 AI 调用外部工具的开放协议）连接代码编辑器、文件系统、Git 等工具；企业管控靠'托管设置'从云端下发权限策略，本地终端实时校验",
+      "hands_on_exercise": "30 分钟：在本地终端装 Claude Code（`npm install -g @anthropic-ai/claude-code`），让它帮你新建一个 Python 项目、写个简单函数、跑测试；然后手动 `Ctrl+C` 中断，进 `/workflows` 按 `p` 恢复，观察已完成的步骤是否跳过",
+      "limitations_or_uncertainties": "子 Agent 并行时的任务拆分逻辑未公开细节；'自动模型切换'（如 Fable 5.2 切到 5.1）的触发阈值和 cryptanalysis 判定标准未公开；部分修复项（如 MCP 服务器 15 分钟跳过问题）的具体根因未说明",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Anthropic 发布 Claude Code v2.1.345，新增失败工作流恢复、企业身份登录和托管权限设置等功能；它展示了 AI 编程工具如何补全工作流和权限管理，对做 AI 产品有参考价值。",
+      "title": "Claude Code v2.1.345：失败工作流可恢复、企业身份登录与托管权限设置",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+          "title": "anthropics/claude-code released v2.1.319",
+          "source_type": "github",
+          "published_at": "2026-11-06T17:04:01+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+          "title": "anthropics/claude-code released v2.1.321",
+          "source_type": "github",
+          "published_at": "2026-11-09T19:22:30+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+          "title": "anthropics/claude-code released v2.1.323",
+          "source_type": "github",
+          "published_at": "2026-11-12T22:12:13+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+          "title": "anthropics/claude-code released v2.1.330",
+          "source_type": "github",
+          "published_at": "2026-11-20T22:32:56+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "title": "anthropics/claude-code released v2.1.331",
+          "source_type": "github",
+          "published_at": "2026-11-23T21:34:41+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+          "title": "anthropics/claude-code released v2.1.332",
+          "source_type": "github",
+          "published_at": "2026-11-25T01:32:14+00:00"
+        },
+        {
+          "url": "https://code.claude.com/",
+          "title": "Claude Code by Anthropic | AI coding agent and assistant",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://code.claude.com/docs/en/quickstart",
+          "title": "Quickstart - Claude Code Docs",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "title": "anthropics/claude-code released v2.1.333",
+          "source_type": "github",
+          "published_at": "2026-11-30T22:30:49+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+          "title": "anthropics/claude-code released v2.1.345",
+          "source_type": "github",
+          "published_at": "2026-12-10T22:04:55+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-code-v2.1.319",
+          "date": "2026-11-07",
+          "title": "anthropics/claude-code released v2.1.319",
+          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
+        },
+        {
+          "update_id": "claude-code-v2.1.321",
+          "date": "2026-11-10",
+          "title": "anthropics/claude-code released v2.1.321",
+          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
+          "score": 7.8,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+        },
+        {
+          "update_id": "claude-code-v2.1.323-code-mode",
+          "date": "2026-11-13",
+          "title": "anthropics/claude-code released v2.1.323",
+          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
+          "score": 7.6,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+        },
+        {
+          "update_id": "claude-code-v2-1-330",
+          "date": "2026-11-21",
+          "title": "anthropics/claude-code released v2.1.330",
+          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+        },
+        {
+          "update_id": "anthropic-claude-code-v2.1.331",
+          "date": "2026-11-24",
+          "title": "anthropics/claude-code released v2.1.331",
+          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+        },
+        {
+          "update_id": "claude-code-v2-1-332-mcp-skills",
+          "date": "2026-11-25",
+          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
+          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+        },
+        {
+          "update_id": "claude-code-v2.1.333",
+          "date": "2026-12-02",
+          "title": "anthropics/claude-code released v2.1.333",
+          "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+        },
+        {
+          "update_id": "claude-code-v2-1-345",
+          "date": "2026-12-12",
+          "title": "Claude Code v2.1.345：失败工作流可恢复、企业身份登录与托管权限设置",
+          "summary": "Anthropic 发布 Claude Code v2.1.345，新增失败工作流恢复、企业身份登录和托管权限设置等功能；它展示了 AI 编程工具如何补全工作流和权限管理，对做 AI 产品有参考价值。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+        }
+      ],
+      "usage_flow": [
+        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
+        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
+        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
+        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令",
+        "在终端装完 Claude Code 后运行 `claude login`，企业用户可选 Workforce Identity 或 Microsoft Entra ID 登录",
+        "用自然语言让 Claude 改代码、跑测试或启动子 Agent 并行处理任务",
+        "若工作流失败或按 `Ctrl+C` 停止，进 `/workflows` 按 `p` 恢复，已完成的 Agent 不会重复跑",
+        "企业管理员在后台设好权限规则（如允许自动访问哪些网站、谁能绕过沙箱），终端自动生效"
+      ],
+      "learning_points": [
+        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
+        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
+        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令",
+        "Agent：不只是聊天，而是能自己规划步骤、调用工具、执行动作并记住状态的 AI 系统",
+        "MCP（Model Context Protocol）：让 AI 安全地调用外部工具（如读文件、跑命令）的标准接口，相当于 AI 的'USB 扩展坞'",
+        "托管权限（Managed Settings）：企业从云端统一控制终端行为，而非每个开发者自己配置"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "MCP",
+        "开发者工具",
+        "AI 编程",
+        "模型更新",
+        "安全修复",
+        "Coding Agent",
+        "Claude Code",
+        "工具调用",
+        "企业功能",
+        "Coding",
+        "可观测性",
+        "Agent 工具",
+        "AI编程",
+        "代码审查"
+      ]
+    },
     {
       "product_id": "product-c34f39c7f30e68b6",
       "product_name": "Lovable",
@@ -107,69 +356,6 @@
         "内部工具",
         "Claude Code",
         "MCP"
-      ]
-    },
-    {
-      "product_id": "product-ad622ec78fff4de7",
-      "product_name": "Hoopsalytics",
-      "builder_name": "Lenny Rachitsky",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
-      "occurrence_count": 1,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "篮球教练（从职业队到业余队）",
-      "user_problem": "一场比赛产生约 120 个数据点，但大多数教练不懂数据分析，看不懂这些数字该用来做什么；以前做一次对手球探分析要花 6 小时",
-      "what_it_is": "一个篮球数据分析平台，用 AI 把比赛统计数字转成教练能直接用的上场建议和训练方案",
-      "ai_role": "把原始数据翻译成教练语言：识别关键模式、推荐五人阵容、指出球员优缺点、生成对手分析；本质是'会篮球的翻译'",
-      "implementation_idea": "核心思路是'领域知识装进提示词里'。教练把自己看重的指标、术语、判断逻辑写成详细指令（prompt），让大模型按教练的思维方式解读数据，而不是让模型自己瞎猜数字什么意思",
-      "hands_on_exercise": "找一个你熟悉的领域（如健身、游戏、股票），用 Claude 或 ChatGPT：① 收集 10 行原始数据；② 写一段详细提示词，说明每个数字什么意思、你关心什么；③ 让 AI 输出一份'给外行看的建议报告'；④ 故意说一个判断错误，看 AI 会不会纠正你",
-      "limitations_or_uncertainties": "未公开具体使用的大模型版本、未公开定价模式、未公开数据上传方式（手动输入还是 API 对接）、Claude Code 在开发中的具体角色未详述",
-      "region": "global",
-      "score": 8.2,
-      "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
-      "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
-      "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-      "sources": [
-        {
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "source_type": "newsletter",
-          "published_at": "2026-12-07T16:01:47+00:00"
-        },
-        {
-          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-          "source_type": "supplemental",
-          "published_at": ""
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "hoopsalytics-ai-assistant-coach-lenny",
-          "date": "2026-12-08",
-          "title": "两位篮球教练如何用 AI 决定谁上场、怎么训练",
-          "summary": "两位篮球教练在 Lenny 播客中展示他们用 AI 产品 Hoopsalytics 分析比赛数据，辅助决定谁上场和怎么训练，是垂直 AI 产品落地的真实案例。",
-          "score": 8.2,
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
-        }
-      ],
-      "usage_flow": [
-        "上传比赛数据或 box score（技术统计表）",
-        "AI 自动生成球探报告、阵容推荐、球员评估",
-        "教练查看报告，用球员熟悉的术语理解该练什么",
-        "教练根据实际判断覆盖或修正 AI 建议，再让模型重新生成"
-      ],
-      "learning_points": [
-        "Prompt Engineering（提示工程）：给 AI 的指令质量直接决定输出有没有用，同一组数据，提示词不同，结果可能从废话变成 actionable 建议",
-        "RAG（检索增强生成）：把领域知识（比如'pace 这个数字越大代表越慢'）提前告诉 AI，避免模型凭常识猜错",
-        "Function Calling（函数调用）：AI 不只是聊天，可以按固定格式输出结构化报告（阵容名单、训练要点），方便下游直接使用"
-      ],
-      "verticals": [],
-      "tags": [
-        "垂直AI",
-        "体育",
-        "AI助手"
       ]
     },
     {
@@ -4518,171 +4704,6 @@
         "Agent",
         "开发者工具",
         "文本润色"
-      ]
-    },
-    {
-      "product_id": "product-2f7a0ff4b1d6b467",
-      "product_name": "Claude Code",
-      "builder_name": "claude-code-publisher[bot]",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-02",
-      "occurrence_count": 7,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "有 Claude 订阅的开发者，需要在终端或 VS Code 里用 AI 辅助写代码、跑项目的人",
-      "user_problem": "以前 Claude Code 只能用它内置的工具，开发者想把自家 API、数据库、监控等外部服务接进来，得自己写复杂集成；现在第三方服务只要提供 MCP 服务器，就能像原生功能一样用",
-      "what_it_is": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
-      "ai_role": "Claude 作为编码 Agent，理解用户意图后，自动调用合适的 MCP 技能执行操作（如查数据库、调 API），并把结果带回对话继续推理",
-      "implementation_idea": "MCP（Model Context Protocol，模型上下文协议）是 Anthropic 推的开放标准，相当于给 AI 工具定了「USB-C 接口」。第三方服务按 MCP 标准暴露功能，Claude Code 作为客户端去连，把对方的能力翻译成用户看得懂的斜杠命令。这次更新就是把这个连接器从实验状态推进到 Beta，让用户可用了",
-      "hands_on_exercise": "30 分钟练习：① 安装 Claude Code CLI 并登录；② 找一个开源 MCP 服务器（如官方示例的 filesystem 或 sqlite）；③ 按 MCP 文档启动服务器，在 Claude Code 的 `/` 菜单里看到它；④ 尝试用该技能查一个本地文件或数据库，观察 AI 如何调用外部工具并返回结果",
-      "limitations_or_uncertainties": "MCP 技能功能标记为 beta，稳定性未承诺；PreSkillShellCommand 钩子的具体配置语法和权限粒度未在 release note 中详述；需要用户自行寻找或搭建 MCP 服务器，官方未提供统一市场或目录",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
-      "title": "anthropics/claude-code released v2.1.333",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "sources": [
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-          "title": "anthropics/claude-code released v2.1.319",
-          "source_type": "github",
-          "published_at": "2026-11-06T17:04:01+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
-          "title": "anthropics/claude-code released v2.1.321",
-          "source_type": "github",
-          "published_at": "2026-11-09T19:22:30+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-          "title": "anthropics/claude-code released v2.1.323",
-          "source_type": "github",
-          "published_at": "2026-11-12T22:12:13+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-          "title": "anthropics/claude-code released v2.1.330",
-          "source_type": "github",
-          "published_at": "2026-11-20T22:32:56+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-          "title": "anthropics/claude-code released v2.1.331",
-          "source_type": "github",
-          "published_at": "2026-11-23T21:34:41+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-          "title": "anthropics/claude-code released v2.1.332",
-          "source_type": "github",
-          "published_at": "2026-11-25T01:32:14+00:00"
-        },
-        {
-          "url": "https://code.claude.com/",
-          "title": "Claude Code by Anthropic | AI coding agent and assistant",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://code.claude.com/docs/en/quickstart",
-          "title": "Quickstart - Claude Code Docs",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-          "title": "anthropics/claude-code released v2.1.333",
-          "source_type": "github",
-          "published_at": "2026-11-30T22:30:49+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "claude-code-v2.1.319",
-          "date": "2026-11-07",
-          "title": "anthropics/claude-code released v2.1.319",
-          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
-        },
-        {
-          "update_id": "claude-code-v2.1.321",
-          "date": "2026-11-10",
-          "title": "anthropics/claude-code released v2.1.321",
-          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
-          "score": 7.8,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
-        },
-        {
-          "update_id": "claude-code-v2.1.323-code-mode",
-          "date": "2026-11-13",
-          "title": "anthropics/claude-code released v2.1.323",
-          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
-          "score": 7.6,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
-        },
-        {
-          "update_id": "claude-code-v2-1-330",
-          "date": "2026-11-21",
-          "title": "anthropics/claude-code released v2.1.330",
-          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "update_id": "anthropic-claude-code-v2.1.331",
-          "date": "2026-11-24",
-          "title": "anthropics/claude-code released v2.1.331",
-          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-        },
-        {
-          "update_id": "claude-code-v2-1-332-mcp-skills",
-          "date": "2026-11-25",
-          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
-          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        },
-        {
-          "update_id": "claude-code-v2.1.333",
-          "date": "2026-12-02",
-          "title": "anthropics/claude-code released v2.1.333",
-          "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-        }
-      ],
-      "usage_flow": [
-        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
-        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
-        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
-        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令"
-      ],
-      "learning_points": [
-        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
-        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
-        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "MCP",
-        "开发者工具",
-        "AI 编程",
-        "模型更新",
-        "安全修复",
-        "Coding Agent",
-        "Claude Code",
-        "工具调用",
-        "企业功能",
-        "Coding",
-        "可观测性",
-        "Agent 工具",
-        "AI编程",
-        "代码审查"
       ]
     },
     {
