@@ -1,54 +1,112 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T14:27:40.078115+00:00",
+  "updated_at": "2026-12-11T15:02:09.209006+00:00",
   "products": [
     {
-      "product_id": "product-8a6e67199985e9f9",
-      "product_name": "datasette-llama-server",
-      "builder_name": "Simon Willison",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10",
+      "product_id": "product-c34f39c7f30e68b6",
+      "product_name": "Lovable",
+      "builder_name": "Latent.Space",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "occurrence_count": 1,
       "intelligence_type": "builder_insight",
       "evidence_status": "first_party",
       "target_user": "未公开",
       "user_problem": "未公开",
-      "what_it_is": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+      "what_it_is": "Lovable联合创始人兼CTO在Latent Space访谈中讲述如何工程化构建vibe coding产品，包括用多个编码智能体并行解题并筛选可编译结果；这为AI产品经理提供了可借鉴的开发实践。",
       "ai_role": "未公开",
       "implementation_idea": "未公开",
       "hands_on_exercise": "未公开",
       "limitations_or_uncertainties": "未公开",
       "region": "global",
-      "score": 8.8,
-      "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "score": 8.6,
+      "summary": "Lovable联合创始人兼CTO在Latent Space访谈中讲述如何工程化构建vibe coding产品，包括用多个编码智能体并行解题并筛选可编译结果；这为AI产品经理提供了可借鉴的开发实践。",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
       "sources": [
         {
-          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://latent.space/p/lovable/",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
           "source_type": "rss",
-          "published_at": "2026-12-09T23:56:27+00:00"
+          "published_at": "2026-12-10T21:51:50+00:00"
         }
       ],
       "updates": [
         {
-          "update_id": "datasette-llama-server-local-llm-plugin",
-          "date": "2026-12-10",
-          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-          "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
-          "score": 8.8,
-          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+          "update_id": "lovable-cto-interview-vibe-coding-engineering",
+          "date": "2026-12-11",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "summary": "Lovable联合创始人兼CTO在Latent Space访谈中讲述如何工程化构建vibe coding产品，包括用多个编码智能体并行解题并筛选可编译结果；这为AI产品经理提供了可借鉴的开发实践。",
+          "score": 8.6,
+          "url": "https://latent.space/p/lovable/"
         }
       ],
       "usage_flow": [],
       "learning_points": [],
       "verticals": [],
       "tags": [
-        "本地LLM",
-        "Datasette",
-        "Qwen",
-        "开源"
+        "vibe coding",
+        "AI编程",
+        "产品构建",
+        "多智能体"
+      ]
+    },
+    {
+      "product_id": "product-7e7707498dd9591e",
+      "product_name": "Metaview（AI 招聘平台）；Rook（内部编码代理）",
+      "builder_name": "Claire Vo",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "Metaview 内部员工（运营、财务、销售、工程师）；对外是招聘团队",
+      "user_problem": "公司数据锁在一张只有一个人懂的 Excel 大表里，其他人无法自助查询；工程师之外的员工不会写代码，没法直接分析数据；不清楚团队实际在用哪些 AI 工具、用到什么程度。",
+      "what_it_is": "Metaview 产品成员 Nick Mayhew 在播客中分享的公司内部 AI 落地案例：用 Claude Code 把 Excel 搬成数据库、搭 MCP 让全员用自然语言查数据，以及内部 Slack 编码代理 Rook 的实战经验。",
+      "ai_role": "Claude Code 负责迁移数据和搭建查询系统；MCP 层负责把自然语言转成数据库查询；Rook 代理负责在 Slack 里理解需求、写代码、提交合并请求。",
+      "implementation_idea": "核心思路是'用 AI 造工具，让 AI 自己可被监控'：先让 AI 帮技术弱的人把数据从 Excel 搬到正规数据库，再用 MCP 这个'翻译官'协议让 AI 能安全地查库，最后把整个过程的日志也记下来，反过来追踪全公司到底多依赖 AI。Rook 则是把编码能力塞进 Slack，让提问→写代码→提交 PR 全在聊天里完成。",
+      "hands_on_exercise": "30 分钟动手：注册 Claude 账号，下载 Claude Code（命令行工具），让它帮你分析一个本地 CSV 文件（比如把销售数据按月份汇总），体验'用自然语言指挥 AI 操作数据'。如果愿意多花 30 分钟，可以搜索 'MCP server SQLite' 教程，搭一个最简单的 MCP 让 Claude 能查询本地数据库。",
+      "limitations_or_uncertainties": "88% 周 AI 采用率的具体计算口径未公开（是人数比例还是会话比例？）；Rook 的 3500+ 会话、1600+ 合并 PR 是 Metaview 自述数据，未经第三方审计；MCP 的具体部署细节（权限控制、数据更新频率）未公开；'90% 采用率'是标题说法，正文引用的是 88% 周采用率，两者关系未说明。",
+      "region": "global",
+      "score": 8.5,
+      "summary": "Metaview产品成员Nick Mayhew分享公司如何用Claude Code和MCP实现90% AI采用率，并演示内部编码代理Rook的实践，值得产品经理学习。",
+      "title": "Metaview 如何用 Claude Code 和 MCP 把全公司 AI 采用率拉到 90%",
+      "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+          "source_type": "newsletter",
+          "published_at": "2026-12-09T13:02:44+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "metaview-ai-adoption-90-percent",
+          "date": "2026-12-11",
+          "title": "Metaview 如何用 Claude Code 和 MCP 把全公司 AI 采用率拉到 90%",
+          "summary": "Metaview产品成员Nick Mayhew分享公司如何用Claude Code和MCP实现90% AI采用率，并演示内部编码代理Rook的实践，值得产品经理学习。",
+          "score": 8.5,
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"
+        }
+      ],
+      "usage_flow": [
+        "运营和财务用 Claude Code（Anthropic 出的命令行 AI 编程工具）把 Excel 数据迁移到分析数据库",
+        "用 MCP（Model Context Protocol，一种让 AI 能安全访问外部数据的开放协议）把数据库包起来，变成 AI 能读的数据源",
+        "任何员工在聊天界面用大白话提问，比如'这周各部门 AI 采用率多少'，AI 自动查数据库返回答案",
+        "工程师通过 Slack 里的 Rook 代理直接让 AI 写代码、提 PR，非技术人员也能参与"
+      ],
+      "learning_points": [
+        "MCP（Model Context Protocol）：可以把它想象成'AI 的 USB-C 接口'，统一了 AI 连接数据库、文档、日历等外部资料的方式，不用每家单独对接",
+        "Claude Code vs. Claude Chat：Chat 是网页聊天，Code 是命令行工具，能直接操作你的代码库、跑命令、改文件，更适合工程任务",
+        "AI 采用率怎么算：Metaview 不是看买了多少许可证，而是追踪实际周活跃使用比例，分工具、分部门看"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI采用",
+        "内部工具",
+        "Claude Code",
+        "MCP"
       ]
     },
     {
@@ -56,7 +114,7 @@
       "product_name": "Hoopsalytics",
       "builder_name": "Lenny Rachitsky",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "occurrence_count": 1,
       "intelligence_type": "product_case",
       "evidence_status": "first_party",
@@ -112,6 +170,633 @@
         "垂直AI",
         "体育",
         "AI助手"
+      ]
+    },
+    {
+      "product_id": "product-64dd822e397ae0bd",
+      "product_name": "Gemini in Chrome",
+      "builder_name": "Aisha Malik",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "谷歌让 Chrome 里的 Gemini 能自动套用用户保存的 AI 技能，还能通过对话新建技能并附加参考文件，解决重复操作要每次重新描述的问题；对做浏览器内 AI 助手的人有直接参考价值。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "谷歌让 Chrome 里的 Gemini 能自动套用用户保存的 AI 技能，还能通过对话新建技能并附加参考文件，解决重复操作要每次重新描述的问题；对做浏览器内 AI 助手的人有直接参考价值。",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "source_type": "rss",
+          "published_at": "2026-12-10T18:49:39+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "gemini-chrome-saved-skills",
+          "date": "2026-12-11",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "谷歌让 Chrome 里的 Gemini 能自动套用用户保存的 AI 技能，还能通过对话新建技能并附加参考文件，解决重复操作要每次重新描述的问题；对做浏览器内 AI 助手的人有直接参考价值。",
+          "score": 8.2,
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Gemini",
+        "Chrome",
+        "AI 技能",
+        "浏览器"
+      ]
+    },
+    {
+      "product_id": "product-3e3cbda2938f9119",
+      "product_name": "Lovable",
+      "builder_name": "Lovable Blog",
+      "first_seen": "2026-07-28",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 9,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "使用 Lovable 构建全栈应用、需要连接数据库或第三方服务的开发者和团队",
+      "user_problem": "用户用 AI 生成应用后，需要连接真实数据库或 API，但担心数据泄露、权限失控、合规风险",
+      "what_it_is": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
+      "ai_role": "AI 负责根据用户描述生成完整应用代码，并在连接数据时自动配置安全最佳实践（如认证流程）",
+      "implementation_idea": "核心思路是'分层管控'：传输层加密（防止数据被窃听）、身份层统一认证（谁有权访问）、治理层审计追踪（做了什么操作）。AI 生成代码时内置这些安全模板，而非让用户手动配置。",
+      "hands_on_exercise": "在 Lovable 免费版创建一个待办应用，尝试连接 Supabase 数据库，观察平台自动生成的认证流程和 API 密钥管理方式，对比你手动配置时的步骤差异（约 45 分钟）",
+      "limitations_or_uncertainties": "原文未公开具体加密协议版本、第三方审计机构名称、数据驻留地域选项；AIUC-1 认证的具体覆盖范围未详细说明",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
+      "title": "The App Is The Benchmark",
+      "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
+      "sources": [
+        {
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "source_type": "public_web",
+          "published_at": "2026-07-24T14:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
+          "title": "How Lovable Secures Connected Data",
+          "source_type": "public_web",
+          "published_at": "2026-07-29T08:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog",
+          "title": "Blog - Lovable",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/pricing",
+          "title": "Lovable Pricing",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/app-user-connectors",
+          "title": "App User Connectors",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-growth-tools",
+          "title": "Introducing Growth Tools",
+          "source_type": "public_web",
+          "published_at": "2026-10-14T12:50:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
+          "title": "Enterprise Features October Roundup",
+          "source_type": "public_web",
+          "published_at": "2026-10-20T11:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "source_type": "public_web",
+          "published_at": "2026-11-04T12:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-drafts",
+          "title": "Introducing Drafts",
+          "source_type": "public_web",
+          "published_at": "2026-11-16T13:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/two-years-of-lovable",
+          "title": "Two Years Of Lovable",
+          "source_type": "public_web",
+          "published_at": "2026-11-18T10:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
+          "title": "The App Is The Benchmark",
+          "source_type": "public_web",
+          "published_at": "2026-12-11T12:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "lovable-ai-hacking-swarms",
+          "date": "2026-07-28",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
+          "score": 8.0,
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
+        },
+        {
+          "update_id": "lovable-secures-connected-data",
+          "date": "2026-07-30",
+          "title": "Lovable 如何保障已连接数据的安全",
+          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
+        },
+        {
+          "update_id": "lovable-app-user-connectors",
+          "date": "2026-07-31",
+          "title": "App User Connectors",
+          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/app-user-connectors"
+        },
+        {
+          "update_id": "lovable-growth-tools",
+          "date": "2026-10-20",
+          "title": "Introducing Growth Tools",
+          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/introducing-growth-tools"
+        },
+        {
+          "update_id": "lovable-enterprise-features-october",
+          "date": "2026-10-21",
+          "title": "Enterprise Features October Roundup",
+          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
+        },
+        {
+          "update_id": "lovable-rebuild-blog",
+          "date": "2026-11-05",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
+          "score": 8.6,
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
+        },
+        {
+          "update_id": "lovable-drafts-launch",
+          "date": "2026-11-17",
+          "title": "Introducing Drafts",
+          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "update_id": "lovable-two-years",
+          "date": "2026-11-19",
+          "title": "Two Years Of Lovable",
+          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/two-years-of-lovable"
+        },
+        {
+          "update_id": "lovable-app-is-the-benchmark",
+          "date": "2026-12-11",
+          "title": "The App Is The Benchmark",
+          "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
+          "score": 7.8,
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark"
+        }
+      ],
+      "usage_flow": [
+        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
+        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
+        "管理员通过企业级治理面板设置权限、认证和发布控制",
+        "平台自动进行安全扫描，清理废弃应用，输出合规报告"
+      ],
+      "learning_points": [
+        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
+        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
+        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "security",
+        "AI产品",
+        "数据安全",
+        "集成",
+        "增长工具",
+        "产品更新",
+        "AI 编程",
+        "企业功能",
+        "构建过程",
+        "产品思路",
+        "AI建站",
+        "产品功能",
+        "构建者",
+        "Lovable"
+      ]
+    },
+    {
+      "product_id": "product-e63f9badcc25e4f7",
+      "product_name": "Exa 3.1",
+      "builder_name": "Rohan Chaubey",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Exa 发布 3.1 版搜索 API，为 AI Agent 提供更快搜索和更大的结构化索引，解决 Agent 获取实时网页信息慢的问题；对做 Agent 产品的人有直接价值。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Exa 发布 3.1 版搜索 API，为 AI Agent 提供更快搜索和更大的结构化索引，解决 Agent 获取实时网页信息慢的问题；对做 Agent 产品的人有直接价值。",
+      "title": "Exa 3.1",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/exa-ai",
+          "title": "Exa 3.1",
+          "source_type": "rss",
+          "published_at": "2026-12-10T19:13:47+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "exa-3-1-release",
+          "date": "2026-12-11",
+          "title": "Exa 3.1",
+          "summary": "Exa 发布 3.1 版搜索 API，为 AI Agent 提供更快搜索和更大的结构化索引，解决 Agent 获取实时网页信息慢的问题；对做 Agent 产品的人有直接价值。",
+          "score": 7.6,
+          "url": "https://www.producthunt.com/products/exa-ai"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "搜索 API",
+        "Agent",
+        "基础设施"
+      ]
+    },
+    {
+      "product_id": "product-6a25870f39223c0d",
+      "product_name": "Instinct",
+      "builder_name": "Ivan Mehta",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "AI Agent 产品 Instinct 在 WhatsApp 封禁前推出自己的 App，解决第三方 Agent 被平台下架后用户流失的问题；对依赖大平台做 Agent 的构建者是现实提醒。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "AI Agent 产品 Instinct 在 WhatsApp 封禁前推出自己的 App，解决第三方 Agent 被平台下架后用户流失的问题；对依赖大平台做 Agent 的构建者是现实提醒。",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "source_type": "rss",
+          "published_at": "2026-12-11T07:41:20+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "instinct-app-whatsapp-removal",
+          "date": "2026-12-11",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "AI Agent 产品 Instinct 在 WhatsApp 封禁前推出自己的 App，解决第三方 Agent 被平台下架后用户流失的问题；对依赖大平台做 Agent 的构建者是现实提醒。",
+          "score": 7.4,
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI Agent",
+        "平台风险",
+        "独立 App"
+      ]
+    },
+    {
+      "product_id": "product-a43ad4ae5ef313a6",
+      "product_name": "HomeView",
+      "builder_name": "Jay Peters",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "苹果HomeView智能显示屏首次大更新，用户可直接与ChatGPT、Gemini、Claude等第三方AI助手对话；这展示了AI助手进入家庭硬件的产品路径。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "苹果HomeView智能显示屏首次大更新，用户可直接与ChatGPT、Gemini、Claude等第三方AI助手对话；这展示了AI助手进入家庭硬件的产品路径。",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "source_type": "rss",
+          "published_at": "2026-12-10T21:59:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "apple-homeview-27-3-third-party-ai-assistants",
+          "date": "2026-12-11",
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "summary": "苹果HomeView智能显示屏首次大更新，用户可直接与ChatGPT、Gemini、Claude等第三方AI助手对话；这展示了AI助手进入家庭硬件的产品路径。",
+          "score": 7.4,
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI助手",
+        "智能硬件",
+        "苹果"
+      ]
+    },
+    {
+      "product_id": "product-2f4e1e39c1e6acab",
+      "product_name": "Google Search Live",
+      "builder_name": "Tejas Mehta",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google Search Live新增视觉响应功能，在语音对话中提供视觉辅助，提升搜索交互体验。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Google Search Live新增视觉响应功能，在语音对话中提供视觉辅助，提升搜索交互体验。",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "sources": [
+        {
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "source_type": "rss",
+          "published_at": "2026-12-10T17:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-search-live-visual-responses",
+          "date": "2026-12-11",
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "summary": "Google Search Live新增视觉响应功能，在语音对话中提供视觉辅助，提升搜索交互体验。",
+          "score": 7.2,
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Google",
+        "搜索",
+        "多模态"
+      ]
+    },
+    {
+      "product_id": "product-2bad42b5a084881c",
+      "product_name": "Vibe Kids",
+      "builder_name": "Uldis",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vibe Kids 让 5-12 岁孩子用自然语言做游戏并学习 AI，解决儿童编程教育门槛高的问题；对想做垂直 AI 教育产品的人有启发，但发布信息很少。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Vibe Kids 让 5-12 岁孩子用自然语言做游戏并学习 AI，解决儿童编程教育门槛高的问题；对想做垂直 AI 教育产品的人有启发，但发布信息很少。",
+      "title": "Vibe Kids",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/vibe-kids",
+          "title": "Vibe Kids",
+          "source_type": "rss",
+          "published_at": "2026-12-10T20:23:41+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vibe-kids-launch",
+          "date": "2026-12-11",
+          "title": "Vibe Kids",
+          "summary": "Vibe Kids 让 5-12 岁孩子用自然语言做游戏并学习 AI，解决儿童编程教育门槛高的问题；对想做垂直 AI 教育产品的人有启发，但发布信息很少。",
+          "score": 7.2,
+          "url": "https://www.producthunt.com/products/vibe-kids"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI 教育",
+        "儿童编程",
+        "vibe coding"
+      ]
+    },
+    {
+      "product_id": "product-3cf394dd0a40a78e",
+      "product_name": "Google Playground",
+      "builder_name": "Google AI",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google Playground扩展至更多国家和语言，用户可无代码构建并分享浏览器游戏，降低了AI游戏创作门槛。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Google Playground扩展至更多国家和语言，用户可无代码构建并分享浏览器游戏，降低了AI游戏创作门槛。",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "source_type": "rss",
+          "published_at": "2026-12-10T17:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-playground-expansion",
+          "date": "2026-12-11",
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "summary": "Google Playground扩展至更多国家和语言，用户可无代码构建并分享浏览器游戏，降低了AI游戏创作门槛。",
+          "score": 7.0,
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Google",
+        "无代码",
+        "游戏"
+      ]
+    },
+    {
+      "product_id": "product-b6e93b020ec18566",
+      "product_name": "Lumo Code",
+      "builder_name": "Zac Zuo",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Proton 推出 Lumo Code，在终端里提供私密的 AI 编码辅助，解决开发者担心代码泄露的问题；对关注隐私型 AI 工具的人有参考价值。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Proton 推出 Lumo Code，在终端里提供私密的 AI 编码辅助，解决开发者担心代码泄露的问题；对关注隐私型 AI 工具的人有参考价值。",
+      "title": "Lumo Code",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/proton-2",
+          "title": "Lumo Code",
+          "source_type": "rss",
+          "published_at": "2026-12-11T07:10:11+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "lumo-code-launch",
+          "date": "2026-12-11",
+          "title": "Lumo Code",
+          "summary": "Proton 推出 Lumo Code，在终端里提供私密的 AI 编码辅助，解决开发者担心代码泄露的问题；对关注隐私型 AI 工具的人有参考价值。",
+          "score": 7.0,
+          "url": "https://www.producthunt.com/products/proton-2"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI 编码",
+        "隐私",
+        "终端工具"
+      ]
+    },
+    {
+      "product_id": "product-8a6e67199985e9f9",
+      "product_name": "datasette-llama-server",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.8,
+      "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "source_type": "rss",
+          "published_at": "2026-12-09T23:56:27+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-llama-server-local-llm-plugin",
+          "date": "2026-12-10",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "summary": "Simon Willison发布Datasette插件，让本地Qwen模型在数据工具里回答问题并搭建自定义应用，有代码和视频演示，适合学习LLM如何嵌入产品。",
+          "score": 8.8,
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "本地LLM",
+        "Datasette",
+        "Qwen",
+        "开源"
       ]
     },
     {
@@ -7722,185 +8407,6 @@
         "企业AI",
         "ChatGPT",
         "客户案例"
-      ]
-    },
-    {
-      "product_id": "product-3e3cbda2938f9119",
-      "product_name": "Lovable",
-      "builder_name": "Lovable Blog",
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-11-19",
-      "occurrence_count": 8,
-      "intelligence_type": "builder_insight",
-      "evidence_status": "first_party",
-      "target_user": "使用 Lovable 构建全栈应用、需要连接数据库或第三方服务的开发者和团队",
-      "user_problem": "用户用 AI 生成应用后，需要连接真实数据库或 API，但担心数据泄露、权限失控、合规风险",
-      "what_it_is": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
-      "ai_role": "AI 负责根据用户描述生成完整应用代码，并在连接数据时自动配置安全最佳实践（如认证流程）",
-      "implementation_idea": "核心思路是'分层管控'：传输层加密（防止数据被窃听）、身份层统一认证（谁有权访问）、治理层审计追踪（做了什么操作）。AI 生成代码时内置这些安全模板，而非让用户手动配置。",
-      "hands_on_exercise": "在 Lovable 免费版创建一个待办应用，尝试连接 Supabase 数据库，观察平台自动生成的认证流程和 API 密钥管理方式，对比你手动配置时的步骤差异（约 45 分钟）",
-      "limitations_or_uncertainties": "原文未公开具体加密协议版本、第三方审计机构名称、数据驻留地域选项；AIUC-1 认证的具体覆盖范围未详细说明",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
-      "title": "Two Years Of Lovable",
-      "url": "https://lovable.dev/blog/two-years-of-lovable",
-      "sources": [
-        {
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "source_type": "public_web",
-          "published_at": "2026-07-24T14:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
-          "title": "How Lovable Secures Connected Data",
-          "source_type": "public_web",
-          "published_at": "2026-07-29T08:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog",
-          "title": "Blog - Lovable",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/pricing",
-          "title": "Lovable Pricing",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/app-user-connectors",
-          "title": "App User Connectors",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-growth-tools",
-          "title": "Introducing Growth Tools",
-          "source_type": "public_web",
-          "published_at": "2026-10-14T12:50:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
-          "title": "Enterprise Features October Roundup",
-          "source_type": "public_web",
-          "published_at": "2026-10-20T11:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "source_type": "public_web",
-          "published_at": "2026-11-04T12:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-drafts",
-          "title": "Introducing Drafts",
-          "source_type": "public_web",
-          "published_at": "2026-11-16T13:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/two-years-of-lovable",
-          "title": "Two Years Of Lovable",
-          "source_type": "public_web",
-          "published_at": "2026-11-18T10:00:00+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "lovable-ai-hacking-swarms",
-          "date": "2026-07-28",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
-          "score": 8.0,
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
-        },
-        {
-          "update_id": "lovable-secures-connected-data",
-          "date": "2026-07-30",
-          "title": "Lovable 如何保障已连接数据的安全",
-          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
-        },
-        {
-          "update_id": "lovable-app-user-connectors",
-          "date": "2026-07-31",
-          "title": "App User Connectors",
-          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/app-user-connectors"
-        },
-        {
-          "update_id": "lovable-growth-tools",
-          "date": "2026-10-20",
-          "title": "Introducing Growth Tools",
-          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/introducing-growth-tools"
-        },
-        {
-          "update_id": "lovable-enterprise-features-october",
-          "date": "2026-10-21",
-          "title": "Enterprise Features October Roundup",
-          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
-        },
-        {
-          "update_id": "lovable-rebuild-blog",
-          "date": "2026-11-05",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
-          "score": 8.6,
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
-        },
-        {
-          "update_id": "lovable-drafts-launch",
-          "date": "2026-11-17",
-          "title": "Introducing Drafts",
-          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/introducing-drafts"
-        },
-        {
-          "update_id": "lovable-two-years",
-          "date": "2026-11-19",
-          "title": "Two Years Of Lovable",
-          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/two-years-of-lovable"
-        }
-      ],
-      "usage_flow": [
-        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
-        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
-        "管理员通过企业级治理面板设置权限、认证和发布控制",
-        "平台自动进行安全扫描，清理废弃应用，输出合规报告"
-      ],
-      "learning_points": [
-        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
-        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
-        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "security",
-        "AI产品",
-        "数据安全",
-        "集成",
-        "增长工具",
-        "产品更新",
-        "AI 编程",
-        "企业功能",
-        "构建过程",
-        "产品思路",
-        "AI建站",
-        "产品功能",
-        "构建者",
-        "Lovable"
       ]
     },
     {
