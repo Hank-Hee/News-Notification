@@ -224,6 +224,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "007b2f7af403f5c50d1f08d5e35bc576136f80d88a276f101b02c7e9e21a1bd8": {
+      "created_at": "2026-12-14T13:59:44.324273+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gpt-6-3-astra-video-3d-capability",
+        "evidence_status": "first_party",
+        "follow_up": "关注更多开发者用 Astra 做视频/3D 产品的案例，以及该能力是否稳定可复现。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:e778e8e8502a35e8",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "GPT-6.3 Astra",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Simon Willison 基于自己使用 GPT-6.3 Astra 的实际实验，展示其在 2D/3D 动画和建模上的能力，并附视频结果，属于模型新能力的一手观察，能启发视频与 3D 产品思路。",
+        "region": "global",
+        "score": 8.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 实测 OpenAI 新模型 GPT-6.3 Astra 生成 2D 动画和 3D 建模的效果，并分享视频结果，显示该模型在视频创作上的新能力。",
+        "tags": [
+          "Model",
+          "Video",
+          "3D",
+          "Demo"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "007f166cecd73781a0fee10a8af64af7c048e9bc8db392f3094ce3dc16350e9b": {
       "created_at": "2026-09-29T05:43:16.156411+00:00",
       "model": "deepseek-flash",
@@ -3451,6 +3491,44 @@
           "研究工具",
           "模型能力边界",
           "Opus"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "064f352745bd71be84905f17bffa73fb539b094a7e350fef867da0e7cbbacb29": {
+      "created_at": "2026-12-14T13:59:35.724065+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ai-viking-slop-videos",
+        "evidence_status": "reported",
+        "follow_up": "无需跟进，除非出现平台治理或产品相关变化。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:b19257b989ce68ab",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "讨论网络流传的 AI 生成维京人视频及其政治符号，属于文化现象观察，与 AI 产品构建和模型能力关联弱。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "TechCrunch 分析网络流传的 AI 维京人视频，指出其与极右翼政治意象有关，但未涉及具体 AI 产品。",
+        "tags": [
+          "AI 内容",
+          "文化现象"
         ],
         "target_user": "",
         "verticals": []
@@ -10398,6 +10476,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "1295e23613363065fddebdd9c2a44a2bae0df45babd65202a56bbfcc70007f0e": {
+      "created_at": "2026-12-14T13:59:50.240873+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "onepluspad2pro-macos-port",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有 agent 辅助 OS bringup 的具体实践分享。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50881180",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OnePlus Pad 2 Pro macOS port",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "硬件移植项目有 GitHub 仓库和讨论，但属于系统移植，与 LLM 产品、模型能力或 AI 产品经理转型无直接关系；评论区提到 agent 辅助测试，但无具体实践证据。",
+        "region": "global",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者把 macOS 移植到 OnePlus Pad 2 Pro 并公开仓库，解决非苹果设备运行 macOS 的问题，但与 AI 产品无关，仅作技术趣闻。",
+        "tags": [
+          "硬件移植",
+          "macOS",
+          "开源项目"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "12a5f73e2f62ad19fae157c3bc18d284fb5babe76421b1cd2d44156da5e4913e": {
       "created_at": "2026-12-05T07:42:44.858587+00:00",
       "model": "deepseek-flash",
@@ -11125,6 +11242,45 @@
         "summary_zh": "Lovable发布7月企业功能汇总，但缺乏具体细节。",
         "tags": [
           "enterprise"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "13fd7924851fbdf200e7a8d087d7bac2f3bfa5430ab167da90e3c02b6f0db27f": {
+      "created_at": "2026-12-14T13:59:35.723973+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "searchlight-mac-search",
+        "evidence_status": "first_party",
+        "follow_up": "关注用户反馈，确认对 Codex 和 Claude 对话的搜索效果。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:b2156dd22c612b68",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Searchlight",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 发布 Mac 搜索工具，可搜索应用、文件和 Codex/Claude 对话记录，解决跨工具查找问题，属于具体产品案例。",
+        "region": "global",
+        "score": 7.1,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Searchlight 发布 Mac 搜索工具，能同时搜索应用、文件和 Codex、Claude 的对话记录，帮助用户找回分散的信息。",
+        "tags": [
+          "Mac 工具",
+          "搜索",
+          "AI 编程"
         ],
         "target_user": "",
         "verticals": []
@@ -14277,6 +14433,45 @@
           "Agent",
           "Coding",
           "Release"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "18abe06471573f5212aa2b5a5bea771f08fee24c9a7176508c0c445cd59b151b": {
+      "created_at": "2026-12-14T13:59:44.324787+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gravity-linux-m4-release",
+        "evidence_status": "reported",
+        "follow_up": "无明确 AI 产品后续观察点。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50880229",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Gravity Linux",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Linux 在 M4 Mac 上的发行版进展，属于操作系统和硬件兼容性话题，与 AI 产品经理关注点弱相关。",
+        "region": "global",
+        "score": 3.8,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Gravity Linux 发布支持 M4 Mac 和 Vulkan 1.4 的版本，社区讨论其音频架构与 Asahi Linux 的差异。",
+        "tags": [
+          "Linux",
+          "Hardware",
+          "OpenSource"
         ],
         "target_user": "",
         "verticals": []
@@ -17668,6 +17863,45 @@
           "OpenAI",
           "安全",
           "内部演练"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "1e12ca2b90641bc8778cd8c76478182dfba72244129274d8c55f3fa5207e0a23": {
+      "created_at": "2026-12-14T13:59:44.324394+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "n8n-v2-50-11-bugfix",
+        "evidence_status": "first_party",
+        "follow_up": "关注 n8n 后续是否有 AI 节点或 Agent 相关的重要功能发布。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "github:release:481300853",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "n8n",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "n8n 常规补丁版本，主要是 OAuth2、Wait 节点和编辑器的小修复，没有新功能或产品级增量，对 AI 产品经理参考价值有限。",
+        "region": "global",
+        "score": 5.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "n8n 发布 v2.50.11 补丁，修复 OAuth2 认证、Wait 节点输出和编辑器提示等小问题，属于常规维护更新。",
+        "tags": [
+          "Workflow",
+          "Release",
+          "Bugfix"
         ],
         "target_user": "",
         "verticals": []
@@ -29449,6 +29683,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "32509a305a685a81299a708892b34d152a71565b3d3827056643481c75795e24": {
+      "created_at": "2026-12-14T13:59:44.323010+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "shot-scraper-video-agent-demo",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否有更多 agent 使用该命令生成演示视频的案例，以及 YAML 格式的易用性反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:c7705fb4ece042b3",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "shot-scraper",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "创建者一手介绍 shot-scraper video 的 YAML 动作序列设计，明确面向 coding agent 自动录制网页操作视频，有工具、文档和演示，属于可迁移的构建实践。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 介绍了 shot-scraper video 命令，让 AI 代理用 YAML 描述网页操作并自动录成视频，方便展示代理的工作过程。",
+        "tags": [
+          "Agent",
+          "CLI",
+          "Demo",
+          "Builder"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "32547806df7917bd25f002d394ae7acc888802d4ecbef14c3405d4d5e649aa6e": {
       "created_at": "2026-09-27T05:17:22.318464+00:00",
       "model": "deepseek-flash",
@@ -29790,6 +30064,45 @@
         "tags": [
           "AI伦理",
           "公众人物"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "32a26d046a69066028d7dd5bbf19fd98b5cc67922d3afc2aaef5aec97255f01f": {
+      "created_at": "2026-12-14T13:59:44.324893+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "ask-hn-what-are-you-working-on-dec-2026",
+        "evidence_status": "reported",
+        "follow_up": "从帖子中筛选有 Demo 和用户反馈的 AI 产品案例做深挖。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50880426",
+        "intelligence_type": "builder_insight",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Ask HN 月度构建者分享帖，包含 World Watcher 等真实产品项目和 LLM 训练实践，但信息分散、质量参差，需要筛选。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Hacker News 的月度“你在做什么”帖子中，开发者分享了实时摄像头世界地图 World Watcher、荷兰语 LLM 训练等项目。",
+        "tags": [
+          "Builder",
+          "ShowHN",
+          "Community"
         ],
         "target_user": "",
         "verticals": []
@@ -34025,6 +34338,38 @@
         "verticals": []
       },
       "stage": "candidate_analysis"
+    },
+    "39fe0855ee10c490851e9b291a7904a515adab6dfbac6ce09e09bae3b3337787": {
+      "created_at": "2026-12-14T14:00:09.595637+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "接收用户指令后，在本地电脑环境中解析意图并执行具体操作（如点击、输入、文件处理等）。",
+        "evidence_status": "early_signal",
+        "hands_on_exercise": "30 分钟体验：用免费工具组合模拟 Enio 的核心逻辑——(1) 在电脑上安装 Python + Playwright（浏览器自动化工具）；(2) 调用 OpenAI API 或本地 Ollama 模型，写一段代码让 AI 根据你的文字指令生成操作步骤；(3) 让程序自动打开一个网页并完成填写表单。重点感受'AI 理解 → 生成指令 → 程序执行'这个链条。",
+        "implementation_idea": "核心思路是把大语言模型的'理解能力'和'电脑自动化控制'接在一起——模型听懂你说什么，然后驱动鼠标键盘或调用系统接口去执行。因为是'本地'部署，模型和运行环境都在你自己的机器上，不用把数据发到外面。",
+        "learning_points": [
+          "AI Agent（AI 代理）：不只是回答问题，还能自己动手的 AI，能分解任务、调用工具、执行多步骤操作",
+          "本地部署：模型和程序跑在自己的电脑上，数据不出本机，隐私性更好但对电脑配置有要求",
+          "Function Calling（函数调用）：大模型判断'现在该调用哪个工具/功能'的机制，是 Agent 执行操作的关键能力"
+        ],
+        "limitations_or_uncertainties": "官方未公开具体支持哪些操作系统、能执行哪些类型的操作（仅限浏览器还是包括桌面应用）、使用什么底层模型、是否需要用户授权每一步、实际运行稳定性如何。Product Hunt 页面仅有简介，尚无独立用户验证其功能细节。",
+        "product_name": "Enio",
+        "sources": [
+          "https://www.producthunt.com/products/enio"
+        ],
+        "target_users": "未公开",
+        "title_zh": "Enio：在本地电脑上执行任务的 AI 代理",
+        "usage_flow": [
+          "用户在本地安装 Enio",
+          "用自然语言告诉 Enio 要执行的任务",
+          "Enio 在电脑上直接完成操作",
+          "用户检查结果并确认或修正"
+        ],
+        "user_problem": "用户希望 AI 能在自己的电脑上直接完成操作，而不是只在云端聊天或返回文字建议，但担心数据隐私或网络延迟。",
+        "what_it_is": "一个宣称能在用户个人电脑上直接执行操作的本地 AI 代理（Agent）产品。"
+      },
+      "stage": "deep_analysis"
     },
     "3a2027980ffda16f22ae3b359e9711a280448c521b53febad95d525c01ee1af5": {
       "created_at": "2026-11-05T06:43:58.923852+00:00",
@@ -41074,6 +41419,46 @@
         "what_it_is": "Anthropic 推出的个人 AI 助手，以独立 App 形式运行在手机上，能连接用户的邮箱、Slack、Google Docs 等工具，主动帮用户处理任务并等待确认。"
       },
       "stage": "deep_analysis"
+    },
+    "44b11e099519d51b865ce2bd086c4aa118fb3f0c726da7780f47a7768af183d8": {
+      "created_at": "2026-12-14T13:59:44.324597+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "google-antigravity-cli-log-bloat-issue",
+        "evidence_status": "reported",
+        "follow_up": "关注 Google 是否修复该问题，以及 agent 工具日志膨胀的通用解决方案。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50888073",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Google Antigravity CLI",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google Antigravity CLI 被曝为 25MB 后台任务日志写出 287GB 数据，属于 agent 工具的实际工程问题，对构建者有警示价值，但为社区 issue 讨论，非产品发布。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Google Antigravity CLI 被曝一个 25MB 的后台任务日志在约 3.5 小时内写出了 287GB 数据，引发开发者对 agent 工具日志管理的讨论。",
+        "tags": [
+          "Agent",
+          "CLI",
+          "Bug",
+          "Developer"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "44df39f1af52a3a2b6ac20feb6daf7f3da8da97c4790364313097dd1a5b99e03": {
       "created_at": "2026-10-24T04:34:41.867916+00:00",
@@ -53567,6 +53952,45 @@
           "OpenAI",
           "AI 治理",
           "政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "59a917983bd397b0d42d5b47dc0a446c03af012ad1e460e30f16d4e6ab128e6b": {
+      "created_at": "2026-12-14T13:59:35.724011+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "apple-2027-smart-glasses-iphones",
+        "evidence_status": "early_signal",
+        "follow_up": "等待苹果官方发布或更具体的产品信息。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:54c1d4f0acb569a7",
+        "intelligence_type": "early_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "科技媒体对苹果未来产品的预测，缺少已发布产品、用户反馈或可验证细节，与 AI 产品构建关联弱。",
+        "region": "global",
+        "score": 3.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "TechCrunch 预测苹果可能在 2027 年推出智能眼镜和多款 iPhone，但未提供具体产品证据。",
+        "tags": [
+          "苹果",
+          "智能眼镜",
+          "预测"
         ],
         "target_user": "",
         "verticals": []
@@ -66211,6 +66635,45 @@
           "Agent",
           "浏览器自动化",
           "开源"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "6de621ddca35c30e131cd4495beae0b045af5b9de6081b9c4aad9831e5da9aed": {
+      "created_at": "2026-12-14T13:59:35.724039+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "anthropic-claude-user-survey-safety",
+        "evidence_status": "reported",
+        "follow_up": "关注 Anthropic 是否根据调研推出具体安全功能。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:70a5c58e46cda4a4",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Anthropic 对近 49 万 Claude 用户调研，显示用户最大诉求是 AI 安全，属于真实用户反馈，但缺少具体产品改进或可迁移实践。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Anthropic 调研近 49 万 Claude 和 Claude Code 用户，发现用户最关心 AI 安全，为理解用户需求提供参考。",
+        "tags": [
+          "Claude",
+          "用户调研",
+          "AI 安全"
         ],
         "target_user": "",
         "verticals": []
@@ -79622,6 +80085,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "8347182f25de07b0a4055d868384451d3abe1af835d2525708563a47ff3f656e": {
+      "created_at": "2026-12-14T13:59:35.723884+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "interconnects-open-artifacts-26",
+        "evidence_status": "reported",
+        "follow_up": "关注开源模型监管变化是否影响产品可用性。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "newsletter:feed:ff4daafcc383bc0fc375",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "高信噪比 Newsletter 汇总开源模型动态与监管风险，但内容偏行业观察，缺少直接催生产品的模型能力或构建案例。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Interconnects 汇总 DeepSeek、Thinking Machines、Qwen 等开源模型动态，并讨论开源模型面临的监管不确定性。",
+        "tags": [
+          "开源模型",
+          "监管",
+          "Newsletter"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "834e2bcc5f54359060d5db61a9207d87187af63f8bfb300be286497005bbd863": {
       "created_at": "2026-08-27T09:46:47.769899+00:00",
       "model": "deepseek-v4-flash",
@@ -87435,6 +87937,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "8e5fcdc01e0b1429178f7bce0730337162502cd3176ff656d2636f7580cdb4f1": {
+      "created_at": "2026-12-14T13:59:44.324472+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-v4-1-flash-1214-release",
+        "evidence_status": "reported",
+        "follow_up": "核实 DeepSeek 官方更新文档中的模型规格、定价和可用渠道，观察实际产品接入案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:50889013",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek-V4.1-Flash-1214",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "DeepSeek 发布新模型版本，HN 讨论中有用户分享实际使用成本和 token 变化，以及基准对比，属于模型能力动态；但来源为聚合社区，需以官方文档核实。",
+        "region": "china",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "DeepSeek 发布 V4.1-Flash-1214 模型，社区用户反馈其使用成本低、性价比高，并给出与多家模型的基准对比。",
+        "tags": [
+          "Model",
+          "DeepSeek",
+          "Benchmark",
+          "Cost"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "8e6365f0235e013f3ab65ee8904b0a87873ebffd0c5d57032ff67074087763a1": {
       "created_at": "2026-07-31T03:49:17.802226+00:00",
       "model": "deepseek-v4-flash",
@@ -87618,6 +88160,45 @@
           "AI Agent",
           "共享记忆",
           "团队协作"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8e7a0bcef24fddc168e39912005f9a190cd6175e1eb765fcd873a5b06b9eaa63": {
+      "created_at": "2026-12-14T13:59:44.325041+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "new-server-first-steps-guide",
+        "evidence_status": "reported",
+        "follow_up": "无明确 AI 产品后续观察点。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50876802",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "新服务器初始化操作指南，属于通用运维内容，与 AI 产品、模型能力或构建实践无关。",
+        "region": "global",
+        "score": 3.0,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "一篇介绍新服务器初始化步骤的文章，社区讨论时区设置、Ansible 自动化和 WireGuard 等运维实践。",
+        "tags": [
+          "DevOps",
+          "Server",
+          "Guide"
         ],
         "target_user": "",
         "verticals": []
@@ -88255,6 +88836,44 @@
         "tags": [
           "安全",
           "政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8f56904bc9038b78a4405792aac34071ec0c503f422ae374de59a09d97fcfaa0": {
+      "created_at": "2026-12-14T13:59:44.325223+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "google-fi-verizon-second-5g-network",
+        "evidence_status": "reported",
+        "follow_up": "无明确 AI 产品后续观察点。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:50879762",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Google Fi",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google Fi 新增 Verizon 作为第二 5G 网络，属于电信业务更新，与 AI 产品经理关注点无关。",
+        "region": "global",
+        "score": 2.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Google Fi 宣布新增 Verizon 作为第二个 5G 网络，恢复网络切换能力，社区讨论覆盖和客服体验。",
+        "tags": [
+          "Telecom",
+          "GoogleFi"
         ],
         "target_user": "",
         "verticals": []
@@ -89821,6 +90440,46 @@
           "生物AI",
           "医药",
           "商业化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "91698e1b890b3aa3b136bc7cc0c9592b9b691cc79287d73f33485d5ce6ac801d": {
+      "created_at": "2026-12-14T13:59:50.241073+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-v4.1-flash-training-api-price",
+        "evidence_status": "reported",
+        "follow_up": "核实官方 API 价格与模型能力说明。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:ef2e8a77b2bdf251",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek V4.1 Flash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道 DeepSeek V4.1-Flash 更新涉及英伟达与昇腾联合训练且 API 价格不变，属于模型公司动态；但训练硬件细节对产品经理价值有限，且无官方来源和实测，证据不足。",
+        "region": "china",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "凤凰网科技报道 DeepSeek 更新 V4.1-Flash 模型，用英伟达和昇腾芯片联合训练且 API 价格不变，对关注模型成本和可用性的产品经理有参考价值，但缺少官方确认。",
+        "tags": [
+          "DeepSeek",
+          "模型更新",
+          "API定价",
+          "训练硬件"
         ],
         "target_user": "",
         "verticals": []
@@ -109244,6 +109903,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "b02c50efa0932b6a01226c868acde38bb47c8051637592843fa630be22a4cf26": {
+      "created_at": "2026-12-14T13:59:44.324675+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "canonical-employee-leaving-namibia-oss",
+        "evidence_status": "reported",
+        "follow_up": "无明确 AI 产品后续观察点。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:50882876",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "个人职业变动与开源支持计划，与 AI 产品、模型能力或构建实践无直接关系，属于弱相关行业人事内容。",
+        "region": "global",
+        "score": 3.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "一位 Canonical 员工宣布离职，计划在纳米比亚支持开源软件，社区讨论集中在文档和职业发展。",
+        "tags": [
+          "OpenSource",
+          "Career"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "b0504159074760de36c9ce655abf495ec0bf229d86634c7ed14ae53af8db9b3c": {
       "created_at": "2026-11-21T07:04:02.793664+00:00",
       "model": "deepseek-flash",
@@ -114570,6 +115267,46 @@
           "AI音乐",
           "用户反馈",
           "游戏"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b79276b0adbd69963f1e6d06d25a288c6c65b37d8d99e9ab897bdb5ce5e862be": {
+      "created_at": "2026-12-14T13:59:50.241117+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-v4.1-flash-computer-use",
+        "evidence_status": "reported",
+        "follow_up": "等待官方发布说明、电脑操作 Demo 和第三方实测。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:c3972cf44935f3d1",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek V4.1 Flash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道 DeepSeek V4.1 Flash 1214 发布并强调电脑操作能力更强，可能直接催生桌面 agent 产品；但来源为聚合新闻标题，无官方公告、Demo 或基准细节，证据薄弱。",
+        "region": "china",
+        "score": 6.6,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "驱动之家报道 DeepSeek V4.1 Flash 1214 发布，电脑操作能力更强，可能让 AI 直接操作电脑完成任务，但缺少官方细节和实测，需进一步验证。",
+        "tags": [
+          "DeepSeek",
+          "模型更新",
+          "Computer Use",
+          "Agent"
         ],
         "target_user": "",
         "verticals": []
@@ -123721,6 +124458,44 @@
       },
       "stage": "candidate_analysis"
     },
+    "c6fc6de72ea71a30a5af93ce55d4d56759561da3e326e7b597dcb2c9f6663b72": {
+      "created_at": "2026-12-14T13:59:35.722862+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openrouter-rankings-top5",
+        "evidence_status": "reported",
+        "follow_up": "关注榜单中模型是否出现具体产品落地案例或用户反馈。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:ranking:b0ab1ec5ca2d10da9cfa",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenRouter",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "聚合榜单展示模型热度，但缺少具体产品案例、用户反馈或可迁移的构建经验，对初学者理解产品价值有限。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "OpenRouter 列出当前热度前五的 AI 模型，包括 DeepSeek、Meta、Z.ai 和 Anthropic 的新模型，但未说明这些模型解决了什么具体产品问题。",
+        "tags": [
+          "模型榜单",
+          "OpenRouter"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "c70f6a4ccd9592760ce1746111f1351c966267e83ad8c2588c5633faf9b5a4e7": {
       "created_at": "2026-09-15T04:53:34.406858+00:00",
       "model": "deepseek-flash",
@@ -132343,6 +133118,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "d5600e719f8cd81c2ad9c6356fe135b2c81bd27173d0649d8a1b6dd35f271e80": {
+      "created_at": "2026-12-14T13:59:35.723191+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "lenny-podcast-jeff-patton-ai-not-changing",
+        "evidence_status": "reported",
+        "follow_up": "关注对话中是否给出可操作的产品实践方法。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "newsletter:feed:38e0dd9c82311e4662cb",
+        "intelligence_type": "builder_insight",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "高信噪比 Newsletter 对话，讨论 AI 没有改变什么，有助于产品经理建立务实判断，但缺少具体产品案例和可验证实践。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Lenny Rachitsky 与 Jeff Patton 对话，讨论 AI 没有改变哪些产品工作，帮助初学者避免过度追逐技术热点。",
+        "tags": [
+          "产品思维",
+          "AI 产品经理",
+          "Newsletter"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "d56cfb3bf521b733151878ad714690f3d6517ee93869105ff75af103732cdaff": {
       "created_at": "2026-08-13T02:47:12.544518+00:00",
       "model": "deepseek-v4-flash",
@@ -136696,6 +137510,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "dc76e823ffdf44a8b3a6a9f4b540502d13c48fdf573ab39905cb898ba009b5ab": {
+      "created_at": "2026-12-14T13:59:35.723948+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "enio-local-ai-agent",
+        "evidence_status": "first_party",
+        "follow_up": "关注用户反馈，确认本地代理支持的任务范围和隐私表现。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:b7617b4d4759330f",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Enio",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 发布本地 AI 代理产品，解决在个人电脑上执行任务的问题，属于可验证的一手产品案例，但缺少用户反馈和细节。",
+        "region": "global",
+        "score": 7.3,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Enio 发布一款本地 AI 代理，能在用户电脑上直接执行操作，适合关注本地化 AI 产品的人了解。",
+        "tags": [
+          "AI Agent",
+          "本地部署",
+          "Product Hunt"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "dc7e2dbec498f816b90c67f108fab3fd446b9b1b036cca6c08a8e62c09b7db0d": {
       "created_at": "2026-09-15T04:53:27.148872+00:00",
       "model": "deepseek-flash",
@@ -139078,6 +139931,41 @@
       },
       "stage": "candidate_analysis"
     },
+    "e12b3238d041e772f3fe9486d65c718241aaf3efceec38ef7e8d85363aaef54a": {
+      "created_at": "2026-12-14T14:00:30.067157+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "Claude Code 负责执行编程任务并判断何时需要通知用户；yap-fc 负责把通知转成语音",
+        "evidence_status": "early_signal",
+        "hands_on_exercise": "30 分钟练习：在本地装 Claude Code，然后写一个简单的 Python 脚本模拟 yap-fc 的核心逻辑——让程序 sleep 5 秒后自动调用系统语音说'任务完成'（macOS 用 os.system('say 任务完成')，Windows 用 pyttsx3 库），体会\"被动等输入\"和\"主动通知\"的区别",
+        "implementation_idea": "本质是一个\"语音闹钟\"插件：它拦截 Claude Code 的输出，当检测到任务完成或需要用户确认时，调用电脑自带的语音合成引擎（比如 macOS 的 say 命令、Windows 的 SAPI）读出提示，不需要联网调用云端语音 API",
+        "learning_points": [
+          "Agent（智能体）：能自主执行多步骤任务并在中途主动与人交互的程序，不只是你问一句它答一句",
+          "Function Calling（函数调用）：让 LLM 决定何时调用外部工具（这里是语音播放），就像让 AI 学会\"按门铃叫人\"",
+          "本地语音合成：直接用操作系统内置的 TTS（文字转语音），不用花钱调微软/谷歌的语音 API"
+        ],
+        "limitations_or_uncertainties": "GitHub 仓库未公开具体技术细节（如如何拦截 Claude Code 输出、支持哪些操作系统）；Show HN 互动极少（6 分、0 评论），无用户验证实际体验；未说明是否需要修改 Claude Code 源码或只是外部包装",
+        "product_name": "yap-fc",
+        "sources": [
+          "https://github.com/Aayush-683/yap-fc",
+          "https://github.com/aayush683",
+          "https://github.com/Aayush-683",
+          "https://aayush683.medium.com/"
+        ],
+        "target_users": "使用 Claude Code 的开发者，尤其是长时间运行任务时不希望一直盯着屏幕的人",
+        "title_zh": "yap-fc：让 Claude Code 用本地语音主动打电话给你的开源工具",
+        "usage_flow": [
+          "用户在终端运行 Claude Code 并启用 yap-fc 插件",
+          "Claude Code 执行耗时任务（如跑测试、生成代码）",
+          "任务完成或需要用户决策时，yap-fc 触发本地语音播报",
+          "用户听到语音通知后回到终端继续交互"
+        ],
+        "user_problem": "编程助手只能被动等待用户输入，长时间任务（如编译、测试、代码审查）跑完后用户不知道，得反复检查终端",
+        "what_it_is": "一个开源脚本，让 Claude Code（Anthropic 的编程助手 CLI）能在需要时通过本地语音合成主动\"呼叫\"用户，无需额外 API key"
+      },
+      "stage": "deep_analysis"
+    },
     "e13a7cc0e1efcb56e490939ec4d69c2b67749e8cefad44fc4d52fab5d4e997d2": {
       "created_at": "2026-12-01T16:02:31.907430+00:00",
       "model": "deepseek-flash",
@@ -139531,6 +140419,46 @@
           "Edge AI",
           "BitNet",
           "Hardware"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e20b5ea74cf26480c6c774d9481d9b7a6278b6e8fad4aecb0efc1a93dd464a96": {
+      "created_at": "2026-12-14T13:59:50.241027+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-v4.1-flash-autonomous-execution",
+        "evidence_status": "reported",
+        "follow_up": "等待 DeepSeek 官方公告、API 文档和实测案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:8bc4e7b8acfff18a",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek V4.1 Flash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道 DeepSeek V4.1 Flash 更新强调自主执行能力，可能解锁新的 agent 产品体验；但来源为聚合新闻标题，无官方公告、技术细节或 Demo，证据薄弱，暂列中等。",
+        "region": "china",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "DoNews 报道 DeepSeek V4.1 Flash 更新后能自主执行任务，解决模型需要多步人工干预的问题，但缺少官方细节和实测，需谨慎看待。",
+        "tags": [
+          "DeepSeek",
+          "模型更新",
+          "Agent",
+          "自主执行"
         ],
         "target_user": "",
         "verticals": []
@@ -145878,6 +146806,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "ebc7ddd8bbafa26066a31e585e74fe1fce26a17c8211827d045e82cce62b4fe3": {
+      "created_at": "2026-12-14T13:59:50.240959+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "suggestapi-commerce-discovery-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否公开 Demo、定价和真实商家使用案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:50884005",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "SuggestAPI",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Show HN 发布电商搜索与 AI agent 发现层产品，有官网但正文仅为营销文案，无 Demo、代码或用户反馈，互动极低（5 分、1 评论），属于早期营销型发布。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "团队推出 SuggestAPI，为电商网站增加智能搜索和对话式商品发现，让购物者和 AI agent 更容易找到商品，但目前只有宣传文案，缺少可验证的使用证据。",
+        "tags": [
+          "电商",
+          "AI Agent",
+          "搜索",
+          "Show HN"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "ebd8a31938dc3609d658ed94117a5c9a93704be059a789be1b65655b5aee8efb": {
       "created_at": "2026-09-16T04:47:53.112086+00:00",
       "model": "deepseek-flash",
@@ -151494,6 +152462,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "f4c88dd35c2bc842c241e976b2275819f4531e6ec7ab2f6c36585181c9d91e2e": {
+      "created_at": "2026-12-14T13:59:35.723921+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "google-antigravity-v2-39-0",
+        "evidence_status": "first_party",
+        "follow_up": "查看用户反馈，确认分叉对话和自带 key 的实际使用体验。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.producthunt.com_feed:e6b0fdbae54a2c60",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Google Antigravity",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 发布页显示具体功能更新：支持分叉对话和自带 Gemini API key，属于可验证的产品增量，但信息较简略。",
+        "region": "global",
+        "score": 7.0,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Google Antigravity 更新到 v2.39.0，支持分叉对话并允许用户自带 Gemini API key，方便开发者按自己的额度使用。",
+        "tags": [
+          "AI 编程",
+          "Google",
+          "API"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "f50dbcfc8ada8d0e20e354bca95aef5177e67c8303b9b5a88521377dbf422aa3": {
       "created_at": "2026-12-01T16:01:56.239747+00:00",
       "model": "deepseek-flash",
@@ -153959,6 +154966,46 @@
         "what_it_is": "一个开源的浏览器 Agent 框架，让 AI 能自动操控网页浏览器完成任务。"
       },
       "stage": "deep_analysis"
+    },
+    "f7f66d0e8399d2bff920d8213eb46b1f553a5903802f3f325f4a706c0827085e": {
+      "created_at": "2026-12-14T13:59:50.240913+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "yap-fc-claude-code-voice-call",
+        "evidence_status": "first_party",
+        "follow_up": "观察项目后续是否有用户反馈、安装文档和实际使用演示。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:50888478",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "yap-fc",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Show HN 发布可验证 GitHub 项目，让 Claude Code 通过本地语音主动呼叫用户且无需 API key，属于有代码的 AI 产品案例；但互动极少（6 分、0 评论），缺少用户反馈，暂未达高价值区间。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者做了 yap-fc，让 Claude Code 用本地语音主动打电话给用户，解决编程助手只能被动等待输入的问题，值得看其本地语音与 agent 结合的实现。",
+        "tags": [
+          "Claude Code",
+          "语音交互",
+          "Agent",
+          "开源项目"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "f8012ea169ef5ace2f7dc8641d193bdb1651c8344465950544ad6523a110bcc5": {
       "created_at": "2026-10-25T04:39:17.016333+00:00",
@@ -157017,6 +158064,45 @@
         "summary_zh": "开发者创建 bannedfromgoogle.com 收集被 Google 封号案例，HN 讨论平台申诉机制差，但与 AI 产品无直接关系。",
         "tags": [
           "平台政策"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "fbb6bfb3f8d3d05f920dd1132ffbda22433e6c6a988a8e6630981dda765aa91e": {
+      "created_at": "2026-12-14T13:59:35.724090+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "tetris-hinder-ai-cyberattacks",
+        "evidence_status": "reported",
+        "follow_up": "关注研究是否公开论文或可验证 Demo。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:5e550bb6ea1874aa",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "研究称俄罗斯方块类游戏可干扰 AI 网络攻击，属于有趣的安全研究，但缺少产品化路径和可验证 Demo，对产品经理迁移价值有限。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "研究人员发现俄罗斯方块类游戏可能干扰 AI 网络攻击，为对抗 AI 攻击提供新思路，但尚未形成产品。",
+        "tags": [
+          "AI 安全",
+          "网络安全",
+          "研究"
         ],
         "target_user": "",
         "verticals": []
