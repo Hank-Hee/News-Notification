@@ -1,7 +1,642 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:00:30.110297+00:00",
+  "updated_at": "2026-12-15T19:31:48.990519+00:00",
   "products": [
+    {
+      "product_id": "product-70cdd613cfeab814",
+      "product_name": "mReview",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "Meesho 内部的软件工程师（研发团队）",
+      "user_problem": "工程师每天要花大量时间审查低风险、重复性的代码改动（pull request），导致真正需要人工把关的高风险变更反而被拖延或漏看。",
+      "what_it_is": "印度电商公司 Meesho 内部的一套 AI 代码审查系统，名字叫 mReview，能自动批准简单的代码改动，把复杂的交给工程师人工看。",
+      "ai_role": "AI 扮演\"初审员\"：三个 Agent（可以理解为三个分工的 AI 助手）并行扫描代码，故意\"宁可错杀也不放过\"——把不确定的也标出来，因为漏掉 bug 的代价高于误报。",
+      "implementation_idea": "底层调用了 OpenAI 的 GPT-6.1 Sol 模型和 Codex SDK（一套帮 AI 理解和操作代码的工具包）。核心思路是\"多 Agent 投票+保守策略\"：多个 AI 从不同角度查同一批代码，只要有一个觉得不对劲就升级给人类，而不是让 AI 独自拍板所有决定。",
+      "hands_on_exercise": "在 GitHub 上找一个自己写过的小项目，手动列出\"哪些改动你觉得 AI 可以自动批准\"（比如改注释、变量改名）和\"哪些必须人工看\"（比如改支付逻辑、数据库权限）。然后尝试用 OpenAI 的 Codex CLI 或 GitHub Copilot 审查一个真实 PR，对比 AI 标记的问题和你自己列的重点是否一致。",
+      "limitations_or_uncertainties": "未公开具体自动批准率、误报率、覆盖的代码语言范围；未说明是否开源或对外提供；GPT-6.1 Sol 的详细能力边界未在官方页面展开。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Meesho 用 GPT-6.1 Sol 和 Codex SDK 做代码审查，自动处理低风险 PR、把高风险变更交给人，值得学习 AI 如何嵌入研发流程。",
+      "title": "Meesho 用 AI 自动清理低风险代码审查，把高风险变更留给人工",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "title": "How Meesho lets AI clear low-risk pull requests",
+          "source_type": "rss",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        },
+        {
+          "url": "https://blockchain.news/news/meesho-ai-low-risk-code-reviews",
+          "title": "Meesho Uses AI to Streamline Low-Risk Code Reviews with ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://finance.biggo.com/news/d8e5543b-0742-4184-9f84-59a3955bbf35",
+          "title": "Meesho Deploys GPT-6.1 Sol Agents to Auto-Approve Low-Risk ...",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "meesho-codex-ai-code-review",
+          "date": "2026-12-16",
+          "title": "Meesho 用 AI 自动清理低风险代码审查，把高风险变更留给人工",
+          "summary": "Meesho 用 GPT-6.1 Sol 和 Codex SDK 做代码审查，自动处理低风险 PR、把高风险变更交给人，值得学习 AI 如何嵌入研发流程。",
+          "score": 8.2,
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ],
+      "usage_flow": [
+        "工程师提交代码改动（PR）到系统",
+        "mReview 启动三个 AI Agent 分别检查逻辑错误、安全漏洞、性能风险",
+        "AI 自动批准确认无问题的低风险 PR，或把不确定的地方标出来",
+        "高风险或存疑的改动被标记，转给人类工程师人工审查"
+      ],
+      "learning_points": [
+        "Agent：这里指能独立完成特定任务的 AI 程序，比如一个专门找安全漏洞、一个专门找性能问题，多个 Agent 协作比单个 AI 更全面",
+        "Pull Request（PR）：程序员提交代码改动时的\"申请单\"，同事需要审查通过才能合并到正式代码里",
+        "Codex SDK：OpenAI 提供的工具包，让 AI 能读懂代码结构、做语法分析，相当于给 LLM 配了一副\"看懂代码的眼镜\""
+      ],
+      "verticals": [],
+      "tags": [
+        "Meesho",
+        "Codex",
+        "代码审查",
+        "AI编程",
+        "客户案例"
+      ]
+    },
+    {
+      "product_id": "product-c3880041db6b357f",
+      "product_name": "Metaview",
+      "builder_name": "Lenny Rachitsky",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Lenny 的节目评测 GPT-6.3 Astra，并拆解 Metaview 如何让全公司 90% 员工用上 AI，适合学习企业推广方法。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Lenny 的节目评测 GPT-6.3 Astra，并拆解 Metaview 如何让全公司 90% 员工用上 AI，适合学习企业推广方法。",
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "source_type": "newsletter",
+          "published_at": "2026-12-14T16:01:57+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "lenny-how-i-ai-gpt63-astra-metaview",
+          "date": "2026-12-16",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "summary": "Lenny 的节目评测 GPT-6.3 Astra，并拆解 Metaview 如何让全公司 90% 员工用上 AI，适合学习企业推广方法。",
+          "score": 7.8,
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "GPT-6.3 Astra",
+        "Metaview",
+        "AI采用",
+        "产品评测"
+      ]
+    },
+    {
+      "product_id": "product-3a6928b764d71b52",
+      "product_name": "Skydive",
+      "builder_name": "KP",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "Mac 用户、需要频繁跨应用操作（比如在多个软件之间复制粘贴、整理文件、填表）的知识工作者",
+      "user_problem": "在 Mac 上完成一件事常常要在多个应用之间来回切换、手动点击，步骤繁琐；现有 ChatGPT 只能回答问题，不能直接动手帮你操作电脑",
+      "what_it_is": "OpenAI 在 ChatGPT 桌面应用里新推出的功能，让用户用说话或打字的方式，让 AI 直接操作 Mac 电脑完成跨应用任务",
+      "ai_role": "AI 负责'感知屏幕→理解指令→规划步骤→执行点击/输入/切换应用'的完整闭环，人在旁监督并可随时干预",
+      "implementation_idea": "核心思路是'AI 当鼠标键盘的代理'：ChatGPT 通过 Mac 的系统权限获取屏幕画面（类似远程协助），把看到的界面元素理解成可操作的按钮/输入框，然后把自己的动作翻译成真实的鼠标点击和键盘输入。人说话时语音转文字，AI 解析意图后拆成一步步电脑操作执行",
+      "hands_on_exercise": "不用等 Skydive，30 分钟体验类似逻辑：打开 Mac 的'语音控制'（系统设置→辅助功能→语音控制），试着用语音说'打开 Safari''点击搜索框''输入 baidu.com'，感受'说话代替手动操作'的交互模式；再打开 ChatGPT 的语音对话，对比'只能问答'和'能动手操作'的区别",
+      "limitations_or_uncertainties": "'10x faster'是产品宣传语，无第三方实测数据；目前仅支持 Mac，Windows 版本未公开；需要用户授予较高的系统控制权限，具体安全沙箱机制未公开；实时屏幕读取的具体技术细节（是像素级 OCR 还是系统 API 获取界面结构）未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Skydive in ChatGPT 让用户用语音或文字指挥 ChatGPT 操作 Mac，解决跨应用操作效率问题，值得看其 Agent 操控电脑的落地方式。",
+      "title": "Skydive：让 ChatGPT 语音操控你的 Mac",
+      "url": "https://www.producthunt.com/products/openai",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/openai",
+          "title": "Skydive in ChatGPT",
+          "source_type": "rss",
+          "published_at": "2026-12-14T20:31:35+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "skydive-in-chatgpt-launch",
+          "date": "2026-12-16",
+          "title": "Skydive：让 ChatGPT 语音操控你的 Mac",
+          "summary": "Skydive in ChatGPT 让用户用语音或文字指挥 ChatGPT 操作 Mac，解决跨应用操作效率问题，值得看其 Agent 操控电脑的落地方式。",
+          "score": 7.6,
+          "url": "https://www.producthunt.com/products/openai"
+        }
+      ],
+      "usage_flow": [
+        "打开 ChatGPT Mac 桌面应用，启用 Skydive 功能",
+        "用语音或打字告诉 ChatGPT 你想做什么（例如'把下载文件夹里的 PDF 按日期整理到桌面文件夹'）",
+        "ChatGPT 实时'看到'你的屏幕内容，自动点击、输入、切换应用来执行任务",
+        "你在旁边看着，必要时用语音打断或纠正它的操作"
+      ],
+      "learning_points": [
+        "Agent（智能体）：不只是聊天回答，而是能'感知环境→做决策→执行动作'的 AI，这里的环境就是你的 Mac 桌面",
+        "Function Calling（函数调用）：AI 不直接生成回答文字，而是调用'操作电脑'这个外部工具，类似让 AI 学会用遥控器",
+        "多模态理解：AI 需要同时看懂屏幕截图（视觉）和听懂你的语音（听觉），再把两者结合才能正确操作"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "ChatGPT",
+        "Mac",
+        "ProductHunt"
+      ]
+    },
+    {
+      "product_id": "product-cb03fcadceca07b2",
+      "product_name": "Stack Overflow for Agents",
+      "builder_name": "Chris Messina",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Stack Overflow for Agents 让 AI Agent 搜索、分享并验证哪些做法有效，解决 Agent 经验难以复用的问题，值得看其社区机制。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Stack Overflow for Agents 让 AI Agent 搜索、分享并验证哪些做法有效，解决 Agent 经验难以复用的问题，值得看其社区机制。",
+      "title": "Stack Overflow for Agents",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/stack-overflow",
+          "title": "Stack Overflow for Agents",
+          "source_type": "rss",
+          "published_at": "2026-12-15T06:28:36+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "stack-overflow-for-agents-launch",
+          "date": "2026-12-16",
+          "title": "Stack Overflow for Agents",
+          "summary": "Stack Overflow for Agents 让 AI Agent 搜索、分享并验证哪些做法有效，解决 Agent 经验难以复用的问题，值得看其社区机制。",
+          "score": 7.4,
+          "url": "https://www.producthunt.com/products/stack-overflow"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "知识共享",
+        "ProductHunt"
+      ]
+    },
+    {
+      "product_id": "product-65e38222e9afed73",
+      "product_name": "GitHub Copilot Fusion",
+      "builder_name": "Felipe Oviedo",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "verified",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "GitHub 分析显示 Copilot Fusion 在编码代理任务中比第二名节能约 41%，为评估 AI 编码代理的能耗提供参考。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.3,
+      "summary": "GitHub 分析显示 Copilot Fusion 在编码代理任务中比第二名节能约 41%，为评估 AI 编码代理的能耗提供参考。",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "sources": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "source_type": "rss",
+          "published_at": "2026-12-15T16:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "github-copilot-fusion-energy-efficiency",
+          "date": "2026-12-16",
+          "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+          "summary": "GitHub 分析显示 Copilot Fusion 在编码代理任务中比第二名节能约 41%，为评估 AI 编码代理的能耗提供参考。",
+          "score": 7.3,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "GitHub Copilot",
+        "编码Agent",
+        "能耗"
+      ]
+    },
+    {
+      "product_id": "product-26f8431741086ff6",
+      "product_name": "Hugging Face",
+      "builder_name": "Nathan Lambert",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "market_signal",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Nathan Lambert 用长期数据质疑 Hugging Face 下载量能否代表成功，并指出本地模型采用正在激增，帮助判断开源生态信号。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.3,
+      "summary": "Nathan Lambert 用长期数据质疑 Hugging Face 下载量能否代表成功，并指出本地模型采用正在激增，帮助判断开源生态信号。",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "sources": [
+        {
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+          "title": "Can you trust Hugging Face downloads as a metric of success?",
+          "source_type": "newsletter",
+          "published_at": "2026-12-15T12:02:51+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "interconnects-hf-downloads-metric",
+          "date": "2026-12-16",
+          "title": "Can you trust Hugging Face downloads as a metric of success?",
+          "summary": "Nathan Lambert 用长期数据质疑 Hugging Face 下载量能否代表成功，并指出本地模型采用正在激增，帮助判断开源生态信号。",
+          "score": 7.3,
+          "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Hugging Face",
+        "开源模型",
+        "指标",
+        "GGUF"
+      ]
+    },
+    {
+      "product_id": "product-3e3cbda2938f9119",
+      "product_name": "Lovable",
+      "builder_name": "Lovable Blog",
+      "first_seen": "2026-07-28",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 10,
+      "intelligence_type": "business_policy",
+      "evidence_status": "first_party",
+      "target_user": "使用 Lovable 构建全栈应用、需要连接数据库或第三方服务的开发者和团队",
+      "user_problem": "用户用 AI 生成应用后，需要连接真实数据库或 API，但担心数据泄露、权限失控、合规风险",
+      "what_it_is": "Lovable 宣布与 Databricks 合作，把 AI 应用构建与数据平台连接起来，值得关注其能否降低企业数据应用门槛。",
+      "ai_role": "AI 负责根据用户描述生成完整应用代码，并在连接数据时自动配置安全最佳实践（如认证流程）",
+      "implementation_idea": "核心思路是'分层管控'：传输层加密（防止数据被窃听）、身份层统一认证（谁有权访问）、治理层审计追踪（做了什么操作）。AI 生成代码时内置这些安全模板，而非让用户手动配置。",
+      "hands_on_exercise": "在 Lovable 免费版创建一个待办应用，尝试连接 Supabase 数据库，观察平台自动生成的认证流程和 API 密钥管理方式，对比你手动配置时的步骤差异（约 45 分钟）",
+      "limitations_or_uncertainties": "原文未公开具体加密协议版本、第三方审计机构名称、数据驻留地域选项；AIUC-1 认证的具体覆盖范围未详细说明",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Lovable 宣布与 Databricks 合作，把 AI 应用构建与数据平台连接起来，值得关注其能否降低企业数据应用门槛。",
+      "title": "Databricks Partnership",
+      "url": "https://lovable.dev/blog/databricks-partnership",
+      "sources": [
+        {
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "source_type": "public_web",
+          "published_at": "2026-07-24T14:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
+          "title": "How Lovable Secures Connected Data",
+          "source_type": "public_web",
+          "published_at": "2026-07-29T08:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog",
+          "title": "Blog - Lovable",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/pricing",
+          "title": "Lovable Pricing",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/app-user-connectors",
+          "title": "App User Connectors",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-growth-tools",
+          "title": "Introducing Growth Tools",
+          "source_type": "public_web",
+          "published_at": "2026-10-14T12:50:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
+          "title": "Enterprise Features October Roundup",
+          "source_type": "public_web",
+          "published_at": "2026-10-20T11:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "source_type": "public_web",
+          "published_at": "2026-11-04T12:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-drafts",
+          "title": "Introducing Drafts",
+          "source_type": "public_web",
+          "published_at": "2026-11-16T13:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/two-years-of-lovable",
+          "title": "Two Years Of Lovable",
+          "source_type": "public_web",
+          "published_at": "2026-11-18T10:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
+          "title": "The App Is The Benchmark",
+          "source_type": "public_web",
+          "published_at": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/databricks-partnership",
+          "title": "Databricks Partnership",
+          "source_type": "public_web",
+          "published_at": "2026-12-14T20:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "lovable-ai-hacking-swarms",
+          "date": "2026-07-28",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
+          "score": 8.0,
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
+        },
+        {
+          "update_id": "lovable-secures-connected-data",
+          "date": "2026-07-30",
+          "title": "Lovable 如何保障已连接数据的安全",
+          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
+        },
+        {
+          "update_id": "lovable-app-user-connectors",
+          "date": "2026-07-31",
+          "title": "App User Connectors",
+          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/app-user-connectors"
+        },
+        {
+          "update_id": "lovable-growth-tools",
+          "date": "2026-10-20",
+          "title": "Introducing Growth Tools",
+          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/introducing-growth-tools"
+        },
+        {
+          "update_id": "lovable-enterprise-features-october",
+          "date": "2026-10-21",
+          "title": "Enterprise Features October Roundup",
+          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
+        },
+        {
+          "update_id": "lovable-rebuild-blog",
+          "date": "2026-11-05",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
+          "score": 8.6,
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
+        },
+        {
+          "update_id": "lovable-drafts-launch",
+          "date": "2026-11-17",
+          "title": "Introducing Drafts",
+          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "update_id": "lovable-two-years",
+          "date": "2026-11-19",
+          "title": "Two Years Of Lovable",
+          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/two-years-of-lovable"
+        },
+        {
+          "update_id": "lovable-app-is-the-benchmark",
+          "date": "2026-12-11",
+          "title": "The App Is The Benchmark",
+          "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
+          "score": 7.8,
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark"
+        },
+        {
+          "update_id": "lovable-databricks-partnership",
+          "date": "2026-12-16",
+          "title": "Databricks Partnership",
+          "summary": "Lovable 宣布与 Databricks 合作，把 AI 应用构建与数据平台连接起来，值得关注其能否降低企业数据应用门槛。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/databricks-partnership"
+        }
+      ],
+      "usage_flow": [
+        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
+        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
+        "管理员通过企业级治理面板设置权限、认证和发布控制",
+        "平台自动进行安全扫描，清理废弃应用，输出合规报告"
+      ],
+      "learning_points": [
+        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
+        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
+        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "security",
+        "AI产品",
+        "数据安全",
+        "集成",
+        "增长工具",
+        "产品更新",
+        "AI 编程",
+        "企业功能",
+        "构建过程",
+        "产品思路",
+        "AI建站",
+        "产品功能",
+        "构建者",
+        "Lovable",
+        "AI编程",
+        "Databricks",
+        "合作"
+      ]
+    },
+    {
+      "product_id": "product-a0e9767680c78824",
+      "product_name": "Stoic Browser",
+      "builder_name": "Khoa Nguyen",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Stoic Browser 让每个 AI Agent 拥有独立登录的工作区，解决多 Agent 共用浏览器时账号互相干扰的问题，值得看其隔离设计。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Stoic Browser 让每个 AI Agent 拥有独立登录的工作区，解决多 Agent 共用浏览器时账号互相干扰的问题，值得看其隔离设计。",
+      "title": "Stoic Browser",
+      "url": "https://www.producthunt.com/products/stoic-browser",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/stoic-browser",
+          "title": "Stoic Browser",
+          "source_type": "rss",
+          "published_at": "2026-12-15T06:15:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "stoic-browser-launch",
+          "date": "2026-12-16",
+          "title": "Stoic Browser",
+          "summary": "Stoic Browser 让每个 AI Agent 拥有独立登录的工作区，解决多 Agent 共用浏览器时账号互相干扰的问题，值得看其隔离设计。",
+          "score": 7.2,
+          "url": "https://www.producthunt.com/products/stoic-browser"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "Browser",
+        "ProductHunt"
+      ]
+    },
+    {
+      "product_id": "product-be775258785623f9",
+      "product_name": "Claude Widgets",
+      "builder_name": "KP",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Claude 允许用户让 AI 为手机主屏生成自定义小组件，探索 AI 与系统界面的结合，但缺少实际体验证据。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Claude 允许用户让 AI 为手机主屏生成自定义小组件，探索 AI 与系统界面的结合，但缺少实际体验证据。",
+      "title": "Claude Widgets",
+      "url": "https://www.producthunt.com/products/claude",
+      "sources": [
+        {
+          "url": "https://www.producthunt.com/products/claude",
+          "title": "Claude Widgets",
+          "source_type": "rss",
+          "published_at": "2026-12-15T01:25:40+00:00"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-widgets-home-screen",
+          "date": "2026-12-16",
+          "title": "Claude Widgets",
+          "summary": "Claude 允许用户让 AI 为手机主屏生成自定义小组件，探索 AI 与系统界面的结合，但缺少实际体验证据。",
+          "score": 7.0,
+          "url": "https://www.producthunt.com/products/claude"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Claude",
+        "小组件",
+        "移动端"
+      ]
+    },
     {
       "product_id": "product-efebbd256e807db3",
       "product_name": "shot-scraper",
@@ -979,199 +1614,6 @@
         "Chrome",
         "AI 技能",
         "浏览器"
-      ]
-    },
-    {
-      "product_id": "product-3e3cbda2938f9119",
-      "product_name": "Lovable",
-      "builder_name": "Lovable Blog",
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-12-11",
-      "occurrence_count": 9,
-      "intelligence_type": "builder_insight",
-      "evidence_status": "first_party",
-      "target_user": "使用 Lovable 构建全栈应用、需要连接数据库或第三方服务的开发者和团队",
-      "user_problem": "用户用 AI 生成应用后，需要连接真实数据库或 API，但担心数据泄露、权限失控、合规风险",
-      "what_it_is": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
-      "ai_role": "AI 负责根据用户描述生成完整应用代码，并在连接数据时自动配置安全最佳实践（如认证流程）",
-      "implementation_idea": "核心思路是'分层管控'：传输层加密（防止数据被窃听）、身份层统一认证（谁有权访问）、治理层审计追踪（做了什么操作）。AI 生成代码时内置这些安全模板，而非让用户手动配置。",
-      "hands_on_exercise": "在 Lovable 免费版创建一个待办应用，尝试连接 Supabase 数据库，观察平台自动生成的认证流程和 API 密钥管理方式，对比你手动配置时的步骤差异（约 45 分钟）",
-      "limitations_or_uncertainties": "原文未公开具体加密协议版本、第三方审计机构名称、数据驻留地域选项；AIUC-1 认证的具体覆盖范围未详细说明",
-      "region": "global",
-      "score": 7.8,
-      "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
-      "title": "The App Is The Benchmark",
-      "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-      "sources": [
-        {
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "source_type": "public_web",
-          "published_at": "2026-07-24T14:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
-          "title": "How Lovable Secures Connected Data",
-          "source_type": "public_web",
-          "published_at": "2026-07-29T08:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog",
-          "title": "Blog - Lovable",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/pricing",
-          "title": "Lovable Pricing",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/app-user-connectors",
-          "title": "App User Connectors",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-growth-tools",
-          "title": "Introducing Growth Tools",
-          "source_type": "public_web",
-          "published_at": "2026-10-14T12:50:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
-          "title": "Enterprise Features October Roundup",
-          "source_type": "public_web",
-          "published_at": "2026-10-20T11:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "source_type": "public_web",
-          "published_at": "2026-11-04T12:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-drafts",
-          "title": "Introducing Drafts",
-          "source_type": "public_web",
-          "published_at": "2026-11-16T13:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/two-years-of-lovable",
-          "title": "Two Years Of Lovable",
-          "source_type": "public_web",
-          "published_at": "2026-11-18T10:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-          "title": "The App Is The Benchmark",
-          "source_type": "public_web",
-          "published_at": "2026-12-11T12:00:00+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "lovable-ai-hacking-swarms",
-          "date": "2026-07-28",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
-          "score": 8.0,
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
-        },
-        {
-          "update_id": "lovable-secures-connected-data",
-          "date": "2026-07-30",
-          "title": "Lovable 如何保障已连接数据的安全",
-          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
-        },
-        {
-          "update_id": "lovable-app-user-connectors",
-          "date": "2026-07-31",
-          "title": "App User Connectors",
-          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/app-user-connectors"
-        },
-        {
-          "update_id": "lovable-growth-tools",
-          "date": "2026-10-20",
-          "title": "Introducing Growth Tools",
-          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/introducing-growth-tools"
-        },
-        {
-          "update_id": "lovable-enterprise-features-october",
-          "date": "2026-10-21",
-          "title": "Enterprise Features October Roundup",
-          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
-        },
-        {
-          "update_id": "lovable-rebuild-blog",
-          "date": "2026-11-05",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
-          "score": 8.6,
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
-        },
-        {
-          "update_id": "lovable-drafts-launch",
-          "date": "2026-11-17",
-          "title": "Introducing Drafts",
-          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/introducing-drafts"
-        },
-        {
-          "update_id": "lovable-two-years",
-          "date": "2026-11-19",
-          "title": "Two Years Of Lovable",
-          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/two-years-of-lovable"
-        },
-        {
-          "update_id": "lovable-app-is-the-benchmark",
-          "date": "2026-12-11",
-          "title": "The App Is The Benchmark",
-          "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
-          "score": 7.8,
-          "url": "https://lovable.dev/blog/the-app-is-the-benchmark"
-        }
-      ],
-      "usage_flow": [
-        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
-        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
-        "管理员通过企业级治理面板设置权限、认证和发布控制",
-        "平台自动进行安全扫描，清理废弃应用，输出合规报告"
-      ],
-      "learning_points": [
-        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
-        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
-        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "security",
-        "AI产品",
-        "数据安全",
-        "集成",
-        "增长工具",
-        "产品更新",
-        "AI 编程",
-        "企业功能",
-        "构建过程",
-        "产品思路",
-        "AI建站",
-        "产品功能",
-        "构建者",
-        "Lovable"
       ]
     },
     {
