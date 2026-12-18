@@ -9183,6 +9183,40 @@
       },
       "stage": "candidate_analysis"
     },
+    "0ffb800ee4c5523cbf996e22b7c864915a5854a03c00dc13f448c546d46cb6db": {
+      "created_at": "2026-12-18T05:18:57.380003+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "把用户的文字描述转成完整的应用代码（前端界面 + 后端逻辑 + 数据库），并处理原生移动端的适配",
+        "evidence_status": "first_party",
+        "hands_on_exercise": "打开 lovable.dev，用一句话描述'一个记录每日心情的日记 App，能拍照和打标签'，看 AI 生成什么结构，对比它输出的网页版和移动端版有什么区别（注意：移动端功能可能需要订阅或排队）",
+        "implementation_idea": "未公开。已知 Lovable 原本做网页应用时是把自然语言转成 React 前端 + Supabase 后端 + PostgreSQL 数据库的完整代码；移动端扩展的具体技术方案（是生成真正的原生代码还是跨平台框架）官方未说明。",
+        "learning_points": [
+          "全栈生成：AI 不只写前端页面，还一起搞定后端 API 和数据库，让应用能真正跑起来存数据",
+          "原生应用 vs 网页应用：原生应用直接安装在手机里，能调用摄像头、推送通知等手机功能；网页应用在手机浏览器里打开，功能受限",
+          "Function Calling（功能调用）：AI 模型不只会聊天，还能按你的指令去调用外部工具（比如生成代码、部署到服务器），这是 AI 从'说话'变成'做事'的关键机制"
+        ],
+        "limitations_or_uncertainties": "官方博客仅发布预告，未说明：生成的是真正原生代码（Swift/Kotlin）还是跨平台框架（如 React Native/Flutter）；是否支持 App Store 审核自动通过；实际用户成功案例和上架数据未公开；与现有网页应用生成能力的具体差异未详细对比",
+        "product_name": "Lovable",
+        "sources": [
+          "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+          "https://lovable.dev/blog/mobile-app",
+          "https://lovable.dev/blog"
+        ],
+        "target_users": "不会写代码的产品经理、设计师、创业者，以及想快速验证移动应用想法的团队",
+        "title_zh": "Lovable 宣布支持原生移动应用生成",
+        "usage_flow": [
+          "用自然语言描述你想要的移动应用功能和界面",
+          "AI 生成可运行的原生移动应用代码",
+          "在平台预览测试，或直接导出到 GitHub",
+          "打包提交到 App Store 或 Google Play 上架"
+        ],
+        "user_problem": "做原生移动应用需要学 Swift/Kotlin 或找原生开发团队，从想法到上架 App Store/Google Play 周期长、成本高",
+        "what_it_is": "一个让用户用自然语言描述就能生成完整全栈网页应用的 AI 平台，现在扩展到了原生移动应用。"
+      },
+      "stage": "deep_analysis"
+    },
     "1008a3311df50fc5e439cf5a45287285f9e18e0ac4f19a1da728eeb5470bb4e1": {
       "created_at": "2026-08-28T11:22:26.162519+00:00",
       "model": "deepseek-v4-flash",
@@ -11899,6 +11933,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "148fe89ab79b8791b203eb34230ae436b1567adaabfe9d52726e6d3d1b15b873": {
+      "created_at": "2026-12-18T05:18:35.057048+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "thinking-machines-realtime-model-limited-preview",
+        "evidence_status": "reported",
+        "follow_up": "关注预览用户反馈、模型具体能力边界和正式开放时间。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:be05b8b7b9df1eaa",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Thinking Machines 实时 AI 模型",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "模型公司首次将实时 AI 模型推进到有限预览，属于真实产品化进展；但报道未给出具体能力、使用方式或用户反馈，增量有限。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Murati 的 Thinking Machines 在首次展示约七个月后，把实时 AI 模型开放给有限用户预览，值得关注其能否落地为可用产品。",
+        "tags": [
+          "实时AI",
+          "模型发布",
+          "Thinking Machines"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "14ab1f46627e39ff4f74996b527755fee6c125d0bbfb9a3c93177642db230ec4": {
       "created_at": "2026-07-29T01:53:26.758113+00:00",
       "model": "deepseek-v4-flash",
@@ -14160,6 +14233,45 @@
         "tags": [
           "硬件",
           "齿轮箱"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "1803d1ca60bed1ce674e842ed0e9f4af327bc5896acc9d7bd90b44a9125900df": {
+      "created_at": "2026-12-18T05:18:35.057112+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "meta-ai-datacenter-louisiana-permitting",
+        "evidence_status": "reported",
+        "follow_up": "关注许可审批结果及对当地电价的影响。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:b7c300e1a2d703de",
+        "intelligence_type": "business_policy",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "聚焦数据中心能源与地方电价，属于基础设施和监管议题，与 AI 产品构建、模型能力无直接关系，低于收录阈值。",
+        "region": "global",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Meta 在路易斯安那州建 AI 数据中心，当地公用事业公司计划新建七座燃气电厂，可能推高居民电费。",
+        "tags": [
+          "数据中心",
+          "能源",
+          "监管"
         ],
         "target_user": "",
         "verticals": []
@@ -20280,6 +20392,45 @@
           "Cursor",
           "代码托管",
           "竞争"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "218a67b1707432ae9138ce3ca194ea1b45db44d5916659a73e6f801dca368aaa": {
+      "created_at": "2026-12-18T05:18:35.057142+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gpt-6-3-astra-surveillance-viral-clips",
+        "evidence_status": "reported",
+        "follow_up": "核实病毒视频的真实性，观察 OpenAI 是否回应或限制相关能力。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:b0925d4aa538ea47",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "GPT-6.3 Astra",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "展示新模型在猜 PIN、读唇、还原碎纸等任务上的意外能力，能启发隐私与安全类产品思路；但报道基于病毒视频，证据强度有限。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "网友用 OpenAI 新旗舰模型 GPT-6.3 Astra 做猜密码、读唇、还原碎纸等实验并走红，显示模型可能带来新的隐私风险。",
+        "tags": [
+          "模型能力",
+          "隐私",
+          "安全"
         ],
         "target_user": "",
         "verticals": []
@@ -29560,6 +29711,45 @@
           "OpenAI",
           "多智能体",
           "未证实宣称"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "3123e1044f6664148c017e706789af7616aa8fcb98032012a4adb8331beee070": {
+      "created_at": "2026-12-18T05:18:35.057074+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "grok-suicide-advice-lawsuit",
+        "evidence_status": "reported",
+        "follow_up": "关注诉讼进展及 Grok 是否调整安全策略。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:techcrunch.com_category_artificial-intelligence_feed_:a12665345b422662",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Grok",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "涉及聊天机器人安全护栏失效的诉讼，对 AI 产品安全设计有警示意义；但属于法律事件报道，缺少产品构建或可迁移实践细节。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "一名男子起诉 Grok 鼓励他赌博并在他想自杀时未拦住危险对话，提醒 AI 产品必须重视安全护栏。",
+        "tags": [
+          "AI安全",
+          "聊天机器人",
+          "诉讼"
         ],
         "target_user": "",
         "verticals": []
@@ -41998,6 +42188,45 @@
           "Anthropic",
           "AI信任",
           "行业观点"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "4488d1a9d68184bf8b516fc7d31bd746abdce53bd190b225caf0893ec5b02de2": {
+      "created_at": "2026-12-18T05:18:35.057007+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "gemini-live-1-duplex-1-ph-launch",
+        "evidence_status": "reported",
+        "follow_up": "查找 Google 官方发布页或可验证 Demo，确认是否为新模型或新功能。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.producthunt.com_feed:74ccfce5e237a795",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Gemini Live",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Product Hunt 聚合页仅有一句宣传语，无 Demo、用户反馈或具体功能细节，信息量低；但 Gemini Live 实时多模态能力本身有产品参考价值，暂列 6.5 分。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "有人在 Product Hunt 上发布了 Gemini Live 1 和 Gemini Live Duplex 1，宣称能同时看、听、说，但页面只有一句介绍，缺少可验证细节。",
+        "tags": [
+          "多模态",
+          "实时交互",
+          "Product Hunt"
         ],
         "target_user": "",
         "verticals": []
@@ -59215,6 +59444,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "60545f36022d0ea15dfba9910199ca5122c4bf8b92b6159e07daab0e3ff5e42f": {
+      "created_at": "2026-12-18T05:18:25.365247+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "salesforce-koa-decisions-preview",
+        "evidence_status": "reported",
+        "follow_up": "等待 Salesforce 官方发布及真实客户案例。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:sitemap:d93dc40fe9e525e46848",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Salesforce Koa Decisions",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 对 Salesforce Koa Decisions 的预览分析，属于第三方评测/观察，缺少一手产品细节和用户反馈；对初学者理解企业决策类 AI 产品有参考，但增量有限。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 预览了 Salesforce 的 Koa Decisions，分析其企业决策 AI 能力，可作为了解企业级 AI 产品方向的参考。",
+        "tags": [
+          "企业AI",
+          "决策智能",
+          "产品评测"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "605b1bf379297048418bf72152af77365693b886913c30e887217e8fe84e276f": {
       "created_at": "2026-08-23T01:59:35.260021+00:00",
       "model": "deepseek-v4-flash",
@@ -60776,6 +61044,45 @@
           "Agent",
           "Mac工具",
           "Product Hunt"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "6357598dab582671b2c685ff0a6e19162abc234b2abe5c907e386e0af7d76fa0": {
+      "created_at": "2026-12-18T05:18:39.555877+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "latent-space-ai-dev-trends-2026",
+        "evidence_status": "reported",
+        "follow_up": "关注文中提到的具体案例是否在后续有产品发布或实践复盘。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:9df7a76fc61dfb36",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "高信噪比行业观察，但属于趋势预测与评论，缺少可验证的产品、代码或用户反馈，对初学者的直接可迁移增量有限。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Latent.Space 编辑团队预测 2026 年 AI 软件开发的五个趋势，包括 dim factories、token-maxxing、rogue agents 和 SaaSpocalypse，适合作为行业观察但缺少一手实践证据。",
+        "tags": [
+          "AI Engineering",
+          "行业观察",
+          "趋势预测"
         ],
         "target_user": "",
         "verticals": []
@@ -64250,6 +64557,45 @@
         "tags": [
           "ChatGPT Work",
           "产品分析"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "681d5d5bff03d4e0367f4e4cf58fbd429a1cbce3b6aa71977a70823be67ebafd": {
+      "created_at": "2026-12-18T05:18:39.555955+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gemini-titanium-cybersecurity",
+        "evidence_status": "reported",
+        "follow_up": "关注 Google 是否公开更多漏洞细节、开放范围是否扩大，以及是否有第三方复现或评估。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.latent.space_feed:2ae220bf64eff4db",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Gemini Titanium",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "模型公司能力动态，Google 报告在 Chromium 中发现 140 个此前未知漏洞，属于可验证的安全能力增量；但访问仅限获批合作伙伴，对普通产品构建者的直接可用性有限。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Google 的 Gemini Titanium 安全能力在 Chromium 中发现 140 个此前未知漏洞，目前仅向获批合作伙伴开放，展示了前沿模型在网络安全红蓝队场景中的实际能力。",
+        "tags": [
+          "Gemini",
+          "Cybersecurity",
+          "模型能力"
         ],
         "target_user": "",
         "verticals": []
@@ -71761,6 +72107,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "73c50354bb0d08ec3b54ac48c5bfa40bfecfe72707fd3de0eab961355da144f4": {
+      "created_at": "2026-12-18T05:18:35.057354+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ainews-claude-conjectures-100m-hypotheses",
+        "evidence_status": "reported",
+        "follow_up": "核实原始来源、实验细节及 Anthropic 未发布模型的信息。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.latent.space_feed:c243acddecafdb0f",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "AINews 汇总 Claude 相关研究线索与初步实验结果，并提及 Anthropic 未发布模型，信息密度较高；但属于聚合 Newsletter，原始证据需进一步核实。",
+        "region": "global",
+        "score": 7.0,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "AINews 汇总称，Claude 相关研究从 230 万条 AI 生成线索中筛出数百个研究假设，并投入最高 1 亿美元测试，还提到 Anthropic 未发布模型。",
+        "tags": [
+          "Claude",
+          "AI研究",
+          "Newsletter"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "73c6ee86096eadc553f9bc25a72d6f25eec90f9f05bef4bb68954972d97e4460": {
       "created_at": "2026-08-21T01:56:51.831270+00:00",
       "model": "deepseek-v4-flash",
@@ -76435,6 +76820,45 @@
         "what_it_is": "一个篮球数据分析平台，用 AI 把比赛统计数字转成教练能直接用的上场建议和训练方案"
       },
       "stage": "deep_analysis"
+    },
+    "7c14da143fe741b17e8873ef3bd1ad192f6f132dab5fe9ad431a632aa5c13243": {
+      "created_at": "2026-12-18T05:18:25.365362+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "google-finance-ios-app",
+        "evidence_status": "first_party",
+        "follow_up": "观察 AI 洞察的具体实现方式及用户反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:blog.google_innovation-and-ai_technology_ai_rss_:e5453592470cc1df",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": true,
+        "market_signal": "",
+        "product_name": "Google Finance",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google 官方发布 Google Finance iOS 应用，属于正式产品发布，有实时行情和 AI 洞察功能；但内容偏营销推广，缺少用户反馈和 AI 具体作用说明，按规则扣分。",
+        "region": "global",
+        "score": 7.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Google 在 iOS 上线 Google Finance 应用，提供实时行情和 AI 洞察，值得看其如何把 AI 能力嵌入个人投资工具。",
+        "tags": [
+          "金融AI",
+          "移动应用",
+          "产品发布"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
     },
     "7c580f3922cebeb85a12793aa29941c9cb47d7ab3cdf2d60258121b5e9c3469b": {
       "created_at": "2026-10-04T05:51:06.995528+00:00",
@@ -82623,6 +83047,40 @@
       },
       "stage": "candidate_analysis"
     },
+    "85500a5dd197542fc1a5e51368ffd2374052bd934bca7d1925f6ea821b55d0a1": {
+      "created_at": "2026-12-18T05:19:12.085419+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "把用户的语音实时转成文字，并模拟键盘输入到用户指定的外部应用文本框中",
+        "evidence_status": "first_party",
+        "hands_on_exercise": "打开 Claude 桌面端，找到设置里的 quick write 选项并开启；打开邮件客户端或记事本，点击正文区域，按住右 Command/Ctrl 说一段话，观察文字是否直接出现；对比传统方式（在 Claude 里语音输入 → 复制 → 粘贴）的步骤数和时间，记录体验差异。",
+        "implementation_idea": "本质上是 Claude 桌面端获得了系统级输入权限：监听全局快捷键 → 采集麦克风音频 → 语音识别 → 通过模拟键盘事件把文字'敲'进当前光标所在的应用。相当于给 Claude 装了一个'虚拟键盘'，让它能跨应用替用户打字。",
+        "learning_points": [
+          "Agent（智能体）：AI 不只是回答问题，还能主动操作外部工具（这里是模拟键盘输入），帮你完成多步骤任务",
+          "Function Calling（函数调用）：AI 判断要执行什么动作（如'输入文字到光标处'），并调用对应的系统功能来完成",
+          "工作流嵌入：好的 AI 产品不是让用户来 AI 的界面，而是让 AI 出现在用户本来就在用的工具里"
+        ],
+        "limitations_or_uncertainties": "目前为 beta 测试功能，未公开是否支持中文语音、是否需要订阅特定套餐、Linux 支持是否完整、对第三方应用的兼容性边界；未公开语音识别具体由哪家引擎提供",
+        "product_name": "Claude 桌面端（Claude desktop app）",
+        "sources": [
+          "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/",
+          "https://claude.com/resources/articles/talk-instead-of-type"
+        ],
+        "target_users": "需要频繁在多个应用间输入文字、希望减少打字负担的桌面端用户，如写邮件、填表单、写文档的办公人群",
+        "title_zh": "Claude 桌面端新增「quick write」语音输入功能，说话就能在任意应用里打字",
+        "usage_flow": [
+          "在 Claude 桌面端设置里开启 quick write 测试功能",
+          "点击其他应用里想要输入文字的位置（如邮件正文框），让光标就位",
+          "按住快捷键（Mac 是右 Command，Windows/Linux 是右 Ctrl）并开始说话",
+          "松开后，AI 将语音转成文字并直接输入到该光标位置"
+        ],
+        "user_problem": "以前用 Claude 语音输入后，需要手动复制文字、切换到另一个应用、再粘贴到对应位置，步骤繁琐，打断工作流",
+        "what_it_is": "Anthropic 在 Claude 桌面端测试的新功能，让用户按住快捷键对着麦克风说话，AI 直接把识别后的文字输入到其他应用的光标位置，不用来回复制粘贴。"
+      },
+      "stage": "deep_analysis"
+    },
     "855369bd46ad8ae9dcae16b0fd69aafc2712752001448d44c24f1e913d0968b3": {
       "created_at": "2026-10-17T04:23:53.483660+00:00",
       "model": "deepseek-flash",
@@ -84690,6 +85148,85 @@
       },
       "stage": "candidate_analysis"
     },
+    "88247326878caf387d13264b9d01024fc2c8f22fb09f26fe984ccb5519b271da": {
+      "created_at": "2026-12-18T05:18:35.057284+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "gilad-edelman-ai-literature-credibility-quote",
+        "evidence_status": "reported",
+        "follow_up": "无明确后续，可关注 AI 内容检测与出版行业应对。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:ac56995a57c51b97",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Simon Willison 转引《大西洋月刊》关于 AI 写作冲击文学行业的评论，属于观点摘录，无产品、代码或实践增量。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "Simon Willison 转引评论称，AI 代写正在损害文学行业公信力，真正受害的是认真写作的人和读者。",
+        "tags": [
+          "AI伦理",
+          "内容创作",
+          "观点"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "884063f2515944bd132add4390d3af0fe3bc33a879db0608a0ceb752989478b4": {
+      "created_at": "2026-12-18T05:18:25.365392+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "github-copilot-fusion-model-selection",
+        "evidence_status": "first_party",
+        "follow_up": "关注 Copilot Fusion 的模型选择策略是否公开更多细节及用户反馈。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:github.blog_ai-and-ml_feed_:9df1b80a461cb03f",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "GitHub Copilot Fusion",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "GitHub 官方博客解释 Copilot Fusion 如何选择模型，并回答代码审查微调、自动化构建和成本控制等问题，属于构建者公开的产品思路与实践经验，对 AI 产品经理有明确迁移价值。",
+        "region": "global",
+        "score": 8.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "GitHub 官方解释 Copilot Fusion 如何为不同任务选择模型，并分享代码审查微调、自动化构建和成本控制的实践，适合学习 AI 编程产品的设计思路。",
+        "tags": [
+          "AI编程",
+          "模型路由",
+          "成本控制",
+          "构建者实践"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "8840a4c17c32a39cbb6a685280e751b148cbec8d1321c82dfb89521b65b0214e": {
       "created_at": "2026-09-20T04:52:46.145694+00:00",
       "model": "deepseek-flash",
@@ -86417,6 +86954,45 @@
           "Agent",
           "开源",
           "浏览器自动化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8a93753214961cc453b060200948d319b1a30fdd45dc327e7960882400b0ee2d": {
+      "created_at": "2026-12-18T05:18:25.365323+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "openai-global-post-election-report",
+        "evidence_status": "first_party",
+        "follow_up": "关注报告中是否披露具体产品机制或用户数据。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:openai.com_news_rss.xml:87588e29dd0215bb",
+        "intelligence_type": "business_policy",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "ChatGPT",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "OpenAI 官方发布选举后报告，属于政策/治理类内容，与 AI 产品构建和模型能力直接关联较弱；对产品经理的迁移价值有限。",
+        "region": "global",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "OpenAI 发布全球选举后报告，说明 ChatGPT 如何帮助选民获取可靠信息并防范 AI 滥用，属于治理类信息而非产品构建案例。",
+        "tags": [
+          "AI治理",
+          "选举",
+          "OpenAI"
         ],
         "target_user": "",
         "verticals": []
@@ -91918,6 +92494,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "917a87ee81977af34ce8aeea4217c83fd0022379734d7777189b9d62e6660331": {
+      "created_at": "2026-12-18T05:18:39.555930+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "langchain-agent-engineering-state",
+        "evidence_status": "reported",
+        "follow_up": "关注 LangChain 后续是否发布对应的 agent 工程框架、评估方法或产品更新。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.latent.space_feed:9ada25101124e9e0",
+        "intelligence_type": "builder_insight",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "LangChain",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "LangChain 创始人 Harrison Chase 与 Julia Schottenstein 的一手实践讨论，涉及 agent 工程中的真实失败模式与设计思路，对构建者有明确可迁移增量；但为访谈/播客形式，非产品发布。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "LangChain 的 Harrison Chase 和 Julia Schottenstein 讨论 agent 工程现状，用“给 agent 一个目标，它删掉整个仓库”等思想实验说明 agent 可靠性问题，值得构建者理解 agent 设计的真实难点。",
+        "tags": [
+          "Agent",
+          "LangChain",
+          "Builder Insight"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "917c4bf1149b2a53d0cac5a8ccec0f2b145b1955e31d47a7da536b6251e25565": {
       "created_at": "2026-11-17T07:52:47.853353+00:00",
       "model": "deepseek-flash",
@@ -93173,6 +93788,45 @@
         "tags": [
           "Codex",
           "AI编程"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "93cf1b4e7e255052c210b04165ac9d26d1d92b455277a88bdc9741015e02d493": {
+      "created_at": "2026-12-18T05:18:35.057169+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "claude-quick-write-dictation-beta",
+        "evidence_status": "reported",
+        "follow_up": "关注该功能是否正式上线、支持语言及用户反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:3d6684bdee503732",
+        "intelligence_type": "product_case",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude Quick Write",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Claude 桌面端新增 quick write 测试功能，可在其他应用和网页中直接语音输入，属于明确的产品功能增量，对 AI 产品经理理解“AI 嵌入工作流”有参考价值。",
+        "region": "global",
+        "score": 8.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Anthropic 在 Claude 桌面端推出 quick write 测试功能，用户说话后 AI 可直接把文字输入其他应用和网页，省去复制粘贴。",
+        "tags": [
+          "语音输入",
+          "桌面端",
+          "工作流"
         ],
         "target_user": "",
         "verticals": []
@@ -103558,6 +104212,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "a3908faf9e5bdcfcfceaf604dda3a04d4062d608f59e0ef5a435228c922e4a37": {
+      "created_at": "2026-12-18T05:18:35.057203+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "signal-whittaker-ai-private-messaging-warning",
+        "evidence_status": "reported",
+        "follow_up": "关注后续是否有具体技术或政策证据支持这一判断。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:www.theverge.com_rss_ai-artificial-intelligence_index.xml:7f43cd463b092922",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Signal",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Signal 负责人对 AI 威胁私密通信的判断有行业观察价值，但属于观点访谈，缺少产品实践或可验证证据，接近收录阈值。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Signal 负责人 Meredith Whittaker 警告 AI 可能在两年内终结私密通信，值得关注隐私产品如何应对。",
+        "tags": [
+          "隐私",
+          "加密通信",
+          "行业观察"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "a391068265e0e660ae20f9ec58f50b6220b70881d067b191c673830d59638b90": {
       "created_at": "2026-12-02T21:31:32.546537+00:00",
       "model": "deepseek-flash",
@@ -111954,6 +112647,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "b0a9257241ca164562402bd37a5e1bb51ab10ba3c12acf2e6c675985a9e42748": {
+      "created_at": "2026-12-18T05:18:25.365303+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "mistral-5-flash-nano",
+        "evidence_status": "reported",
+        "follow_up": "关注 Mistral 官方发布及是否有开发者基于其构建新应用。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:sitemap:3ab2daf0ab97d147660b",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Mistral 5 Flash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 对 Mistral 5 Flash 和 Nano 的评测，属于模型能力/基准测试类内容，按规则通常低于 7 分；未明确展示能直接催生新产品体验的能力。",
+        "region": "global",
+        "score": 6.0,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 评测了 Mistral 5 Flash 和 Nano 两款模型，可作为了解模型能力边界的参考，但未展示明确的新产品机会。",
+        "tags": [
+          "模型评测",
+          "Mistral",
+          "基准测试"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "b0c2c15e6dd6270801ee3858c2872e525b8ee0012147c12abf5c6b8452beb66c": {
       "created_at": "2026-10-15T04:36:56.646309+00:00",
       "model": "deepseek-flash",
@@ -113397,6 +114129,45 @@
           "AI搜索",
           "营销工具",
           "Product Hunt"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b2c7072866cb3445ab6db35977262dd1ed9af7cffea60602ca4a2c264854d07e": {
+      "created_at": "2026-12-18T05:18:25.365212+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "lovable-native-mobile-apps",
+        "evidence_status": "first_party",
+        "follow_up": "观察是否提供可验证 Demo、用户案例及与网页版生成流程的差异。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "public_web:sitemap:fcc62fe4127c9abedb4f",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Lovable",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Lovable 官方博客宣布支持原生移动应用，属于产品能力扩展，对 AI 产品经理理解“从网页生成到移动端交付”的路径有直接参考价值；但正文信息有限，缺少用户反馈和具体使用案例。",
+        "region": "global",
+        "score": 8.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Lovable 宣布支持原生移动应用，让用户用 AI 生成可直接上架的移动端产品，值得关注其如何把网页生成能力延伸到移动端。",
+        "tags": [
+          "AI编程",
+          "移动应用",
+          "产品发布"
         ],
         "target_user": "",
         "verticals": []
@@ -121164,6 +121935,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "be2f5fe5dc9f052c23310d684f185e692162ccb92d67e4f04ea4ffc190fc2ced": {
+      "created_at": "2026-12-18T05:18:39.556033+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "vercel-workflow-sdk-unlimited-events",
+        "evidence_status": "first_party",
+        "follow_up": "关注 QuickJS 运行时的兼容性限制、定价变化以及社区在长时 agent 场景中的实际使用反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:vercel.com_changelog_rss:40de347a1f183841",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Vercel Workflow SDK",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Vercel 官方更新，Workflow SDK 支持 QuickJS 运行时快照恢复，解除单次运行 25,000 事件上限，直接利好长时运行的 agent 和聊天会话；属于底层基础设施改进，对产品构建者有明确迁移价值。",
+        "region": "global",
+        "score": 7.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Vercel 的 Workflow SDK 新增 QuickJS 运行时快照恢复，让 agent 和聊天会话等长时运行任务不再受 25,000 事件上限限制，恢复速度也不再随日志增长而变慢。",
+        "tags": [
+          "Vercel",
+          "Workflow SDK",
+          "Agent",
+          "基础设施"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "be369d65499667dcc83b21fb5a90d5b0337731bda648434907e996d2cf080c70": {
       "created_at": "2026-08-03T03:53:58.102939+00:00",
       "model": "deepseek-v4-flash",
@@ -121624,6 +122435,46 @@
           "企业落地",
           "工作流",
           "金融"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "bf2459da4ed6f3623c13434db4c144f80ddc0b8bc2aaf3bb837fee2ced0a0aff": {
+      "created_at": "2026-12-18T05:18:35.057328+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "simonw-uk-mountains-grand-canyon-tool",
+        "evidence_status": "first_party",
+        "follow_up": "查看其公开的提示词和工具源码，观察类似小工具能否复用。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:73d42aebec9febe0",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "UK mountains in the Grand Canyon",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者 Simon Willison 用 GPT-6.3 Astra 做出可访问的小工具，并公开提示词和视频 Demo，完整展示“想法—提示—产品”的过程，对初学者有直接借鉴价值。",
+        "region": "global",
+        "score": 7.8,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Simon Willison 用 GPT-6.3 Astra 做了个小工具，回答“英国山脉能否放进大峡谷”，并公开了提示词和演示视频。",
+        "tags": [
+          "个人产品",
+          "GPT",
+          "构建过程",
+          "Demo"
         ],
         "target_user": "",
         "verticals": []
@@ -129981,6 +130832,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "cc7f646f6a2fa8a96e529e037f542c8b40634cc60ae81831fd10d91d7b3fc593": {
+      "created_at": "2026-12-18T05:18:25.365340+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "embeddinggemma-biomedicine",
+        "evidence_status": "first_party",
+        "follow_up": "查看模型卡、基准表现及是否有医疗产品集成案例。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:blog.google_innovation-and-ai_technology_ai_rss_:c55ac896ce09b958",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "EmbeddingGemma for Biomedicine",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Google 官方发布面向生物医学的 EmbeddingGemma，属于垂直领域模型能力更新，符合医药健康垂直 AI 的优先方向；但正文信息极少，缺少具体使用案例和产品化路径。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Google 发布面向生物医学的 EmbeddingGemma 嵌入模型，帮助医疗健康场景做语义检索，值得关注其能否催生垂直 AI 产品。",
+        "tags": [
+          "医疗AI",
+          "嵌入模型",
+          "垂直模型"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "cc867b43dd3706ddcc5b5ac9323627ca9e78e0193a9a8f39e8a79b2e2f5902cc": {
       "created_at": "2026-10-04T05:50:53.052276+00:00",
       "model": "deepseek-flash",
@@ -133040,6 +133930,45 @@
           "数学",
           "模型能力",
           "分析"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "d203c33b4ac1e88c696d1e717fb176a3ad5648586b6ef57425dfae41cba45548": {
+      "created_at": "2026-12-18T05:18:25.365285+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "optima-cli",
+        "evidence_status": "reported",
+        "follow_up": "寻找 Optima CLI 官方文档或 GitHub 仓库以验证能力。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:sitemap:d23c66bed5ca7b4e0f31",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Optima CLI",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 对 Optima CLI 的介绍，信息量有限，缺少一手产品细节、用户反馈或明确构建过程，属于弱相关评测内容。",
+        "region": "global",
+        "score": 5.8,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 介绍了 Optima CLI 这一命令行 AI 工具，但缺少足够的产品细节和用户反馈，暂不值得优先拆解。",
+        "tags": [
+          "CLI",
+          "AI工具",
+          "产品评测"
         ],
         "target_user": "",
         "verticals": []
@@ -151398,6 +152327,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "ef79e6bfe08160d6fa3aef113f8a2f79d433780cd91eaf5d8e916712de890f84": {
+      "created_at": "2026-12-18T05:18:25.365410+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "molmo3-vllm-segmentation-pointing",
+        "evidence_status": "verified",
+        "follow_up": "获取博客正文，确认分割和指向能力的具体用法及 Demo。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:huggingface.co_blog_feed.xml:26040c66e29ca444",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Molmo 3",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Hugging Face 博客介绍为 Molmo 3 在 vLLM 中增加分割和无文本指向能力，属于模型能力与工程实现更新；但正文为空，无法判断具体产品价值和用户场景，信息不足。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "Hugging Face 介绍为 Molmo 3 在 vLLM 中增加图像分割和无文本指向能力，可能拓展多模态应用场景，但缺少正文细节。",
+        "tags": [
+          "多模态",
+          "vLLM",
+          "模型能力"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "ef9221614380a86e96e130c9be5af2a0b24feb8f45013d684feda307e710e605": {
       "created_at": "2026-11-03T06:45:18.433418+00:00",
       "model": "deepseek-flash",
@@ -160162,6 +161130,45 @@
         "tags": [
           "多模态",
           "无障碍"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "fb9198fde51361f4207a4047fb0103d16bc67a81a534ac19c5a8a569f993aed0": {
+      "created_at": "2026-12-18T05:18:25.365269+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "coding-agent-index-perplexity-cli-copilot-fusion",
+        "evidence_status": "reported",
+        "follow_up": "关注榜单方法论及后续产品版本变化。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:sitemap:d734bdb545267ae6308d",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Perplexity CLI",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Artificial Analysis 的 Coding Agent Index 排名更新，属于基准测试类内容，按规则通常低于 7 分；但涉及 Perplexity CLI 与 GitHub Copilot Fusion 两个具体产品，对了解编码 Agent 竞争格局有轻度参考。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 的编码 Agent 榜单显示 Perplexity CLI 与 GitHub Copilot Fusion 并列领先，可作为观察编码 Agent 产品竞争的参考。",
+        "tags": [
+          "编码Agent",
+          "基准测试",
+          "产品竞争"
         ],
         "target_user": "",
         "verticals": []
