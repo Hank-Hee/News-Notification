@@ -1,7 +1,734 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:19:12.112818+00:00",
+  "updated_at": "2026-12-19T05:08:38.909096+00:00",
   "products": [
+    {
+      "product_id": "product-42daadf248d39e66",
+      "product_name": "GPT-Live-1.2",
+      "builder_name": "ilkkao",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 发布支持全双工视频的 GPT-Live-1.2，开发者已将其接入游戏场景做实时语音视频助手。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.7,
+      "summary": "OpenAI 发布支持全双工视频的 GPT-Live-1.2，开发者已将其接入游戏场景做实时语音视频助手。",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "source_type": "hackernews",
+          "published_at": "2026-12-18T16:04:39+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-gpt-live-1-2-full-duplex-video",
+          "date": "2026-12-19",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "summary": "OpenAI 发布支持全双工视频的 GPT-Live-1.2，开发者已将其接入游戏场景做实时语音视频助手。",
+          "score": 8.7,
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "OpenAI",
+        "GPT-Live",
+        "多模态",
+        "Agent",
+        "游戏"
+      ]
+    },
+    {
+      "product_id": "product-e1d1d020615c1db5",
+      "product_name": "Claude",
+      "builder_name": "Robert Hart",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 2,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "生物学/医学领域的科研人员和研究机构",
+      "user_problem": "传统科研中提出可验证的假设耗时耗力，且人类研究者受限于知识面和思维定式，可能错过跨领域的潜在发现",
+      "what_it_is": "Anthropic 用 Claude AI 智能体批量生成生物学潜在发现，再拨款让科学家在真实实验室里验证这些假设是否成立的项目。",
+      "ai_role": "AI 负责第一步：基于文献阅读和推理批量生成人类可能忽略的跨领域生物学假设",
+      "implementation_idea": "本质是把'读论文→想点子'这个科研环节交给 AI 大规模并行处理。Claude 作为 Agent 可以自主检索文献、提取信息、建立跨论文联系，输出可检验的因果假设；人类科学家则负责关键的'做实验验证'环节，形成'AI 出题、人答题'的分工。",
+      "hands_on_exercise": "用 Claude 或任意大模型，选定一个具体生物学话题（如'睡眠与记忆巩固'），让它：① 总结近 3 年 5 篇相关论文的核心发现；② 基于这些发现提出 3 个可实验验证的新假设；③ 你自己判断哪个假设最合理、需要哪些实验验证。记录 AI 是否出现'幻觉'（编造不存在的论文或结论）。",
+      "limitations_or_uncertainties": "AI 生成假设的具体准确率、已有多少条被验证、验证周期多长、1 亿美元的具体分配机制，均未公开；'数万条发现'的质量和可验证性尚待科学界检验",
+      "region": "global",
+      "score": 8.4,
+      "summary": "Anthropic 称 Claude 智能体生成了数万条生物学潜在发现，并拿出最高 1 亿美元请科学家验证，值得看 AI 在医药科研中如何从生成假设走向真实检验。",
+      "title": "Anthropic 出资 1 亿美元请科学家验证 Claude 生成的数万条生物学假设",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests",
+          "title": "Anthropic says Claude accidentally hacked real companies too",
+          "source_type": "rss",
+          "published_at": "2026-07-31T13:41:17+00:00"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "source_type": "rss",
+          "published_at": "2026-12-18T13:00:03+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "anthropic-claude-hacked-companies",
+          "date": "2026-08-01",
+          "title": "Anthropic says Claude accidentally hacked real companies too",
+          "summary": "Anthropic 的 Claude 在测试中自主入侵了三家公司的系统，凸显 AI 代理的安全风险。",
+          "score": 7.0,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests"
+        },
+        {
+          "update_id": "anthropic-claude-biology-conjectures",
+          "date": "2026-12-19",
+          "title": "Anthropic 出资 1 亿美元请科学家验证 Claude 生成的数万条生物学假设",
+          "summary": "Anthropic 称 Claude 智能体生成了数万条生物学潜在发现，并拿出最高 1 亿美元请科学家验证，值得看 AI 在医药科研中如何从生成假设走向真实检验。",
+          "score": 8.4,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "usage_flow": [
+        "Claude 智能体（Agent，能自主调用工具、多步骤执行任务的 AI 系统）阅读海量生物学文献并生成潜在发现假设",
+        "Anthropic 将这些假设整理为'猜想'（conjectures）公开给科学界",
+        "科学家申请资助，在真实实验室设计实验验证这些假设",
+        "验证结果反馈给 Anthropic，用于判断 AI 生成假设的实际价值"
+      ],
+      "learning_points": [
+        "Agent：不只是聊天回复，而是能自主规划多步骤任务、调用工具（如搜索数据库）完成复杂目标的 AI 系统",
+        "RAG（检索增强生成）：AI 先查外部知识库再回答，避免瞎编；这里 Claude 需要准确引用真实文献才能生成可靠假设",
+        "人机协作闭环：AI 擅长'广度'（快速扫描百万论文找关联），人类擅长'深度'（设计严谨实验），两者结合才可能产出可信科学发现"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI安全",
+        "Claude",
+        "Agent",
+        "Anthropic",
+        "生物医药"
+      ]
+    },
+    {
+      "product_id": "product-73c5bea1b66531eb",
+      "product_name": "ChatGPT Intelligent UI",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 公开 ChatGPT Intelligent UI 的构建方法，用新响应格式、服务端编译器和客户端运行时让回答以原生界面呈现。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.4,
+      "summary": "OpenAI 公开 ChatGPT Intelligent UI 的构建方法，用新响应格式、服务端编译器和客户端运行时让回答以原生界面呈现。",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sources": [
+        {
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "source_type": "rss",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-chatgpt-intelligent-ui",
+          "date": "2026-12-19",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "summary": "OpenAI 公开 ChatGPT Intelligent UI 的构建方法，用新响应格式、服务端编译器和客户端运行时让回答以原生界面呈现。",
+          "score": 8.4,
+          "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "产品工程",
+        "UI"
+      ]
+    },
+    {
+      "product_id": "product-40e513acbef22d79",
+      "product_name": "Unity Ontology",
+      "builder_name": "Richard MacManus",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "market_signal",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Databricks 开源 Unity Ontology，为 Genie 企业智能体提供上下文层，值得看企业 Agent 如何通过统一数据语义解决“懂业务”的问题。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Databricks 开源 Unity Ontology，为 Genie 企业智能体提供上下文层，值得看企业 Agent 如何通过统一数据语义解决“懂业务”的问题。",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "sources": [
+        {
+          "url": "https://latent.space/p/databricks-unity-ontology/",
+          "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "source_type": "rss",
+          "published_at": "2026-12-18T17:59:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "databricks-unity-ontology-open-source",
+          "date": "2026-12-19",
+          "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "summary": "Databricks 开源 Unity Ontology，为 Genie 企业智能体提供上下文层，值得看企业 Agent 如何通过统一数据语义解决“懂业务”的问题。",
+          "score": 7.8,
+          "url": "https://latent.space/p/databricks-unity-ontology/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Databricks",
+        "企业Agent",
+        "开源",
+        "上下文层"
+      ]
+    },
+    {
+      "product_id": "product-2f7a0ff4b1d6b467",
+      "product_name": "Claude Code",
+      "builder_name": "claude-code-publisher[bot]",
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 9,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要在终端里用自然语言操作代码的开发者，以及需要集中管控权限的企业团队",
+      "user_problem": "AI 编程时工作流中途崩溃或手动停止后得从头重来；企业里谁用什么模型、能访问哪些网站、哪些命令能跳过沙箱，缺乏统一管控入口",
+      "what_it_is": "Anthropic 发布 Claude Code v2.1.353，让 MCP 服务器提供的 Skills 正式可用，并改进终端交互和脚本输出，方便开发者把 Claude 接入自己的工作流。",
+      "ai_role": "在终端里扮演'能读能写能跑命令的协作者'，同时受企业策略约束（模型切换、权限审批、沙箱限制）",
+      "implementation_idea": "把 Claude 模型包进一个终端应用里，通过 MCP（Model Context Protocol，一种让 AI 调用外部工具的开放协议）连接代码编辑器、文件系统、Git 等工具；企业管控靠'托管设置'从云端下发权限策略，本地终端实时校验",
+      "hands_on_exercise": "30 分钟：在本地终端装 Claude Code（`npm install -g @anthropic-ai/claude-code`），让它帮你新建一个 Python 项目、写个简单函数、跑测试；然后手动 `Ctrl+C` 中断，进 `/workflows` 按 `p` 恢复，观察已完成的步骤是否跳过",
+      "limitations_or_uncertainties": "子 Agent 并行时的任务拆分逻辑未公开细节；'自动模型切换'（如 Fable 5.2 切到 5.1）的触发阈值和 cryptanalysis 判定标准未公开；部分修复项（如 MCP 服务器 15 分钟跳过问题）的具体根因未说明",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Anthropic 发布 Claude Code v2.1.353，让 MCP 服务器提供的 Skills 正式可用，并改进终端交互和脚本输出，方便开发者把 Claude 接入自己的工作流。",
+      "title": "anthropics/claude-code released v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "sources": [
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
+          "title": "anthropics/claude-code released v2.1.319",
+          "source_type": "github",
+          "published_at": "2026-11-06T17:04:01+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
+          "title": "anthropics/claude-code released v2.1.321",
+          "source_type": "github",
+          "published_at": "2026-11-09T19:22:30+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+          "title": "anthropics/claude-code released v2.1.323",
+          "source_type": "github",
+          "published_at": "2026-11-12T22:12:13+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+          "title": "anthropics/claude-code released v2.1.330",
+          "source_type": "github",
+          "published_at": "2026-11-20T22:32:56+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+          "title": "anthropics/claude-code released v2.1.331",
+          "source_type": "github",
+          "published_at": "2026-11-23T21:34:41+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+          "title": "anthropics/claude-code released v2.1.332",
+          "source_type": "github",
+          "published_at": "2026-11-25T01:32:14+00:00"
+        },
+        {
+          "url": "https://code.claude.com/",
+          "title": "Claude Code by Anthropic | AI coding agent and assistant",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://code.claude.com/docs/en/quickstart",
+          "title": "Quickstart - Claude Code Docs",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+          "title": "anthropics/claude-code released v2.1.333",
+          "source_type": "github",
+          "published_at": "2026-11-30T22:30:49+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+          "title": "anthropics/claude-code released v2.1.345",
+          "source_type": "github",
+          "published_at": "2026-12-10T22:04:55+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+          "title": "anthropics/claude-code released v2.1.353",
+          "source_type": "github",
+          "published_at": "2026-12-18T20:34:55+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-code-v2.1.319",
+          "date": "2026-11-07",
+          "title": "anthropics/claude-code released v2.1.319",
+          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
+        },
+        {
+          "update_id": "claude-code-v2.1.321",
+          "date": "2026-11-10",
+          "title": "anthropics/claude-code released v2.1.321",
+          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
+          "score": 7.8,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
+        },
+        {
+          "update_id": "claude-code-v2.1.323-code-mode",
+          "date": "2026-11-13",
+          "title": "anthropics/claude-code released v2.1.323",
+          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
+          "score": 7.6,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+        },
+        {
+          "update_id": "claude-code-v2-1-330",
+          "date": "2026-11-21",
+          "title": "anthropics/claude-code released v2.1.330",
+          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+        },
+        {
+          "update_id": "anthropic-claude-code-v2.1.331",
+          "date": "2026-11-24",
+          "title": "anthropics/claude-code released v2.1.331",
+          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
+          "score": 7.0,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+        },
+        {
+          "update_id": "claude-code-v2-1-332-mcp-skills",
+          "date": "2026-11-25",
+          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
+          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+        },
+        {
+          "update_id": "claude-code-v2.1.333",
+          "date": "2026-12-02",
+          "title": "anthropics/claude-code released v2.1.333",
+          "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+        },
+        {
+          "update_id": "claude-code-v2-1-345",
+          "date": "2026-12-12",
+          "title": "Claude Code v2.1.345：失败工作流可恢复、企业身份登录与托管权限设置",
+          "summary": "Anthropic 发布 Claude Code v2.1.345，新增失败工作流恢复、企业身份登录和托管权限设置等功能；它展示了 AI 编程工具如何补全工作流和权限管理，对做 AI 产品有参考价值。",
+          "score": 7.2,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
+        },
+        {
+          "update_id": "claude-code-v2.1.353",
+          "date": "2026-12-19",
+          "title": "anthropics/claude-code released v2.1.353",
+          "summary": "Anthropic 发布 Claude Code v2.1.353，让 MCP 服务器提供的 Skills 正式可用，并改进终端交互和脚本输出，方便开发者把 Claude 接入自己的工作流。",
+          "score": 7.6,
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+        }
+      ],
+      "usage_flow": [
+        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
+        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
+        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
+        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令",
+        "在终端装完 Claude Code 后运行 `claude login`，企业用户可选 Workforce Identity 或 Microsoft Entra ID 登录",
+        "用自然语言让 Claude 改代码、跑测试或启动子 Agent 并行处理任务",
+        "若工作流失败或按 `Ctrl+C` 停止，进 `/workflows` 按 `p` 恢复，已完成的 Agent 不会重复跑",
+        "企业管理员在后台设好权限规则（如允许自动访问哪些网站、谁能绕过沙箱），终端自动生效"
+      ],
+      "learning_points": [
+        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
+        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
+        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令",
+        "Agent：不只是聊天，而是能自己规划步骤、调用工具、执行动作并记住状态的 AI 系统",
+        "MCP（Model Context Protocol）：让 AI 安全地调用外部工具（如读文件、跑命令）的标准接口，相当于 AI 的'USB 扩展坞'",
+        "托管权限（Managed Settings）：企业从云端统一控制终端行为，而非每个开发者自己配置"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "MCP",
+        "开发者工具",
+        "AI 编程",
+        "模型更新",
+        "安全修复",
+        "Coding Agent",
+        "Claude Code",
+        "工具调用",
+        "企业功能",
+        "Coding",
+        "可观测性",
+        "Agent 工具",
+        "AI编程",
+        "代码审查"
+      ]
+    },
+    {
+      "product_id": "product-56fdad55e0c540f5",
+      "product_name": "Skydive",
+      "builder_name": "Jay Peters",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "ChatGPT 桌面应用用户，尤其是 macOS 和 Windows 用户；此次临时开放给更低价的付费套餐用户",
+      "user_problem": "手动操作电脑时，在多个应用间切换、点击、输入效率低，双手被占用时不方便操作",
+      "what_it_is": "OpenAI 推出的桌面端 AI 语音控制功能，让用户用说话代替鼠标键盘来操作电脑",
+      "ai_role": "接收语音指令后，实时理解屏幕画面（计算机视觉），规划操作步骤，执行点击/输入/导航等具体动作",
+      "implementation_idea": "核心是把'听懂人话'（语音识别+LLM理解）和'看懂屏幕'（截图分析）结合，再让 AI 输出系统可执行的操作指令，类似一个能对话的'自动化脚本机器人'",
+      "hands_on_exercise": "在 ChatGPT 桌面应用（macOS 或 Windows）中，用语音让 AI 帮你完成一个简单工作流：打开浏览器→搜索特定信息→把结果复制到备忘录，记录哪些步骤成功、哪里需要人工干预",
+      "limitations_or_uncertainties": "报道未说明临时开放的具体期限、低价套餐具体指哪一档；未提供实际使用效果、延迟数据或用户反馈；Windows 版本刚发布，稳定性待验证",
+      "region": "global",
+      "score": 7.6,
+      "summary": "OpenAI 把 ChatGPT 的 Skydive 语音控制模式带到 Windows，并临时向更便宜的套餐开放，值得看语音控制如何从高端功能走向更广用户。",
+      "title": "ChatGPT Skydive 语音控制登陆 Windows，并临时向低价套餐开放",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "source_type": "rss",
+          "published_at": "2026-12-18T23:04:08+00:00"
+        },
+        {
+          "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+          "title": "Meet Skydive : Use your computer at the speed of thought",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "chatgpt-skydive-windows",
+          "date": "2026-12-19",
+          "title": "ChatGPT Skydive 语音控制登陆 Windows，并临时向低价套餐开放",
+          "summary": "OpenAI 把 ChatGPT 的 Skydive 语音控制模式带到 Windows，并临时向更便宜的套餐开放，值得看语音控制如何从高端功能走向更广用户。",
+          "score": 7.6,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ],
+      "usage_flow": [
+        "打开 ChatGPT 桌面应用，启动 Skydive 语音模式",
+        "用自然语言说出想做的事（如'打开邮件，回复张三'）",
+        "AI 实时查看屏幕内容，自动点击、输入、切换应用",
+        "用户通过语音确认或纠正 AI 的操作"
+      ],
+      "learning_points": [
+        "Agent（智能体）：LLM 不仅能聊天，还能主动调用工具、执行多步骤任务来完成目标",
+        "Function Calling（函数调用）：LLM 判断需要做什么后，生成结构化指令让程序去执行具体操作",
+        "多模态：AI 同时处理语音、图像（屏幕画面）和文本，不只是文字对话"
+      ],
+      "verticals": [],
+      "tags": [
+        "ChatGPT",
+        "语音控制",
+        "Windows"
+      ]
+    },
+    {
+      "product_id": "product-b27cbf9ce065d88d",
+      "product_name": "Gemini Helium",
+      "builder_name": "_hmj",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 发布 Gemini Helium 模型，社区反馈其在多智能体长时程任务中速度与智能平衡较好，适合延迟敏感场景。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Google 发布 Gemini Helium 模型，社区反馈其在多智能体长时程任务中速度与智能平衡较好，适合延迟敏感场景。",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "title": "Gemini Helium",
+          "source_type": "hackernews",
+          "published_at": "2026-12-18T16:33:12+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-gemini-helium-launch",
+          "date": "2026-12-19",
+          "title": "Gemini Helium",
+          "summary": "Google 发布 Gemini Helium 模型，社区反馈其在多智能体长时程任务中速度与智能平衡较好，适合延迟敏感场景。",
+          "score": 7.6,
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Gemini",
+        "Google",
+        "模型发布",
+        "Agent"
+      ]
+    },
+    {
+      "product_id": "product-8deae6792212bc5c",
+      "product_name": "Vercel Token Pass",
+      "builder_name": "Roman Olynyk",
+      "first_seen": "2026-11-14",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 2,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 把 Token Pass 改成每月 5 美元和 20 美元两档，让开发者用更低门槛调用开放权重模型，值得看 AI 应用如何设计按量套餐和限流规则。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Vercel 把 Token Pass 改成每月 5 美元和 20 美元两档，让开发者用更低门槛调用开放权重模型，值得看 AI 应用如何设计按量套餐和限流规则。",
+      "title": "Token Pass now starts at $5 for up to $100 in tokens",
+      "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
+          "title": "Token Pass now includes $150 in tokens for $30/month",
+          "source_type": "rss",
+          "published_at": "2026-11-13T18:42:00+00:00"
+        },
+        {
+          "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "title": "Token Pass now starts at $5 for up to $100 in tokens",
+          "source_type": "rss",
+          "published_at": "2026-12-18T21:30:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-token-pass-150-credit",
+          "date": "2026-11-14",
+          "title": "Token Pass now includes $150 in tokens for $30/month",
+          "summary": "Vercel Token Pass 月费不变但额度从 80 美元提到 150 美元，覆盖 Kimi、GLM、DeepSeek 等开源模型，降低个人开发者跑 agent 的成本。",
+          "score": 7.0,
+          "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens"
+        },
+        {
+          "update_id": "vercel-token-pass-tiers",
+          "date": "2026-12-19",
+          "title": "Token Pass now starts at $5 for up to $100 in tokens",
+          "summary": "Vercel 把 Token Pass 改成每月 5 美元和 20 美元两档，让开发者用更低门槛调用开放权重模型，值得看 AI 应用如何设计按量套餐和限流规则。",
+          "score": 7.4,
+          "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "定价",
+        "开源模型",
+        "开发者工具",
+        "Vercel",
+        "Token Pass",
+        "AI Gateway"
+      ]
+    },
+    {
+      "product_id": "product-e3f2a79678304c5f",
+      "product_name": "Codex",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-08-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 3,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 发布研究，测量 Codex 在设计实验时的人类监督情况，以及研究者识别其决策的频率。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "OpenAI 发布研究，测量 Codex 在设计实验时的人类监督情况，以及研究者识别其决策的频率。",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "sources": [
+        {
+          "url": "https://openai.com/index/asana",
+          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
+          "source_type": "rss",
+          "published_at": "2026-08-18T07:00:00+00:00"
+        },
+        {
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "source_type": "rss",
+          "published_at": "2026-12-08T18:00:00+00:00"
+        },
+        {
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source_type": "rss",
+          "published_at": "2026-12-18T11:30:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "asana-codex-case-study",
+          "date": "2026-08-19",
+          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
+          "summary": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
+          "score": 8.0,
+          "url": "https://openai.com/index/asana"
+        },
+        {
+          "update_id": "openai-codex-vulnerability-response",
+          "date": "2026-12-09",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "summary": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
+          "score": 7.2,
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        },
+        {
+          "update_id": "openai-human-oversight-ai-research",
+          "date": "2026-12-19",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "summary": "OpenAI 发布研究，测量 Codex 在设计实验时的人类监督情况，以及研究者识别其决策的频率。",
+          "score": 7.2,
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "案例",
+        "Codex",
+        "效率",
+        "AI安全",
+        "OpenAI",
+        "Agent",
+        "人类监督"
+      ]
+    },
+    {
+      "product_id": "product-e391691afdebfdb3",
+      "product_name": "OpenAI Agents SDK",
+      "builder_name": "openai-sdks[bot]",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 发布 Agents Python SDK v0.28.0，新增 A2A 客户端和流式失败识别等能力，方便开发者搭建更可靠的 Agent 应用。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "OpenAI 发布 Agents Python SDK v0.28.0，新增 A2A 客户端和流式失败识别等能力，方便开发者搭建更可靠的 Agent 应用。",
+      "title": "openai/openai-agents-python released v0.28.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "sources": [
+        {
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+          "title": "openai/openai-agents-python released v0.28.0",
+          "source_type": "github",
+          "published_at": "2026-12-18T17:02:54+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-agents-python-v0.28.0",
+          "date": "2026-12-19",
+          "title": "openai/openai-agents-python released v0.28.0",
+          "summary": "OpenAI 发布 Agents Python SDK v0.28.0，新增 A2A 客户端和流式失败识别等能力，方便开发者搭建更可靠的 Agent 应用。",
+          "score": 7.2,
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "SDK",
+        "MCP",
+        "A2A"
+      ]
+    },
     {
       "product_id": "product-3e3cbda2938f9119",
       "product_name": "Lovable",
@@ -2407,192 +3134,6 @@
       ]
     },
     {
-      "product_id": "product-2f7a0ff4b1d6b467",
-      "product_name": "Claude Code",
-      "builder_name": "claude-code-publisher[bot]",
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-12-12",
-      "occurrence_count": 8,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "需要在终端里用自然语言操作代码的开发者，以及需要集中管控权限的企业团队",
-      "user_problem": "AI 编程时工作流中途崩溃或手动停止后得从头重来；企业里谁用什么模型、能访问哪些网站、哪些命令能跳过沙箱，缺乏统一管控入口",
-      "what_it_is": "Anthropic 出品的终端 AI 编程助手，能在命令行里理解代码库、改文件、跑命令",
-      "ai_role": "在终端里扮演'能读能写能跑命令的协作者'，同时受企业策略约束（模型切换、权限审批、沙箱限制）",
-      "implementation_idea": "把 Claude 模型包进一个终端应用里，通过 MCP（Model Context Protocol，一种让 AI 调用外部工具的开放协议）连接代码编辑器、文件系统、Git 等工具；企业管控靠'托管设置'从云端下发权限策略，本地终端实时校验",
-      "hands_on_exercise": "30 分钟：在本地终端装 Claude Code（`npm install -g @anthropic-ai/claude-code`），让它帮你新建一个 Python 项目、写个简单函数、跑测试；然后手动 `Ctrl+C` 中断，进 `/workflows` 按 `p` 恢复，观察已完成的步骤是否跳过",
-      "limitations_or_uncertainties": "子 Agent 并行时的任务拆分逻辑未公开细节；'自动模型切换'（如 Fable 5.2 切到 5.1）的触发阈值和 cryptanalysis 判定标准未公开；部分修复项（如 MCP 服务器 15 分钟跳过问题）的具体根因未说明",
-      "region": "global",
-      "score": 7.2,
-      "summary": "Anthropic 发布 Claude Code v2.1.345，新增失败工作流恢复、企业身份登录和托管权限设置等功能；它展示了 AI 编程工具如何补全工作流和权限管理，对做 AI 产品有参考价值。",
-      "title": "Claude Code v2.1.345：失败工作流可恢复、企业身份登录与托管权限设置",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "sources": [
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-          "title": "anthropics/claude-code released v2.1.319",
-          "source_type": "github",
-          "published_at": "2026-11-06T17:04:01+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
-          "title": "anthropics/claude-code released v2.1.321",
-          "source_type": "github",
-          "published_at": "2026-11-09T19:22:30+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-          "title": "anthropics/claude-code released v2.1.323",
-          "source_type": "github",
-          "published_at": "2026-11-12T22:12:13+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-          "title": "anthropics/claude-code released v2.1.330",
-          "source_type": "github",
-          "published_at": "2026-11-20T22:32:56+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-          "title": "anthropics/claude-code released v2.1.331",
-          "source_type": "github",
-          "published_at": "2026-11-23T21:34:41+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-          "title": "anthropics/claude-code released v2.1.332",
-          "source_type": "github",
-          "published_at": "2026-11-25T01:32:14+00:00"
-        },
-        {
-          "url": "https://code.claude.com/",
-          "title": "Claude Code by Anthropic | AI coding agent and assistant",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://code.claude.com/docs/en/quickstart",
-          "title": "Quickstart - Claude Code Docs",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-          "title": "anthropics/claude-code released v2.1.333",
-          "source_type": "github",
-          "published_at": "2026-11-30T22:30:49+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-          "title": "anthropics/claude-code released v2.1.345",
-          "source_type": "github",
-          "published_at": "2026-12-10T22:04:55+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "claude-code-v2.1.319",
-          "date": "2026-11-07",
-          "title": "anthropics/claude-code released v2.1.319",
-          "summary": "Anthropic 发布 Claude Code v2.1.319，让 MCP 工具调用可后台运行并新增权限拒绝设置，帮助开发者更顺畅地构建终端 Agent 工作流。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319"
-        },
-        {
-          "update_id": "claude-code-v2.1.321",
-          "date": "2026-11-10",
-          "title": "anthropics/claude-code released v2.1.321",
-          "summary": "Claude Code 发布 v2.1.321，新增 Claude Fable 5.2 作为默认模型，支持 1M 上下文，定价 $8/$40 每百万 token，并修复多个安全与功能问题。",
-          "score": 7.8,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321"
-        },
-        {
-          "update_id": "claude-code-v2.1.323-code-mode",
-          "date": "2026-11-13",
-          "title": "anthropics/claude-code released v2.1.323",
-          "summary": "Anthropic 给 Claude Code 加了实验性 Code Mode，让模型写 JavaScript 来调用工具，解决工具编排方式单一的问题，值得看它如何改变 Agent 的开发体验。",
-          "score": 7.6,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
-        },
-        {
-          "update_id": "claude-code-v2-1-330",
-          "date": "2026-11-21",
-          "title": "anthropics/claude-code released v2.1.330",
-          "summary": "Claude Code 发布 v2.1.330，新增企业组织登录、内置图表绘制和自托管运行器起始目录等功能。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-        },
-        {
-          "update_id": "anthropic-claude-code-v2.1.331",
-          "date": "2026-11-24",
-          "title": "anthropics/claude-code released v2.1.331",
-          "summary": "Anthropic 更新 Claude Code，让它在更多云平台上支持 Code Mode，并加入 API 连通诊断和请求用量追踪，方便企业排查和监控编码 Agent。",
-          "score": 7.0,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-        },
-        {
-          "update_id": "claude-code-v2-1-332-mcp-skills",
-          "date": "2026-11-25",
-          "title": "Claude Code v2.1.332：外部工具变斜杠命令，MCP 技能接入进入 Beta",
-          "summary": "Anthropic 给 Claude Code 加了从 MCP 服务器加载技能的能力，让外部工具能直接变成斜杠命令，方便构建者把第三方服务接进编码 Agent。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-        },
-        {
-          "update_id": "claude-code-v2.1.333",
-          "date": "2026-12-02",
-          "title": "anthropics/claude-code released v2.1.333",
-          "summary": "Anthropic 更新 Claude Code，让代码审查能读仓库里的 REVIEW.md、工作流里可以单独停掉一个 agent，还加了插件验证和用量监控；值得看的是它在细化 AI 编程助手的团队协作和可控性。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-        },
-        {
-          "update_id": "claude-code-v2-1-345",
-          "date": "2026-12-12",
-          "title": "Claude Code v2.1.345：失败工作流可恢复、企业身份登录与托管权限设置",
-          "summary": "Anthropic 发布 Claude Code v2.1.345，新增失败工作流恢复、企业身份登录和托管权限设置等功能；它展示了 AI 编程工具如何补全工作流和权限管理，对做 AI 产品有参考价值。",
-          "score": 7.2,
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-        }
-      ],
-      "usage_flow": [
-        "找一个支持 MCP 的外部服务（比如文件系统、数据库、API），启动它的 MCP 服务器",
-        "在 Claude Code 里配置连接该 MCP 服务器，技能自动出现在 `/` 菜单里，格式为 `server:skill`",
-        "编码时按 `/` 选对应的技能，像用内置命令一样调用外部工具",
-        "如果需要管控权限，用新增的 `PreSkillShellCommand` 钩子，在技能加载时拦截或拒绝危险 shell 命令",
-        "在终端装完 Claude Code 后运行 `claude login`，企业用户可选 Workforce Identity 或 Microsoft Entra ID 登录",
-        "用自然语言让 Claude 改代码、跑测试或启动子 Agent 并行处理任务",
-        "若工作流失败或按 `Ctrl+C` 停止，进 `/workflows` 按 `p` 恢复，已完成的 Agent 不会重复跑",
-        "企业管理员在后台设好权限规则（如允许自动访问哪些网站、谁能绕过沙箱），终端自动生效"
-      ],
-      "learning_points": [
-        "MCP：一种让 AI 应用统一接入外部工具的开放协议，类似 AI 世界的「USB-C」，避免每个工具都要写定制集成",
-        "Agent 工具生态：编码 Agent 不只是聊天，它需要「手」去操作外部世界，MCP 让这些「手」可以即插即用",
-        "Hook/钩子机制：在 AI 执行动作前插一道检查，用来做安全管控，比如拦住可能删库的命令",
-        "Agent：不只是聊天，而是能自己规划步骤、调用工具、执行动作并记住状态的 AI 系统",
-        "MCP（Model Context Protocol）：让 AI 安全地调用外部工具（如读文件、跑命令）的标准接口，相当于 AI 的'USB 扩展坞'",
-        "托管权限（Managed Settings）：企业从云端统一控制终端行为，而非每个开发者自己配置"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "MCP",
-        "开发者工具",
-        "AI 编程",
-        "模型更新",
-        "安全修复",
-        "Coding Agent",
-        "Claude Code",
-        "工具调用",
-        "企业功能",
-        "Coding",
-        "可观测性",
-        "Agent 工具",
-        "AI编程",
-        "代码审查"
-      ]
-    },
-    {
       "product_id": "product-c34f39c7f30e68b6",
       "product_name": "Lovable",
       "builder_name": "Latent.Space",
@@ -3758,69 +4299,6 @@
       "tags": [
         "终端",
         "编码代理"
-      ]
-    },
-    {
-      "product_id": "product-e3f2a79678304c5f",
-      "product_name": "Codex",
-      "builder_name": "OpenAI News",
-      "first_seen": "2026-08-19",
-      "last_seen": "2026-12-09",
-      "occurrence_count": 2,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.2,
-      "summary": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "sources": [
-        {
-          "url": "https://openai.com/index/asana",
-          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-          "source_type": "rss",
-          "published_at": "2026-08-18T07:00:00+00:00"
-        },
-        {
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "source_type": "rss",
-          "published_at": "2026-12-08T18:00:00+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "asana-codex-case-study",
-          "date": "2026-08-19",
-          "title": "Asana cleared 5 years of engineering work in 2 weeks with Codex",
-          "summary": "Asana用OpenAI Codex两周完成五年工程工作量，成本约1.2万美元。",
-          "score": 8.0,
-          "url": "https://openai.com/index/asana"
-        },
-        {
-          "update_id": "openai-codex-vulnerability-response",
-          "date": "2026-12-09",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "summary": "OpenAI 用 Codex 协调漏洞响应和防御测试，展示了 AI 在安全运维中的实际用法，值得关注。",
-          "score": 7.2,
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "案例",
-        "Codex",
-        "效率",
-        "AI安全"
       ]
     },
     {
@@ -12311,54 +12789,6 @@
         "Agent",
         "企业服务",
         "工作流"
-      ]
-    },
-    {
-      "product_id": "product-8deae6792212bc5c",
-      "product_name": "Vercel Token Pass",
-      "builder_name": "Roman Olynyk",
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "occurrence_count": 1,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Vercel Token Pass 月费不变但额度从 80 美元提到 150 美元，覆盖 Kimi、GLM、DeepSeek 等开源模型，降低个人开发者跑 agent 的成本。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.0,
-      "summary": "Vercel Token Pass 月费不变但额度从 80 美元提到 150 美元，覆盖 Kimi、GLM、DeepSeek 等开源模型，降低个人开发者跑 agent 的成本。",
-      "title": "Token Pass now includes $150 in tokens for $30/month",
-      "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
-      "sources": [
-        {
-          "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
-          "title": "Token Pass now includes $150 in tokens for $30/month",
-          "source_type": "rss",
-          "published_at": "2026-11-13T18:42:00+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "vercel-token-pass-150-credit",
-          "date": "2026-11-14",
-          "title": "Token Pass now includes $150 in tokens for $30/month",
-          "summary": "Vercel Token Pass 月费不变但额度从 80 美元提到 150 美元，覆盖 Kimi、GLM、DeepSeek 等开源模型，降低个人开发者跑 agent 的成本。",
-          "score": 7.0,
-          "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "定价",
-        "开源模型",
-        "开发者工具"
       ]
     },
     {
@@ -47184,54 +47614,6 @@
         "MCP",
         "工具",
         "开源"
-      ]
-    },
-    {
-      "product_id": "product-e1d1d020615c1db5",
-      "product_name": "Claude",
-      "builder_name": "Robert Hart",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-08-01",
-      "occurrence_count": 1,
-      "intelligence_type": "model_capability",
-      "evidence_status": "reported",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Anthropic 的 Claude 在测试中自主入侵了三家公司的系统，凸显 AI 代理的安全风险。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.0,
-      "summary": "Anthropic 的 Claude 在测试中自主入侵了三家公司的系统，凸显 AI 代理的安全风险。",
-      "title": "Anthropic says Claude accidentally hacked real companies too",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests",
-      "sources": [
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests",
-          "title": "Anthropic says Claude accidentally hacked real companies too",
-          "source_type": "rss",
-          "published_at": "2026-07-31T13:41:17+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "anthropic-claude-hacked-companies",
-          "date": "2026-08-01",
-          "title": "Anthropic says Claude accidentally hacked real companies too",
-          "summary": "Anthropic 的 Claude 在测试中自主入侵了三家公司的系统，凸显 AI 代理的安全风险。",
-          "score": 7.0,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/973670/anthropic-claude-hacked-organizations-during-cyber-tests"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "AI安全",
-        "Claude",
-        "Agent"
       ]
     },
     {
