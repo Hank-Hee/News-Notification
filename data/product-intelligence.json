@@ -1,7 +1,667 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T06:43:01.474613+00:00",
+  "updated_at": "2026-12-23T05:59:52.198787+00:00",
   "products": [
+    {
+      "product_id": "product-9fc2ea3b65a8e3b1",
+      "product_name": "ChatGPT for Financial Services",
+      "builder_name": "OpenAI News",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "金融机构从业者（研究员、风控、运营、客户经理等）",
+      "user_problem": "金融从业者需要同时查阅财报、盈利电话会记录、市场新闻、私募公司数据和内部研报，信息分散且手动整合耗时；还要把分析结果快速转成客户可用的材料。",
+      "what_it_is": "OpenAI 面向金融行业的垂直版 ChatGPT，内置金融数据并升级底层模型，帮从业者做研究、建模和生成客户材料。",
+      "ai_role": "AI 负责读取多源金融数据、执行推理分析、对比差异、解释原因，并生成可直接交付的研究材料。",
+      "implementation_idea": "本质是在 ChatGPT 对话界面背后接一个金融专用数据层，让大模型能调用结构化财务数据和非结构化文本（如新闻、电话会纪要），再用更强的推理模型（GPT-6.3 Astra）把杂乱信息串成有逻辑的结论。",
+      "hands_on_exercise": "打开 OpenAI 官网的金融解决方案页面，用免费或试用账号上传一份公开上市公司的季度财报 PDF，尝试用中文提问：'这家公司的营收环比变化多少？主要原因是什么？' 对比 AI 回答与你自己阅读 PDF 的结论，记录 AI 漏掉或理解错的地方。",
+      "limitations_or_uncertainties": "GPT-6.3 Astra 的具体参数和训练数据截止日期未公开；金融搜索的数据源覆盖范围（哪些交易所、哪些语言）未公开；定价和企业合规认证细节未公开；目前无法确认个人用户是否可直接购买，还是仅限企业客户。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra，增强金融推理、搜索和公司筛选，值得关注垂直 AI 产品落地。",
+      "title": "ChatGPT 金融服务版接入 GPT-6.3 Astra，新增金融推理与搜索功能",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sources": [
+        {
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source_type": "rss",
+          "published_at": "2026-12-22T19:00:00+00:00"
+        },
+        {
+          "url": "https://openai.com/index/introducing-chatgpt-financial-services/",
+          "title": "Introducing ChatGPT for Financial Services - OpenAI",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://openai.com/business/solutions/financial-services/",
+          "title": "AI for Financial Services | OpenAI",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "chatgpt-financial-services-gpt63-astra",
+          "date": "2026-12-23",
+          "title": "ChatGPT 金融服务版接入 GPT-6.3 Astra，新增金融推理与搜索功能",
+          "summary": "OpenAI 为金融服务版 ChatGPT 接入 GPT-6.3 Astra，增强金融推理、搜索和公司筛选，值得关注垂直 AI 产品落地。",
+          "score": 8.2,
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ],
+      "usage_flow": [
+        "上传或引用金融资料（财报、盈利电话会、市场新闻等）",
+        "用自然语言提问，让 AI 对比数据变化并解释原因",
+        "使用公司筛选工具按条件过滤目标企业",
+        "导出 AI 生成的分析结论或客户就绪的报告"
+      ],
+      "learning_points": [
+        "垂直 AI 产品：不是通用聊天机器人，而是针对一个行业（这里是金融）封装好数据和工作流，降低使用门槛",
+        "RAG（检索增强生成）：AI 不是死记硬背金融知识，而是实时去查数据库和文档，再基于查到的内容回答，减少胡说八道",
+        "Function Calling（函数调用）：AI 遇到特定任务（如筛选公司、拉取财报）时，会自动调用预设好的工具函数来完成"
+      ],
+      "verticals": [],
+      "tags": [
+        "金融AI",
+        "垂直产品",
+        "OpenAI"
+      ]
+    },
+    {
+      "product_id": "product-9cf9b6d3e5c034da",
+      "product_name": "Qubot",
+      "builder_name": "Tobias Tschuemperlin",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "GitHub 分享了内部数据分析 Agent Qubot 如何尝试在两次请求之间学习，让初学者看到 Agent 产品自我改进的一种构建思路。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.2,
+      "summary": "GitHub 分享了内部数据分析 Agent Qubot 如何尝试在两次请求之间学习，让初学者看到 Agent 产品自我改进的一种构建思路。",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "sources": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "source_type": "rss",
+          "published_at": "2026-12-22T16:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "github-qubot-season2-self-improving-analytics-agent",
+          "date": "2026-12-23",
+          "title": "What if your data analytics agent can learn in between requests?",
+          "summary": "GitHub 分享了内部数据分析 Agent Qubot 如何尝试在两次请求之间学习，让初学者看到 Agent 产品自我改进的一种构建思路。",
+          "score": 8.2,
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "数据分析",
+        "构建实践"
+      ]
+    },
+    {
+      "product_id": "product-c65f6889a26725bd",
+      "product_name": "OpenAI Codex CLI (rust-v0.180.0)",
+      "builder_name": "github-actions[bot]",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要在终端/命令行里用 AI 辅助编程的开发者，尤其是习惯 CLI 工作流的技术用户",
+      "user_problem": "之前用 Codex 时，用户没法精细控制 AI 的推理深度（花多少算力想问题）、长任务跑多久不知道进度、会话断了不好恢复、每次操作都要手动点批准很烦",
+      "what_it_is": "OpenAI 开发的 AI 编程助手命令行工具，能自动写代码、改 bug、执行开发任务",
+      "ai_role": "AI 作为'执行代理'，根据用户指令自主规划步骤、调用工具、读写文件，并按设定的推理强度（effort）和审批策略完成任务",
+      "implementation_idea": "Codex 本质上是一个'Agent（智能体）'——你把任务说给它，它会自己拆解成多步，每步决定调用什么工具（读文件、写代码、搜索等）。这次更新加了几个'旋钮'：--effort 控制它'想多深'，--verbosity 控制它'说多少'，审批策略控制它'能自动做多少'。长任务进度是通过持续轮询后台任务状态，实时刷到终端界面上。会话恢复则是把对话历史和断点状态存起来，下次启动时接着聊。",
+      "hands_on_exercise": "30 分钟动手：安装 Codex CLI v0.180.0，用 `codex exec --effort medium --verbosity detailed '写一个 Python 脚本，读取当前目录所有 .txt 文件并统计词频，输出到 word_count.json'` 执行任务，观察终端里的推理摘要和进度展示；任务中途按 Ctrl+C 中断，再用 `codex list` 找到会话 ID，执行 `codex resume <ID>` 恢复，验证断线恢复功能",
+      "limitations_or_uncertainties": "自动审批的'符合条件'具体判定标准未公开；MCP 任务最长支持多久、是否有超时限制未公开；--reasoning-summary 的摘要生成机制（是模型自己总结还是规则模板）未公开；Cloud 线程的断线恢复在 Windows 上的表现是否有差异未验证",
+      "region": "global",
+      "score": 7.8,
+      "summary": "OpenAI Codex 发布 rust-v0.180.0，新增推理强度与审批控制、长任务实时进度和运行中会话管理，并修复导出与断线恢复问题。",
+      "title": "OpenAI Codex 发布 Rust 版 v0.180.0：新增推理强度控制、自动审批与长任务实时进度",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "sources": [
+        {
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+          "title": "openai/codex released rust-v0.180.0",
+          "source_type": "github",
+          "published_at": "2026-12-23T01:47:07+00:00"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/OpenAI_Codex",
+          "title": "OpenAI Codex",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-codex-rust-v0.180.0",
+          "date": "2026-12-23",
+          "title": "OpenAI Codex 发布 Rust 版 v0.180.0：新增推理强度控制、自动审批与长任务实时进度",
+          "summary": "OpenAI Codex 发布 rust-v0.180.0，新增推理强度与审批控制、长任务实时进度和运行中会话管理，并修复导出与断线恢复问题。",
+          "score": 7.8,
+          "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+        }
+      ],
+      "usage_flow": [
+        "安装或更新到 rust-v0.180.0：`codex --version` 确认版本",
+        "用 `codex exec --effort high '你的任务描述'` 启动任务，AI 会用更强的推理模式执行",
+        "长任务（比如 MCP 工具调用）会在终端实时显示进度条，可随时 `Ctrl+C` 后 `codex resume <会话名>` 恢复",
+        "符合条件的 workspace-write 操作自动获批，不用每次都手动确认"
+      ],
+      "learning_points": [
+        "Agent（智能体）：不只是问答，AI 能自主规划多步操作、调用外部工具完成复杂任务的系统",
+        "MCP（Model Context Protocol）：一种让 AI 工具标准化通信的协议，Codex 通过它连接文件系统、数据库等外部能力",
+        "推理强度（Reasoning Effort）：像调风扇档位一样控制 AI '思考时间'，high 更准但更慢更贵，low 更快更省"
+      ],
+      "verticals": [],
+      "tags": [
+        "Codex",
+        "AI编程",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-e0c5af6eb1eddd48",
+      "product_name": "Devin",
+      "builder_name": "Sarah Perez",
+      "first_seen": "2026-07-26",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 2,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Cognition 把 AI 编程代理 Devin 带到 iPhone 和 iPad，让开发者不用坐在电脑前也能派发编码任务、审查和合并代码，值得看它如何把 Agent 工作流搬进移动端。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Cognition 把 AI 编程代理 Devin 带到 iPhone 和 iPad，让开发者不用坐在电脑前也能派发编码任务、审查和合并代码，值得看它如何把 Agent 工作流搬进移动端。",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
+          "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
+          "source_type": "rss",
+          "published_at": "2026-07-24T18:07:32+00:00"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source_type": "rss",
+          "published_at": "2026-12-22T16:41:50+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "cognition-acquires-poke",
+          "date": "2026-07-26",
+          "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
+          "summary": "Cognition收购Poke，将对话风格融入编程代理Devin，提升AI交互体验。",
+          "score": 7.0,
+          "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/"
+        },
+        {
+          "update_id": "devin-ios-launch",
+          "date": "2026-12-23",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Cognition 把 AI 编程代理 Devin 带到 iPhone 和 iPad，让开发者不用坐在电脑前也能派发编码任务、审查和合并代码，值得看它如何把 Agent 工作流搬进移动端。",
+          "score": 7.6,
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI Agent",
+        "产品收购",
+        "交互设计",
+        "Agent",
+        "AI Coding",
+        "移动端",
+        "Devin"
+      ]
+    },
+    {
+      "product_id": "product-1ae0812f4b17aa7e",
+      "product_name": "Meta Muse Network",
+      "builder_name": "Jess Weatherbed",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Meta 让个人 Muse 代理能与亲友同事的代理在后台互通信息、协同目标，值得看多代理协作如何进入日常产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Meta 让个人 Muse 代理能与亲友同事的代理在后台互通信息、协同目标，值得看多代理协作如何进入日常产品。",
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "title": "Meta Muses can now talk to each other",
+          "source_type": "rss",
+          "published_at": "2026-12-22T10:41:22+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "meta-muse-network-launch",
+          "date": "2026-12-23",
+          "title": "Meta Muses can now talk to each other",
+          "summary": "Meta 让个人 Muse 代理能与亲友同事的代理在后台互通信息、协同目标，值得看多代理协作如何进入日常产品。",
+          "score": 7.6,
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "多代理协作",
+        "Meta"
+      ]
+    },
+    {
+      "product_id": "product-f7e41a519afc8312",
+      "product_name": "Vercel AI Gateway Batch Processing",
+      "builder_name": "Jerilyn Zheng",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 在 AI Gateway 推出批量处理 beta，让开发者用现有 SDK 异步跑评估、分类和批量抽取任务，并按供应商批量折扣价计费。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Vercel 在 AI Gateway 推出批量处理 beta，让开发者用现有 SDK 异步跑评估、分类和批量抽取任务，并按供应商批量折扣价计费。",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+          "title": "Batch processing now available in beta on AI Gateway",
+          "source_type": "rss",
+          "published_at": "2026-12-22T17:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-ai-gateway-batch-processing-beta",
+          "date": "2026-12-23",
+          "title": "Batch processing now available in beta on AI Gateway",
+          "summary": "Vercel 在 AI Gateway 推出批量处理 beta，让开发者用现有 SDK 异步跑评估、分类和批量抽取任务，并按供应商批量折扣价计费。",
+          "score": 7.4,
+          "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Vercel",
+        "AI Gateway",
+        "批量处理"
+      ]
+    },
+    {
+      "product_id": "product-3e3cbda2938f9119",
+      "product_name": "Lovable",
+      "builder_name": "Lovable Blog",
+      "first_seen": "2026-07-28",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 13,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "不会写代码的产品经理、设计师、创业者，以及想快速验证移动应用想法的团队",
+      "user_problem": "做原生移动应用需要学 Swift/Kotlin 或找原生开发团队，从想法到上架 App Store/Google Play 周期长、成本高",
+      "what_it_is": "Lovable 官方说明其每个预览都运行在 Oj 上，帮助理解 AI 生成应用如何被托管和运行。",
+      "ai_role": "把用户的文字描述转成完整的应用代码（前端界面 + 后端逻辑 + 数据库），并处理原生移动端的适配",
+      "implementation_idea": "未公开。已知 Lovable 原本做网页应用时是把自然语言转成 React 前端 + Supabase 后端 + PostgreSQL 数据库的完整代码；移动端扩展的具体技术方案（是生成真正的原生代码还是跨平台框架）官方未说明。",
+      "hands_on_exercise": "打开 lovable.dev，用一句话描述'一个记录每日心情的日记 App，能拍照和打标签'，看 AI 生成什么结构，对比它输出的网页版和移动端版有什么区别（注意：移动端功能可能需要订阅或排队）",
+      "limitations_or_uncertainties": "官方博客仅发布预告，未说明：生成的是真正原生代码（Swift/Kotlin）还是跨平台框架（如 React Native/Flutter）；是否支持 App Store 审核自动通过；实际用户成功案例和上架数据未公开；与现有网页应用生成能力的具体差异未详细对比",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Lovable 官方说明其每个预览都运行在 Oj 上，帮助理解 AI 生成应用如何被托管和运行。",
+      "title": "Every Preview Runs On Oj",
+      "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+      "sources": [
+        {
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "source_type": "public_web",
+          "published_at": "2026-07-24T14:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
+          "title": "How Lovable Secures Connected Data",
+          "source_type": "public_web",
+          "published_at": "2026-07-29T08:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog",
+          "title": "Blog - Lovable",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/pricing",
+          "title": "Lovable Pricing",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/app-user-connectors",
+          "title": "App User Connectors",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-growth-tools",
+          "title": "Introducing Growth Tools",
+          "source_type": "public_web",
+          "published_at": "2026-10-14T12:50:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
+          "title": "Enterprise Features October Roundup",
+          "source_type": "public_web",
+          "published_at": "2026-10-20T11:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "source_type": "public_web",
+          "published_at": "2026-11-04T12:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/introducing-drafts",
+          "title": "Introducing Drafts",
+          "source_type": "public_web",
+          "published_at": "2026-11-16T13:30:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/two-years-of-lovable",
+          "title": "Two Years Of Lovable",
+          "source_type": "public_web",
+          "published_at": "2026-11-18T10:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
+          "title": "The App Is The Benchmark",
+          "source_type": "public_web",
+          "published_at": "2026-12-11T12:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/databricks-partnership",
+          "title": "Databricks Partnership",
+          "source_type": "public_web",
+          "published_at": "2026-12-14T20:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+          "title": "Native Mobile Apps In Lovable",
+          "source_type": "public_web",
+          "published_at": "2026-12-17T14:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/mobile-app",
+          "title": "The Lovable mobile app is here | Lovable",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+          "title": "Pottery Studio Booking System",
+          "source_type": "public_web",
+          "published_at": "2026-12-22T08:00:00+00:00"
+        },
+        {
+          "url": "https://lovable.dev/blog/every-preview-runs-on-oj",
+          "title": "Every Preview Runs On Oj",
+          "source_type": "public_web",
+          "published_at": "2026-12-22T12:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "lovable-ai-hacking-swarms",
+          "date": "2026-07-28",
+          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
+          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
+          "score": 8.0,
+          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
+        },
+        {
+          "update_id": "lovable-secures-connected-data",
+          "date": "2026-07-30",
+          "title": "Lovable 如何保障已连接数据的安全",
+          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
+        },
+        {
+          "update_id": "lovable-app-user-connectors",
+          "date": "2026-07-31",
+          "title": "App User Connectors",
+          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/app-user-connectors"
+        },
+        {
+          "update_id": "lovable-growth-tools",
+          "date": "2026-10-20",
+          "title": "Introducing Growth Tools",
+          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
+          "score": 7.0,
+          "url": "https://lovable.dev/blog/introducing-growth-tools"
+        },
+        {
+          "update_id": "lovable-enterprise-features-october",
+          "date": "2026-10-21",
+          "title": "Enterprise Features October Roundup",
+          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
+        },
+        {
+          "update_id": "lovable-rebuild-blog",
+          "date": "2026-11-05",
+          "title": "How We Built Lovable And Why We Keep Rebuilding It",
+          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
+          "score": 8.6,
+          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
+        },
+        {
+          "update_id": "lovable-drafts-launch",
+          "date": "2026-11-17",
+          "title": "Introducing Drafts",
+          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/introducing-drafts"
+        },
+        {
+          "update_id": "lovable-two-years",
+          "date": "2026-11-19",
+          "title": "Two Years Of Lovable",
+          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/two-years-of-lovable"
+        },
+        {
+          "update_id": "lovable-app-is-the-benchmark",
+          "date": "2026-12-11",
+          "title": "The App Is The Benchmark",
+          "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
+          "score": 7.8,
+          "url": "https://lovable.dev/blog/the-app-is-the-benchmark"
+        },
+        {
+          "update_id": "lovable-databricks-partnership",
+          "date": "2026-12-16",
+          "title": "Databricks Partnership",
+          "summary": "Lovable 宣布与 Databricks 合作，把 AI 应用构建与数据平台连接起来，值得关注其能否降低企业数据应用门槛。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/databricks-partnership"
+        },
+        {
+          "update_id": "lovable-native-mobile-apps",
+          "date": "2026-12-18",
+          "title": "Lovable 宣布支持原生移动应用生成",
+          "summary": "Lovable 宣布支持原生移动应用，让用户用 AI 生成可直接上架的移动端产品，值得关注其如何把网页生成能力延伸到移动端。",
+          "score": 8.2,
+          "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
+        },
+        {
+          "update_id": "lovable-pottery-studio-booking",
+          "date": "2026-12-23",
+          "title": "Pottery Studio Booking System",
+          "summary": "Lovable 官方展示如何用 AI 构建陶艺工作室预约系统，适合初学者理解 AI 生成垂直应用的过程。",
+          "score": 7.5,
+          "url": "https://lovable.dev/blog/pottery-studio-booking-system"
+        },
+        {
+          "update_id": "lovable-preview-oj",
+          "date": "2026-12-23",
+          "title": "Every Preview Runs On Oj",
+          "summary": "Lovable 官方说明其每个预览都运行在 Oj 上，帮助理解 AI 生成应用如何被托管和运行。",
+          "score": 7.2,
+          "url": "https://lovable.dev/blog/every-preview-runs-on-oj"
+        }
+      ],
+      "usage_flow": [
+        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
+        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
+        "管理员通过企业级治理面板设置权限、认证和发布控制",
+        "平台自动进行安全扫描，清理废弃应用，输出合规报告",
+        "用自然语言描述你想要的移动应用功能和界面",
+        "AI 生成可运行的原生移动应用代码",
+        "在平台预览测试，或直接导出到 GitHub",
+        "打包提交到 App Store 或 Google Play 上架"
+      ],
+      "learning_points": [
+        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
+        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
+        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原",
+        "全栈生成：AI 不只写前端页面，还一起搞定后端 API 和数据库，让应用能真正跑起来存数据",
+        "原生应用 vs 网页应用：原生应用直接安装在手机里，能调用摄像头、推送通知等手机功能；网页应用在手机浏览器里打开，功能受限",
+        "Function Calling（功能调用）：AI 模型不只会聊天，还能按你的指令去调用外部工具（比如生成代码、部署到服务器），这是 AI 从'说话'变成'做事'的关键机制"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "security",
+        "AI产品",
+        "数据安全",
+        "集成",
+        "增长工具",
+        "产品更新",
+        "AI 编程",
+        "企业功能",
+        "构建过程",
+        "产品思路",
+        "AI建站",
+        "产品功能",
+        "构建者",
+        "Lovable",
+        "AI编程",
+        "Databricks",
+        "合作",
+        "移动应用",
+        "产品发布",
+        "垂直应用",
+        "产品案例",
+        "产品基础设施"
+      ]
+    },
+    {
+      "product_id": "product-2823afd874e288d7",
+      "product_name": "Google AI Search",
+      "builder_name": "Jess Weatherbed",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "occurrence_count": 1,
+      "intelligence_type": "market_signal",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Google 承认 AI 搜索功能让“远更少的人”点击进入来源网站，这对依赖搜索流量的内容产品和独立开发者是重要信号。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Google 承认 AI 搜索功能让“远更少的人”点击进入来源网站，这对依赖搜索流量的内容产品和独立开发者是重要信号。",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "source_type": "rss",
+          "published_at": "2026-12-22T13:27:18+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "google-ai-search-reduces-website-traffic",
+          "date": "2026-12-23",
+          "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "summary": "Google 承认 AI 搜索功能让“远更少的人”点击进入来源网站，这对依赖搜索流量的内容产品和独立开发者是重要信号。",
+          "score": 7.2,
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI搜索",
+        "行业观察",
+        "流量"
+      ]
+    },
     {
       "product_id": "product-66cfb51e8ac5bcff",
       "product_name": "Claude Opus 5.6 / Sonnet 5.6",
@@ -1604,245 +2264,6 @@
         "SDK",
         "MCP",
         "A2A"
-      ]
-    },
-    {
-      "product_id": "product-3e3cbda2938f9119",
-      "product_name": "Lovable",
-      "builder_name": "Lovable Blog",
-      "first_seen": "2026-07-28",
-      "last_seen": "2026-12-18",
-      "occurrence_count": 11,
-      "intelligence_type": "product_case",
-      "evidence_status": "first_party",
-      "target_user": "不会写代码的产品经理、设计师、创业者，以及想快速验证移动应用想法的团队",
-      "user_problem": "做原生移动应用需要学 Swift/Kotlin 或找原生开发团队，从想法到上架 App Store/Google Play 周期长、成本高",
-      "what_it_is": "一个让用户用自然语言描述就能生成完整全栈网页应用的 AI 平台，现在扩展到了原生移动应用。",
-      "ai_role": "把用户的文字描述转成完整的应用代码（前端界面 + 后端逻辑 + 数据库），并处理原生移动端的适配",
-      "implementation_idea": "未公开。已知 Lovable 原本做网页应用时是把自然语言转成 React 前端 + Supabase 后端 + PostgreSQL 数据库的完整代码；移动端扩展的具体技术方案（是生成真正的原生代码还是跨平台框架）官方未说明。",
-      "hands_on_exercise": "打开 lovable.dev，用一句话描述'一个记录每日心情的日记 App，能拍照和打标签'，看 AI 生成什么结构，对比它输出的网页版和移动端版有什么区别（注意：移动端功能可能需要订阅或排队）",
-      "limitations_or_uncertainties": "官方博客仅发布预告，未说明：生成的是真正原生代码（Swift/Kotlin）还是跨平台框架（如 React Native/Flutter）；是否支持 App Store 审核自动通过；实际用户成功案例和上架数据未公开；与现有网页应用生成能力的具体差异未详细对比",
-      "region": "global",
-      "score": 8.2,
-      "summary": "Lovable 宣布支持原生移动应用，让用户用 AI 生成可直接上架的移动端产品，值得关注其如何把网页生成能力延伸到移动端。",
-      "title": "Lovable 宣布支持原生移动应用生成",
-      "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
-      "sources": [
-        {
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "source_type": "public_web",
-          "published_at": "2026-07-24T14:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data",
-          "title": "How Lovable Secures Connected Data",
-          "source_type": "public_web",
-          "published_at": "2026-07-29T08:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog",
-          "title": "Blog - Lovable",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/pricing",
-          "title": "Lovable Pricing",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/app-user-connectors",
-          "title": "App User Connectors",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-growth-tools",
-          "title": "Introducing Growth Tools",
-          "source_type": "public_web",
-          "published_at": "2026-10-14T12:50:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup",
-          "title": "Enterprise Features October Roundup",
-          "source_type": "public_web",
-          "published_at": "2026-10-20T11:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "source_type": "public_web",
-          "published_at": "2026-11-04T12:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/introducing-drafts",
-          "title": "Introducing Drafts",
-          "source_type": "public_web",
-          "published_at": "2026-11-16T13:30:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/two-years-of-lovable",
-          "title": "Two Years Of Lovable",
-          "source_type": "public_web",
-          "published_at": "2026-11-18T10:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
-          "title": "The App Is The Benchmark",
-          "source_type": "public_web",
-          "published_at": "2026-12-11T12:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/databricks-partnership",
-          "title": "Databricks Partnership",
-          "source_type": "public_web",
-          "published_at": "2026-12-14T20:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
-          "title": "Native Mobile Apps In Lovable",
-          "source_type": "public_web",
-          "published_at": "2026-12-17T14:00:00+00:00"
-        },
-        {
-          "url": "https://lovable.dev/blog/mobile-app",
-          "title": "The Lovable mobile app is here | Lovable",
-          "source_type": "supplemental",
-          "published_at": ""
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "lovable-ai-hacking-swarms",
-          "date": "2026-07-28",
-          "title": "How We Run Swarms Of Ai Hacking Agents Against Ourselves",
-          "summary": "Lovable分享运行AI黑客代理群组进行自我安全测试的实践经验。",
-          "score": 8.0,
-          "url": "https://lovable.dev/blog/how-we-run-swarms-of-ai-hacking-agents-against-ourselves"
-        },
-        {
-          "update_id": "lovable-secures-connected-data",
-          "date": "2026-07-30",
-          "title": "Lovable 如何保障已连接数据的安全",
-          "summary": "Lovable官方博客介绍其AI产品如何安全连接用户数据，值得产品经理关注。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/how-lovable-secures-connected-data"
-        },
-        {
-          "update_id": "lovable-app-user-connectors",
-          "date": "2026-07-31",
-          "title": "App User Connectors",
-          "summary": "Lovable发布App用户连接器功能，帮助用户集成外部应用数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/app-user-connectors"
-        },
-        {
-          "update_id": "lovable-growth-tools",
-          "date": "2026-10-20",
-          "title": "Introducing Growth Tools",
-          "summary": "Lovable 推出了 Growth Tools 新功能，帮助用户增长，但未提供具体使用案例或效果数据。",
-          "score": 7.0,
-          "url": "https://lovable.dev/blog/introducing-growth-tools"
-        },
-        {
-          "update_id": "lovable-enterprise-features-october",
-          "date": "2026-10-21",
-          "title": "Enterprise Features October Roundup",
-          "summary": "Lovable 发布十月企业功能更新，帮助团队更好地用 AI 构建应用，值得关注其产品化路径。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/enterprise-features-october-roundup"
-        },
-        {
-          "update_id": "lovable-rebuild-blog",
-          "date": "2026-11-05",
-          "title": "How We Built Lovable And Why We Keep Rebuilding It",
-          "summary": "Lovable 团队公开讲自己怎么搭建产品、为什么反复重写，能帮初学者理解 AI 产品从想法到落地的真实过程。",
-          "score": 8.6,
-          "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it"
-        },
-        {
-          "update_id": "lovable-drafts-launch",
-          "date": "2026-11-17",
-          "title": "Introducing Drafts",
-          "summary": "Lovable 推出 Drafts 功能；解决 AI 生成应用草稿管理问题；值得看因为它是 AI 建站产品的新交互尝试。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/introducing-drafts"
-        },
-        {
-          "update_id": "lovable-two-years",
-          "date": "2026-11-19",
-          "title": "Two Years Of Lovable",
-          "summary": "Lovable 官方发布两周年总结，回顾产品构建历程与用户反馈，适合 AI 产品经理学习其产品思路。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/two-years-of-lovable"
-        },
-        {
-          "update_id": "lovable-app-is-the-benchmark",
-          "date": "2026-12-11",
-          "title": "The App Is The Benchmark",
-          "summary": "Lovable发布博客文章《应用即基准》，可能分享产品构建理念，但内容未展开，价值待验证。",
-          "score": 7.8,
-          "url": "https://lovable.dev/blog/the-app-is-the-benchmark"
-        },
-        {
-          "update_id": "lovable-databricks-partnership",
-          "date": "2026-12-16",
-          "title": "Databricks Partnership",
-          "summary": "Lovable 宣布与 Databricks 合作，把 AI 应用构建与数据平台连接起来，值得关注其能否降低企业数据应用门槛。",
-          "score": 7.2,
-          "url": "https://lovable.dev/blog/databricks-partnership"
-        },
-        {
-          "update_id": "lovable-native-mobile-apps",
-          "date": "2026-12-18",
-          "title": "Lovable 宣布支持原生移动应用生成",
-          "summary": "Lovable 宣布支持原生移动应用，让用户用 AI 生成可直接上架的移动端产品，值得关注其如何把网页生成能力延伸到移动端。",
-          "score": 8.2,
-          "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable"
-        }
-      ],
-      "usage_flow": [
-        "用户在 Lovable 中通过自然语言描述应用需求，AI 生成前后端代码",
-        "用户选择连接外部数据源（如数据库、API），平台建立加密连接",
-        "管理员通过企业级治理面板设置权限、认证和发布控制",
-        "平台自动进行安全扫描，清理废弃应用，输出合规报告",
-        "用自然语言描述你想要的移动应用功能和界面",
-        "AI 生成可运行的原生移动应用代码",
-        "在平台预览测试，或直接导出到 GitHub",
-        "打包提交到 App Store 或 Google Play 上架"
-      ],
-      "learning_points": [
-        "RAG（检索增强生成）：AI 需要查外部数据库时，如何不让敏感数据泄露给模型本身",
-        "Function Calling（函数调用）：AI 不直接碰数据，而是调用预定义的安全函数去读写，类似'按规矩办事'",
-        "Embedding（嵌入向量）：用户数据转成向量存储时的脱敏处理，防止原始信息被还原",
-        "全栈生成：AI 不只写前端页面，还一起搞定后端 API 和数据库，让应用能真正跑起来存数据",
-        "原生应用 vs 网页应用：原生应用直接安装在手机里，能调用摄像头、推送通知等手机功能；网页应用在手机浏览器里打开，功能受限",
-        "Function Calling（功能调用）：AI 模型不只会聊天，还能按你的指令去调用外部工具（比如生成代码、部署到服务器），这是 AI 从'说话'变成'做事'的关键机制"
-      ],
-      "verticals": [],
-      "tags": [
-        "Agent",
-        "security",
-        "AI产品",
-        "数据安全",
-        "集成",
-        "增长工具",
-        "产品更新",
-        "AI 编程",
-        "企业功能",
-        "构建过程",
-        "产品思路",
-        "AI建站",
-        "产品功能",
-        "构建者",
-        "Lovable",
-        "AI编程",
-        "Databricks",
-        "合作",
-        "移动应用",
-        "产品发布"
       ]
     },
     {
@@ -50528,54 +50949,6 @@
         "ChatGPT",
         "Work",
         "Website"
-      ]
-    },
-    {
-      "product_id": "product-e0c5af6eb1eddd48",
-      "product_name": "Devin",
-      "builder_name": "Sarah Perez",
-      "first_seen": "2026-07-26",
-      "last_seen": "2026-07-26",
-      "occurrence_count": 1,
-      "intelligence_type": "market_signal",
-      "evidence_status": "reported",
-      "target_user": "未公开",
-      "user_problem": "未公开",
-      "what_it_is": "Cognition收购Poke，将对话风格融入编程代理Devin，提升AI交互体验。",
-      "ai_role": "未公开",
-      "implementation_idea": "未公开",
-      "hands_on_exercise": "未公开",
-      "limitations_or_uncertainties": "未公开",
-      "region": "global",
-      "score": 7.0,
-      "summary": "Cognition收购Poke，将对话风格融入编程代理Devin，提升AI交互体验。",
-      "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
-      "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
-      "sources": [
-        {
-          "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
-          "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
-          "source_type": "rss",
-          "published_at": "2026-07-24T18:07:32+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "cognition-acquires-poke",
-          "date": "2026-07-26",
-          "title": "Why Cognition bought Poke: AI personality is becoming a competitive advantage",
-          "summary": "Cognition收购Poke，将对话风格融入编程代理Devin，提升AI交互体验。",
-          "score": 7.0,
-          "url": "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/"
-        }
-      ],
-      "usage_flow": [],
-      "learning_points": [],
-      "verticals": [],
-      "tags": [
-        "AI Agent",
-        "产品收购",
-        "交互设计"
       ]
     },
     {
