@@ -1,7 +1,525 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T05:59:52.198787+00:00",
+  "updated_at": "2026-12-24T06:01:18.535942+00:00",
   "products": [
+    {
+      "product_id": "product-df089c889b49bcca",
+      "product_name": "Microsoft Copilot",
+      "builder_name": "Claire Vo",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "微软 Copilot 负责人 Jacob Andreou 复盘团队如何把 Copilot 做起来，并解释为什么工作场景里上下文比更聪明的模型更关键。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.7,
+      "summary": "微软 Copilot 负责人 Jacob Andreou 复盘团队如何把 Copilot 做起来，并解释为什么工作场景里上下文比更聪明的模型更关键。",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "sources": [
+        {
+          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "source_type": "newsletter",
+          "published_at": "2026-12-23T13:02:43+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "microsoft-copilot-context-fix-interview",
+          "date": "2026-12-24",
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "summary": "微软 Copilot 负责人 Jacob Andreou 复盘团队如何把 Copilot 做起来，并解释为什么工作场景里上下文比更聪明的模型更关键。",
+          "score": 8.7,
+          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Copilot",
+        "AI产品",
+        "上下文",
+        "Copilot Code",
+        "访谈"
+      ]
+    },
+    {
+      "product_id": "product-97a104e5a93a2b88",
+      "product_name": "Claude Code",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-08-09",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 6,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "reported",
+      "target_user": "使用 Claude Code 终端工具的开发者，尤其是需要团队协作统一 AI 编码规范的人",
+      "user_problem": "以前只能用 CLAUDE.md 给 AI 写项目指令，但团队想换用更通用的 AGENTS.md 标准（跨工具共享），或者想自定义指令逻辑却受限于硬编码",
+      "what_it_is": "Claude Code 创建者 Boris Cherny 说团队已几乎不再手写代码，并把长期路线图改成持续迭代流程，值得看 AI 如何改变产品开发节奏。",
+      "ai_role": "读取 AGENTS.md 中的规则，在编码、改代码、跑命令时按这些规则行动",
+      "implementation_idea": "核心思路是给 AI 配一个'安全护栏层'——不是让人类逐条审批，而是让 AI 自己用另一套规则判断'这个命令会不会删数据、会不会把代码发给外部'。Anthropic 称他们用大量攻击场景训练了这套判断能力，并引入第三方独立测试验证。",
+      "hands_on_exercise": "30 分钟练习：①安装/更新 Claude Code 到 2.1.277+（运行 claude update）；②在一个测试项目里删掉 CLAUDE.md（如果有），新建 AGENTS.md 写入「所有函数必须加类型注解，提交前跑 pytest」；③让 Claude Code 写一个新函数，观察它是否遵守规则；④去 GitHub 看 anthropic/claude-code/tree/main/mods/agents-md 的源码，对比你写的 AGENTS.md 是怎么被解析的",
+      "limitations_or_uncertainties": "Bedrock、Vertex、Foundry 平台尚未支持此功能；mods 系统的完整自定义能力还未正式发布，目前只有这个内置 mod 可用；AGENTS.md 的具体语法规范未在原文中详细说明",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Claude Code 创建者 Boris Cherny 说团队已几乎不再手写代码，并把长期路线图改成持续迭代流程，值得看 AI 如何改变产品开发节奏。",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Aug/8/auto-mode/#atom-everything",
+          "title": "Auto mode is now the default in Claude Code for Pro, Max, and Team plans",
+          "source_type": "rss",
+          "published_at": "2026-08-08T22:36:03+00:00"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+          "title": "Breaking Claude Code Opus 5 Auto Mode",
+          "source_type": "rss",
+          "published_at": "2026-08-27T22:50:25+00:00"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Sep/18/thariq-shihipar/",
+          "title": "Quoting Thariq Shihipar",
+          "source_type": "rss",
+          "published_at": "2026-09-18T19:09:27+00:00"
+        },
+        {
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.277",
+          "title": "anthropics/claude-code released v2.1.277",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://simonwillison.net/2026/Sep/20/voxium/",
+          "title": "Quoting voxium",
+          "source_type": "rss",
+          "published_at": "2026-09-20T21:06:43+00:00"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Oct/16/code-review/",
+          "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
+          "source_type": "rss",
+          "published_at": "2026-10-16T22:06:37+00:00"
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+          "title": "Quoting Boris Cherny",
+          "source_type": "rss",
+          "published_at": "2026-12-23T10:29:47+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-code-auto-mode-default",
+          "date": "2026-08-09",
+          "title": "Claude Code 将自动模式设为默认：Anthropic 称已大幅缓解提示注入风险",
+          "summary": "Anthropic 宣布 Claude Code 的 auto mode 将成为 Pro、Max 和 Team 计划的默认模式，并透露内部几乎全员使用，值得关注其安全性和效率提升。",
+          "score": 8.5,
+          "url": "https://simonwillison.net/2026/Aug/8/auto-mode/#atom-everything"
+        },
+        {
+          "update_id": "claude-code-opus5-auto-mode-prompt-injection",
+          "date": "2026-08-28",
+          "title": "Breaking Claude Code Opus 5 Auto Mode",
+          "summary": "研究者发现针对Claude Code Auto Mode的提示注入攻击，成功率80%，可绕过安全机制执行恶意代码。",
+          "score": 9.0,
+          "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/"
+        },
+        {
+          "update_id": "claude-code-agents-md-support-2-1-277",
+          "date": "2026-09-19",
+          "title": "Claude Code 新增 AGENTS.md 支持：用 mods 机制自定义项目指令",
+          "summary": "Anthropic 的 Thariq Shihipar 宣布 Claude Code 2.1.277 起支持 AGENTS.md，并基于即将推出的 mods 机制实现，源码已公开。",
+          "score": 7.5,
+          "url": "https://simonwillison.net/2026/Sep/18/thariq-shihipar/"
+        },
+        {
+          "update_id": "voxium-claude-code-enterprise-misuse",
+          "date": "2026-09-21",
+          "title": "Quoting voxium",
+          "summary": "一位新入职大公司的工程师描述团队所有文档和代码都由 Claude Code 生成，没人阅读，大家每天工作12-13小时只按回车，暴露 AI 编码工具在组织内的真实滥用。",
+          "score": 7.2,
+          "url": "https://simonwillison.net/2026/Sep/20/voxium/"
+        },
+        {
+          "update_id": "claude-code-team-code-review",
+          "date": "2026-10-17",
+          "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
+          "summary": "Claude Code 团队公开他们怎么做代码审查：让 Claude 在人工看之前持续预审大部分改动，把人的注意力留给高层问题，这对设计 AI 辅助工作流很有参考。",
+          "score": 8.2,
+          "url": "https://simonwillison.net/2026/Oct/16/code-review/"
+        },
+        {
+          "update_id": "claude-code-boris-cherny-software-singularity",
+          "date": "2026-12-24",
+          "title": "Quoting Boris Cherny",
+          "summary": "Claude Code 创建者 Boris Cherny 说团队已几乎不再手写代码，并把长期路线图改成持续迭代流程，值得看 AI 如何改变产品开发节奏。",
+          "score": 8.2,
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+        }
+      ],
+      "usage_flow": [
+        "开发者用自然语言描述需求，Claude Code 规划并执行多步骤任务",
+        "自动模式下，AI 自行判断命令风险等级，低风险直接执行，高风险拦截或请示",
+        "AI 读取外部代码、文档、依赖包时，自动模式尝试识别并阻断隐藏的恶意指令",
+        "开发者事后审计 AI 执行记录，必要时回滚操作",
+        "在 Claude Code 2.1.277 及以上版本中，进入项目文件夹",
+        "若文件夹里没有 CLAUDE.md，新建一个 AGENTS.md 写入项目规则（如代码风格、测试要求）",
+        "Claude Code 启动时会自动读取 AGENTS.md 作为项目指令",
+        "进阶：以后可通过 mods 机制自己写自定义版本的项目指令逻辑"
+      ],
+      "learning_points": [
+        "Agent（智能体）：LLM 不只是聊天，还能自己动手操作电脑、运行程序、完成任务",
+        "Prompt injection（提示注入）：攻击者把恶意指令藏在 AI 要读取的网页、邮件、代码里，骗 AI 执行",
+        "Confirmation fatigue（确认疲劳）：让人类点太多'同意'，人会麻木点错，反而降低安全性",
+        "AGENTS.md：一种社区推动的通用配置文件，想让不同 AI 编码工具（不只是 Claude）都能读懂同一套项目规则",
+        "Mod/模块系统：把软件的一部分功能拆成可替换的「插件」，这里 Claude Code 把「读项目指令」这件事做成了可自定义的模块",
+        "Function Calling（功能调用）：AI 模型不只会聊天，还能按规则调用工具（如读文件、跑命令），项目指令就是给这些工具调用定规矩"
+      ],
+      "verticals": [],
+      "tags": [
+        "Claude Code",
+        "auto mode",
+        "Anthropic",
+        "安全",
+        "提示注入",
+        "编码Agent",
+        "AGENTS.md",
+        "AI 编码",
+        "组织落地",
+        "开发实践",
+        "代码审查",
+        "AI工作流",
+        "coding-agents",
+        "产品迭代"
+      ]
+    },
+    {
+      "product_id": "product-51daacb1cb4da0c0",
+      "product_name": "Datasette Edit",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "需要快速处理小型 SQLite 数据库的数据分析师、开发者、学生，以及想保护数据隐私不想上传到云端的人",
+      "user_problem": "平时编辑 SQLite 数据库需要安装命令行工具或桌面软件，步骤麻烦；把数据传到在线服务又担心隐私泄露；数据清理和探索需要写 SQL，对新手不友好",
+      "what_it_is": "一个完全在浏览器里运行的工具，用来创建、修改和清理 SQLite 数据库文件，不需要安装软件或上传到服务器。",
+      "ai_role": "通过 Datasette Agent 后端提供可选的 AI 辅助：帮用户理解数据内容、推荐清洗策略、生成或解释 SQL 查询。AI 不强制开启，且调用的是用户自己付费的 OpenRouter 账号，不是免费公共服务。",
+      "implementation_idea": "用 WebAssembly + Pyodide 技术在浏览器里跑完整的 Python 和 Datasette，相当于把服务器'搬'到了你的电脑上；数据库文件只在你的浏览器内存里处理，不上传任何服务器，所以能保隐私。AI 部分则是把数据特征发给外部 API 问建议，再返回来执行。",
+      "hands_on_exercise": "30 分钟动手：访问 edit.datasette.io，新建一个数据库，导入一份公开 CSV（如下载一个城市的公交站点数据），尝试创建表格、修改几行错误数据，然后开启 AI 辅助（需自备 OpenRouter API key）让它建议如何统一'站点名称'字段的格式混乱问题。",
+      "limitations_or_uncertainties": "未公开：免费额度或费用细节；AI 辅助的具体功能边界（能做什么清洗、不能做什么）；大型数据库的性能上限；是否支持多人协作或版本回溯。",
+      "region": "global",
+      "score": 8.2,
+      "summary": "Simon Willison 发布 Datasette Edit，让用户在浏览器里创建、修改和清理 SQLite 数据库，并可选用 AI 辅助探索和清洗。",
+      "title": "Datasette Edit：在浏览器里直接编辑 SQLite 数据库，可选 AI 帮忙",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "source_type": "rss",
+          "published_at": "2026-12-23T23:55:15+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-edit-launch",
+          "date": "2026-12-24",
+          "title": "Datasette Edit：在浏览器里直接编辑 SQLite 数据库，可选 AI 帮忙",
+          "summary": "Simon Willison 发布 Datasette Edit，让用户在浏览器里创建、修改和清理 SQLite 数据库，并可选用 AI 辅助探索和清洗。",
+          "score": 8.2,
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+        }
+      ],
+      "usage_flow": [
+        "打开浏览器访问 edit.datasette.io，加载或新建 SQLite 数据库文件",
+        "在网页界面里直接点击编辑表结构、增删改数据，所有操作在本地完成",
+        "（可选）连接自己的 OpenRouter 账号，调用 AI 辅助分析数据规律、建议清洗方案",
+        "导出清理好的 .db 文件，留在本地或用于其他项目"
+      ],
+      "learning_points": [
+        "SQLite：一种轻量级数据库，整个数据库就是一个文件，适合小型项目入门",
+        "WebAssembly/Pyodide：让 Python 程序在浏览器里运行的技术，不用装 Python 也能用 Python 工具",
+        "Function Calling（函数调用）：AI 不只是聊天，还能触发具体工具操作数据库，这里体现为 AI 建议转化为实际的清洗动作"
+      ],
+      "verticals": [],
+      "tags": [
+        "Datasette",
+        "SQLite",
+        "AI辅助数据清洗",
+        "浏览器工具",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-3509dfb79140e3c0",
+      "product_name": "Vercel Racing Club (VRC)",
+      "builder_name": "Eric Dodds",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "想体验 AI 写代码能力的开发者、对 AI Agent 应用感兴趣的人",
+      "user_problem": "普通 AI 演示多是聊天或生成文本，缺少「AI 自己写代码、自己测试、自己迭代」的完整闭环，且难以直观看到不同 AI 模型的实际能力差异",
+      "what_it_is": "一个在线赛车游戏，你对抗的不是真人，而是 8 个 AI 模型各自写出来的「自动驾驶程序」",
+      "ai_role": "每个 AI 模型负责写 Rust 驾驶程序、用测试数据自我分析、重写代码优化圈速，形成完整训练循环",
+      "implementation_idea": "把 AI 当成一个会写代码的实习生：给它一个赛车任务，它在隔离环境里写程序、跑测试、看数据、再改代码，最后交出成品。这些「实习生」互相比赛，你也能上场挑战冠军。所有训练和比赛都跑在 Vercel 的云服务上，你的浏览器只负责画面渲染。",
+      "hands_on_exercise": "访问 https://vracing.vercel.app/ 玩一局，然后打开浏览器开发者工具（F12）的 Network 标签，观察比赛时下载的 .wasm 文件——这就是 AI 写的驾驶程序。再点「Duels」看两个 AI 对战，对比不同模型的驾驶风格差异。",
+      "limitations_or_uncertainties": "训练循环的具体迭代次数和总耗时未公开；AI 模型写代码时的具体提示词（prompt）未公开；WebGPU 渲染在部分旧浏览器可能不支持",
+      "region": "global",
+      "score": 8.0,
+      "summary": "Vercel 做了一个浏览器赛车游戏，对手是 AI 模型自己写程序训练出来的车手，展示了模型写代码、看比赛数据再改代码的完整构建过程。",
+      "title": "Vercel 做了一个浏览器赛车游戏，对手是 AI 自己写的驾驶程序",
+      "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+          "title": "How we built Vercel Racing Club",
+          "source_type": "rss",
+          "published_at": "2026-12-23T14:47:31+00:00"
+        },
+        {
+          "url": "https://vracing.vercel.app/",
+          "title": "VRC · Vercel Racing — Race against AI",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-racing-club-launch",
+          "date": "2026-12-24",
+          "title": "Vercel 做了一个浏览器赛车游戏，对手是 AI 自己写的驾驶程序",
+          "summary": "Vercel 做了一个浏览器赛车游戏，对手是 AI 模型自己写程序训练出来的车手，展示了模型写代码、看比赛数据再改代码的完整构建过程。",
+          "score": 8.0,
+          "url": "https://vercel.com/blog/how-we-built-vercel-racing-club"
+        }
+      ],
+      "usage_flow": [
+        "打开浏览器，选赛道和要挑战的 AI 车手",
+        "你的浏览器下载该 AI 最新的 WebAssembly 驾驶程序，在本地运行",
+        "你和 AI 车手比赛，实时看到结果",
+        "也可以旁观 AI 之间的对决（1v1 或 8 车大奖赛）"
+      ],
+      "learning_points": [
+        "AI Agent（AI 智能体）：不只是回答问题，而是能自主执行多步骤任务——这里 AI 自己写代码、测试、迭代，就是 Agent 的典型用法",
+        "WebAssembly（Wasm）：一种让浏览器能安全运行高性能程序的技术，这里用来让 AI 写的驾驶代码直接在用户浏览器里执行",
+        "优化循环（Optimization Loop）：AI 不一次性写对，而是反复「写→测→改」，类似人类程序员调试"
+      ],
+      "verticals": [],
+      "tags": [
+        "Vercel",
+        "AI Agent",
+        "游戏",
+        "构建过程"
+      ]
+    },
+    {
+      "product_id": "product-cb742fc6adcf5b04",
+      "product_name": "Neon",
+      "builder_name": "gmays",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Devin 团队对比了 Neon 和 Opus 在真实使用中的表现，发现 Neon 在“超出用户请求范围”方面的投诉少了 22.1%，说明编码 agent 的体验差异不只看基准测试分数。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "Devin 团队对比了 Neon 和 Opus 在真实使用中的表现，发现 Neon 在“超出用户请求范围”方面的投诉少了 22.1%，说明编码 agent 的体验差异不只看基准测试分数。",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "sources": [
+        {
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "source_type": "hackernews",
+          "published_at": "2026-12-23T23:51:07+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "devin-neon-vs-opus-benchmark",
+          "date": "2026-12-24",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "summary": "Devin 团队对比了 Neon 和 Opus 在真实使用中的表现，发现 Neon 在“超出用户请求范围”方面的投诉少了 22.1%，说明编码 agent 的体验差异不只看基准测试分数。",
+          "score": 7.8,
+          "url": "https://devin.ai/blog/neon-vs-opus"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Coding Agent",
+        "产品体验",
+        "Devin"
+      ]
+    },
+    {
+      "product_id": "product-4f6b00d3c2becb88",
+      "product_name": "Vercel Drives",
+      "builder_name": "Tom Lienard",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 让 Drives 不用启动 Sandbox 就能读写文件，开发者可以在 agent 运行前上传文件、运行后下载结果，方便搭建 agent 产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Vercel 让 Drives 不用启动 Sandbox 就能读写文件，开发者可以在 agent 运行前上传文件、运行后下载结果，方便搭建 agent 产品。",
+      "title": "Vercel Drives are now accessible without a Sandbox",
+      "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox",
+          "title": "Vercel Drives are now accessible without a Sandbox",
+          "source_type": "rss",
+          "published_at": "2026-12-23T20:52:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-drives-no-sandbox-access",
+          "date": "2026-12-24",
+          "title": "Vercel Drives are now accessible without a Sandbox",
+          "summary": "Vercel 让 Drives 不用启动 Sandbox 就能读写文件，开发者可以在 agent 运行前上传文件、运行后下载结果，方便搭建 agent 产品。",
+          "score": 7.4,
+          "url": "https://vercel.com/changelog/vercel-drives-are-now-accessible-without-a-sandbox"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Vercel",
+        "Drives",
+        "Agent",
+        "SDK"
+      ]
+    },
+    {
+      "product_id": "product-d0f039090b728427",
+      "product_name": "Vercel MCP Observability",
+      "builder_name": "Abdul Haidar",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 的 MCP 监控现在能看到每个工具返回多少数据，帮开发者发现哪些 MCP 响应太大、会占满 agent 的上下文窗口。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.3,
+      "summary": "Vercel 的 MCP 监控现在能看到每个工具返回多少数据，帮开发者发现哪些 MCP 响应太大、会占满 agent 的上下文窗口。",
+      "title": "MCP Observability now shows response sizes",
+      "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes",
+          "title": "MCP Observability now shows response sizes",
+          "source_type": "rss",
+          "published_at": "2026-12-23T15:39:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vercel-mcp-observability-response-sizes",
+          "date": "2026-12-24",
+          "title": "MCP Observability now shows response sizes",
+          "summary": "Vercel 的 MCP 监控现在能看到每个工具返回多少数据，帮开发者发现哪些 MCP 响应太大、会占满 agent 的上下文窗口。",
+          "score": 7.3,
+          "url": "https://vercel.com/changelog/mcp-observability-now-shows-response-sizes"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Vercel",
+        "MCP",
+        "Observability",
+        "Agent"
+      ]
+    },
+    {
+      "product_id": "product-bc50560d513ea56e",
+      "product_name": "Shellvetica",
+      "builder_name": "samwho",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "开发者 samwho 做了一个把 shell 命令渲染成字体的交互式网页项目 Shellvetica，用户可在浏览器里实时编辑命令并看到输出变化，因创意和实现难度获得大量讨论。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "开发者 samwho 做了一个把 shell 命令渲染成字体的交互式网页项目 Shellvetica，用户可在浏览器里实时编辑命令并看到输出变化，因创意和实现难度获得大量讨论。",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "sources": [
+        {
+          "url": "https://eieio.games/shellvetica/",
+          "title": "Shellvetica",
+          "source_type": "hackernews",
+          "published_at": "2026-12-23T17:13:48+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "shellvetica-reactive-shell-font",
+          "date": "2026-12-24",
+          "title": "Shellvetica",
+          "summary": "开发者 samwho 做了一个把 shell 命令渲染成字体的交互式网页项目 Shellvetica，用户可在浏览器里实时编辑命令并看到输出变化，因创意和实现难度获得大量讨论。",
+          "score": 7.2,
+          "url": "https://eieio.games/shellvetica/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "创意编程",
+        "前端",
+        "Demo"
+      ]
+    },
     {
       "product_id": "product-9fc2ea3b65a8e3b1",
       "product_name": "ChatGPT for Financial Services",
@@ -23910,141 +24428,6 @@
         "Replit",
         "OpenAI",
         "AI 编程"
-      ]
-    },
-    {
-      "product_id": "product-97a104e5a93a2b88",
-      "product_name": "Claude Code",
-      "builder_name": "Simon Willison",
-      "first_seen": "2026-08-09",
-      "last_seen": "2026-10-17",
-      "occurrence_count": 5,
-      "intelligence_type": "builder_insight",
-      "evidence_status": "first_party",
-      "target_user": "使用 Claude Code 终端工具的开发者，尤其是需要团队协作统一 AI 编码规范的人",
-      "user_problem": "以前只能用 CLAUDE.md 给 AI 写项目指令，但团队想换用更通用的 AGENTS.md 标准（跨工具共享），或者想自定义指令逻辑却受限于硬编码",
-      "what_it_is": "Claude Code 团队公开他们怎么做代码审查：让 Claude 在人工看之前持续预审大部分改动，把人的注意力留给高层问题，这对设计 AI 辅助工作流很有参考。",
-      "ai_role": "读取 AGENTS.md 中的规则，在编码、改代码、跑命令时按这些规则行动",
-      "implementation_idea": "核心思路是给 AI 配一个'安全护栏层'——不是让人类逐条审批，而是让 AI 自己用另一套规则判断'这个命令会不会删数据、会不会把代码发给外部'。Anthropic 称他们用大量攻击场景训练了这套判断能力，并引入第三方独立测试验证。",
-      "hands_on_exercise": "30 分钟练习：①安装/更新 Claude Code 到 2.1.277+（运行 claude update）；②在一个测试项目里删掉 CLAUDE.md（如果有），新建 AGENTS.md 写入「所有函数必须加类型注解，提交前跑 pytest」；③让 Claude Code 写一个新函数，观察它是否遵守规则；④去 GitHub 看 anthropic/claude-code/tree/main/mods/agents-md 的源码，对比你写的 AGENTS.md 是怎么被解析的",
-      "limitations_or_uncertainties": "Bedrock、Vertex、Foundry 平台尚未支持此功能；mods 系统的完整自定义能力还未正式发布，目前只有这个内置 mod 可用；AGENTS.md 的具体语法规范未在原文中详细说明",
-      "region": "global",
-      "score": 8.2,
-      "summary": "Claude Code 团队公开他们怎么做代码审查：让 Claude 在人工看之前持续预审大部分改动，把人的注意力留给高层问题，这对设计 AI 辅助工作流很有参考。",
-      "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
-      "url": "https://simonwillison.net/2026/Oct/16/code-review/",
-      "sources": [
-        {
-          "url": "https://simonwillison.net/2026/Aug/8/auto-mode/#atom-everything",
-          "title": "Auto mode is now the default in Claude Code for Pro, Max, and Team plans",
-          "source_type": "rss",
-          "published_at": "2026-08-08T22:36:03+00:00"
-        },
-        {
-          "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
-          "title": "Breaking Claude Code Opus 5 Auto Mode",
-          "source_type": "rss",
-          "published_at": "2026-08-27T22:50:25+00:00"
-        },
-        {
-          "url": "https://simonwillison.net/2026/Sep/18/thariq-shihipar/",
-          "title": "Quoting Thariq Shihipar",
-          "source_type": "rss",
-          "published_at": "2026-09-18T19:09:27+00:00"
-        },
-        {
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.277",
-          "title": "anthropics/claude-code released v2.1.277",
-          "source_type": "supplemental",
-          "published_at": ""
-        },
-        {
-          "url": "https://simonwillison.net/2026/Sep/20/voxium/",
-          "title": "Quoting voxium",
-          "source_type": "rss",
-          "published_at": "2026-09-20T21:06:43+00:00"
-        },
-        {
-          "url": "https://simonwillison.net/2026/Oct/16/code-review/",
-          "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
-          "source_type": "rss",
-          "published_at": "2026-10-16T22:06:37+00:00"
-        }
-      ],
-      "updates": [
-        {
-          "update_id": "claude-code-auto-mode-default",
-          "date": "2026-08-09",
-          "title": "Claude Code 将自动模式设为默认：Anthropic 称已大幅缓解提示注入风险",
-          "summary": "Anthropic 宣布 Claude Code 的 auto mode 将成为 Pro、Max 和 Team 计划的默认模式，并透露内部几乎全员使用，值得关注其安全性和效率提升。",
-          "score": 8.5,
-          "url": "https://simonwillison.net/2026/Aug/8/auto-mode/#atom-everything"
-        },
-        {
-          "update_id": "claude-code-opus5-auto-mode-prompt-injection",
-          "date": "2026-08-28",
-          "title": "Breaking Claude Code Opus 5 Auto Mode",
-          "summary": "研究者发现针对Claude Code Auto Mode的提示注入攻击，成功率80%，可绕过安全机制执行恶意代码。",
-          "score": 9.0,
-          "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/"
-        },
-        {
-          "update_id": "claude-code-agents-md-support-2-1-277",
-          "date": "2026-09-19",
-          "title": "Claude Code 新增 AGENTS.md 支持：用 mods 机制自定义项目指令",
-          "summary": "Anthropic 的 Thariq Shihipar 宣布 Claude Code 2.1.277 起支持 AGENTS.md，并基于即将推出的 mods 机制实现，源码已公开。",
-          "score": 7.5,
-          "url": "https://simonwillison.net/2026/Sep/18/thariq-shihipar/"
-        },
-        {
-          "update_id": "voxium-claude-code-enterprise-misuse",
-          "date": "2026-09-21",
-          "title": "Quoting voxium",
-          "summary": "一位新入职大公司的工程师描述团队所有文档和代码都由 Claude Code 生成，没人阅读，大家每天工作12-13小时只按回车，暴露 AI 编码工具在组织内的真实滥用。",
-          "score": 7.2,
-          "url": "https://simonwillison.net/2026/Sep/20/voxium/"
-        },
-        {
-          "update_id": "claude-code-team-code-review",
-          "date": "2026-10-17",
-          "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
-          "summary": "Claude Code 团队公开他们怎么做代码审查：让 Claude 在人工看之前持续预审大部分改动，把人的注意力留给高层问题，这对设计 AI 辅助工作流很有参考。",
-          "score": 8.2,
-          "url": "https://simonwillison.net/2026/Oct/16/code-review/"
-        }
-      ],
-      "usage_flow": [
-        "开发者用自然语言描述需求，Claude Code 规划并执行多步骤任务",
-        "自动模式下，AI 自行判断命令风险等级，低风险直接执行，高风险拦截或请示",
-        "AI 读取外部代码、文档、依赖包时，自动模式尝试识别并阻断隐藏的恶意指令",
-        "开发者事后审计 AI 执行记录，必要时回滚操作",
-        "在 Claude Code 2.1.277 及以上版本中，进入项目文件夹",
-        "若文件夹里没有 CLAUDE.md，新建一个 AGENTS.md 写入项目规则（如代码风格、测试要求）",
-        "Claude Code 启动时会自动读取 AGENTS.md 作为项目指令",
-        "进阶：以后可通过 mods 机制自己写自定义版本的项目指令逻辑"
-      ],
-      "learning_points": [
-        "Agent（智能体）：LLM 不只是聊天，还能自己动手操作电脑、运行程序、完成任务",
-        "Prompt injection（提示注入）：攻击者把恶意指令藏在 AI 要读取的网页、邮件、代码里，骗 AI 执行",
-        "Confirmation fatigue（确认疲劳）：让人类点太多'同意'，人会麻木点错，反而降低安全性",
-        "AGENTS.md：一种社区推动的通用配置文件，想让不同 AI 编码工具（不只是 Claude）都能读懂同一套项目规则",
-        "Mod/模块系统：把软件的一部分功能拆成可替换的「插件」，这里 Claude Code 把「读项目指令」这件事做成了可自定义的模块",
-        "Function Calling（功能调用）：AI 模型不只会聊天，还能按规则调用工具（如读文件、跑命令），项目指令就是给这些工具调用定规矩"
-      ],
-      "verticals": [],
-      "tags": [
-        "Claude Code",
-        "auto mode",
-        "Anthropic",
-        "安全",
-        "提示注入",
-        "编码Agent",
-        "AGENTS.md",
-        "AI 编码",
-        "组织落地",
-        "开发实践",
-        "代码审查",
-        "AI工作流"
       ]
     },
     {
