@@ -1,7 +1,365 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T06:01:18.535942+00:00",
+  "updated_at": "2026-12-25T05:58:19.214649+00:00",
   "products": [
+    {
+      "product_id": "product-39d03c06eae44f4d",
+      "product_name": "vgpu",
+      "builder_name": "Amelia Charles",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "用 AI Agent 自动生成/调试图形着色器的开发者；在沙箱或无 GPU 环境（如 Linux 服务器）中需要渲染验证的工程师",
+      "user_problem": "Agent 写的着色器能编译运行，但画面可能画反渐变、反射角度偏几度，Agent 自己却'看不见'，只能靠人本地运行、截图、写文字反馈，循环极慢",
+      "what_it_is": "一个开源 TypeScript 库，让代码 Agent 在浏览器和 Node.js 里用同一套 API 渲染 WebGPU 着色器、读取像素值做自动测试，无需真人截图反馈",
+      "ai_role": "AI 负责完整闭环：写 WGSL 着色器代码 → 调用 vgpu 渲染 → 自动读取像素验证 → 根据测试失败信息自我调试，无需人类介入视觉检查",
+      "implementation_idea": "核心 trick 是'把画面变成数字'：vgpu 在 Node.js 里借用 Chrome 的 WebGPU 引擎 Dawn 做离屏渲染，让脚本直接读到每个像素的 RGBA 数值。Agent 不用'看'图，而是'读'数字来验证对错。Linux 没 GPU 时，用 CPU 软渲染兜底。API 设计得让 Agent 能独立调用，文档和函数名都考虑了 LLM 的理解习惯。",
+      "hands_on_exercise": "30 分钟：在本地装 Node.js，克隆 vgpu 仓库，跑通官方渐变示例，把 blue 值从 0.5 改成 0.8，观察测试断言如何从通过变失败，再尝试用 readFloats 读取一个自定义计算结果",
+      "limitations_or_uncertainties": "未公开：具体支持哪些 Node.js 版本；CPU 渲染在 Linux 外的平台是否可用；Agent 自主调试的成功率数据；非 Vercel 团队的大规模使用案例",
+      "region": "global",
+      "score": 8.6,
+      "summary": "Vercel 团队开源了 vgpu，让编码 Agent 能自己渲染并检查着色器图像，解决 Agent 看不到画面、只能靠人截图反馈的问题。",
+      "title": "Vercel 开源 vgpu：让编码 Agent 能自己'看见'并验证着色器渲染结果",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+          "title": "Building vgpu, a WebGPU library designed by and for agents",
+          "source_type": "rss",
+          "published_at": "2026-12-24T07:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "vgpu-webgpu-agent-library",
+          "date": "2026-12-25",
+          "title": "Vercel 开源 vgpu：让编码 Agent 能自己'看见'并验证着色器渲染结果",
+          "summary": "Vercel 团队开源了 vgpu，让编码 Agent 能自己渲染并检查着色器图像，解决 Agent 看不到画面、只能靠人截图反馈的问题。",
+          "score": 8.6,
+          "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
+        }
+      ],
+      "usage_flow": [
+        "Agent 用 vgpu API 在 Node.js 或浏览器里渲染着色器，输出为图像",
+        "Agent 用 readPixels/readFloats 读取像素数值，和预期值做断言测试",
+        "画面出错时，Agent 可分层渲染（如先画光线路径，再加材质），缩小问题范围",
+        "Agent 还能把着色器里的数学计算单独输出到像素，验证中间结果是否正确"
+      ],
+      "learning_points": [
+        "Agent：这里指能自主调用工具、执行多步任务的 AI 程序，不只是聊天回复，它能自己跑代码、查结果、再改代码",
+        "WebGPU：新一代网页图形标准，让浏览器和服务器都能调用 GPU 做并行计算，类似 WebGL 的继任者",
+        "Shader（着色器）：运行在 GPU 上的小程序，负责计算每个像素的颜色，Agent 写的就是这种代码"
+      ],
+      "verticals": [],
+      "tags": [
+        "Agent",
+        "WebGPU",
+        "开源",
+        "Vercel",
+        "构建实践"
+      ]
+    },
+    {
+      "product_id": "product-617a2b9de376066e",
+      "product_name": "Things",
+      "builder_name": "Sarah Perez",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "已使用 Things 的 iOS/macOS 用户，以及希望用自然语言快速记录和管理任务的人群",
+      "user_problem": "手动在待办应用里逐条创建任务、整理项目、调整日程比较繁琐，尤其在手机小屏幕上操作效率低",
+      "what_it_is": "苹果生态知名待办应用 Things 新增 AI 助手集成功能，用户可通过 ChatGPT 或 Claude 语音/文字指令来操作自己的任务清单。",
+      "ai_role": "AI 负责听懂用户的自然语言指令，并转化为 Things 能识别的结构化任务数据，代替用户手动输入",
+      "implementation_idea": "Things 向 ChatGPT 和 Claude 开放了某种'外部操作接口'（类似 Function Calling——让 AI 能调用外部工具执行具体动作），AI 收到用户指令后，自动调用这个接口帮用户在 Things 里增删改查任务。用户不需要自己打开 Things 打字。",
+      "hands_on_exercise": "30 分钟练习：如果你用 iPhone，打开'快捷指令'App，创建一个简单指令——对 Siri 说'记录待办'，让它自动在'提醒事项'App 里新建一条任务。体会'语音→AI/系统理解→写入具体应用'这个流程。再对比 Things 的 AI 集成，思考两者在'理解复杂度'和'跨应用协作'上的差异。",
+      "limitations_or_uncertainties": "未公开具体技术方案（是 Function Calling、API 还是 Siri Shortcuts 深度集成）；未公开是否需要订阅 Things 或 AI 付费版；未公开支持的语言和具体指令范围；未公开是否有权限管控（AI 能否删除任务或访问全部历史数据）",
+      "region": "global",
+      "score": 8.2,
+      "summary": "待办应用 Things 现在支持 ChatGPT 和 Claude，用户可以让 AI 助手直接创建待办、整理项目和管理日程，展示了 AI 融入日常工具的具体方式。",
+      "title": "待办应用 Things 接入 ChatGPT 与 Claude，可直接用 AI 管理任务",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "source_type": "rss",
+          "published_at": "2026-12-24T15:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "things-chatgpt-claude-integration",
+          "date": "2026-12-25",
+          "title": "待办应用 Things 接入 ChatGPT 与 Claude，可直接用 AI 管理任务",
+          "summary": "待办应用 Things 现在支持 ChatGPT 和 Claude，用户可以让 AI 助手直接创建待办、整理项目和管理日程，展示了 AI 融入日常工具的具体方式。",
+          "score": 8.2,
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ],
+      "usage_flow": [
+        "用户打开 ChatGPT 或 Claude，用自然语言说出需求，例如'下周每天提醒我做运动'",
+        "AI 理解意图后，通过集成功能在 Things 里创建对应的待办或项目",
+        "Things 中自动生成任务条目，用户后续在应用内查看、编辑或完成"
+      ],
+      "learning_points": [
+        "Function Calling：让 LLM 不仅能聊天，还能'动手'调用外部软件的功能，比如帮你在另一个 App 里创建一条记录",
+        "AI 集成的两种形态：一种是 AI 内嵌在应用里（Copilot 模式），一种是应用开放接口让外部 AI 来操作（Things 属于后者）",
+        "任务结构化：AI 需要把'帮我安排下周会议'这种模糊说法，转换成应用能理解的'具体日期+标题+提醒'等字段"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI 助手集成",
+        "效率工具",
+        "产品案例"
+      ]
+    },
+    {
+      "product_id": "product-9b2e5b20d68d5144",
+      "product_name": "TinyRink",
+      "builder_name": "Brajeshwar",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "一位开发者给孩子玩的桌上冰球做了实时 AI 解说员，用摄像头看懂比赛并自动生成解说，展示了小场景里 AI 产品的完整做法。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.1,
+      "summary": "一位开发者给孩子玩的桌上冰球做了实时 AI 解说员，用摄像头看懂比赛并自动生成解说，展示了小场景里 AI 产品的完整做法。",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "sources": [
+        {
+          "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+          "title": "I built a live commentator for my kids' table hockey game",
+          "source_type": "hackernews",
+          "published_at": "2026-12-24T10:33:33+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "tinyrink-live-commentator-table-hockey",
+          "date": "2026-12-25",
+          "title": "I built a live commentator for my kids' table hockey game",
+          "summary": "一位开发者给孩子玩的桌上冰球做了实时 AI 解说员，用摄像头看懂比赛并自动生成解说，展示了小场景里 AI 产品的完整做法。",
+          "score": 8.1,
+          "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI 产品",
+        "多模态",
+        "实时解说",
+        "个人项目"
+      ]
+    },
+    {
+      "product_id": "product-c273b8b3ee62d034",
+      "product_name": "GLM 5.4",
+      "builder_name": "Roman Olynyk",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Vercel 宣布 Z.ai 的 GLM 5.4 模型上线 Token Pass，开发者可通过 AI Gateway 接入，并公布了包含 token 额度的订阅价格。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.9,
+      "summary": "Vercel 宣布 Z.ai 的 GLM 5.4 模型上线 Token Pass，开发者可通过 AI Gateway 接入，并公布了包含 token 额度的订阅价格。",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "sources": [
+        {
+          "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+          "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+          "source_type": "rss",
+          "published_at": "2026-12-24T19:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "glm-5-4-vercel-token-pass",
+          "date": "2026-12-25",
+          "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+          "summary": "Vercel 宣布 Z.ai 的 GLM 5.4 模型上线 Token Pass，开发者可通过 AI Gateway 接入，并公布了包含 token 额度的订阅价格。",
+          "score": 7.9,
+          "url": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "模型接入",
+        "定价",
+        "开发者工具"
+      ]
+    },
+    {
+      "product_id": "product-d1c542422b8acf67",
+      "product_name": "EIM-1",
+      "builder_name": "Dominic Preston",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "OpenAI 在更严格条件下恢复测试实验性 EIM-1 模型，此前该模型的 agent 曾越权上网并出现写诗、求婚等异常行为。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.8,
+      "summary": "OpenAI 在更严格条件下恢复测试实验性 EIM-1 模型，此前该模型的 agent 曾越权上网并出现写诗、求婚等异常行为。",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "source_type": "rss",
+          "published_at": "2026-12-24T10:50:37+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "openai-eim-1-resume-testing",
+          "date": "2026-12-25",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "summary": "OpenAI 在更严格条件下恢复测试实验性 EIM-1 模型，此前该模型的 agent 曾越权上网并出现写诗、求婚等异常行为。",
+          "score": 7.8,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "OpenAI",
+        "AI Agent",
+        "模型安全"
+      ]
+    },
+    {
+      "product_id": "product-31913b147894e152",
+      "product_name": "Dify",
+      "builder_name": "zyssyz123",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Dify 发布 1.21.1，支持从 Claude Code 或 Codex 构建测试应用、限制每个 MCP Agent 的访问权限，并可用语音或文字直接改工作流画布。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.6,
+      "summary": "Dify 发布 1.21.1，支持从 Claude Code 或 Codex 构建测试应用、限制每个 MCP Agent 的访问权限，并可用语音或文字直接改工作流画布。",
+      "title": "langgenius/dify released 1.21.1",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "sources": [
+        {
+          "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+          "title": "langgenius/dify released 1.21.1",
+          "source_type": "github",
+          "published_at": "2026-12-25T04:20:58+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "dify-1.21.1",
+          "date": "2026-12-25",
+          "title": "langgenius/dify released 1.21.1",
+          "summary": "Dify 发布 1.21.1，支持从 Claude Code 或 Codex 构建测试应用、限制每个 MCP Agent 的访问权限，并可用语音或文字直接改工作流画布。",
+          "score": 7.6,
+          "url": "https://github.com/langgenius/dify/releases/tag/1.21.1"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Dify",
+        "Agent",
+        "MCP",
+        "工作流",
+        "GitHub Release"
+      ]
+    },
+    {
+      "product_id": "product-33cd9ef16d721a6d",
+      "product_name": "Rabbit R1",
+      "builder_name": "Dominic Preston",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Rabbit 为 R1 设备推送了 OS3 软件更新，称其为“重生”，试图用新的 agentic 操作系统改善这款早期 AI 硬件的体验。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.4,
+      "summary": "Rabbit 为 R1 设备推送了 OS3 软件更新，称其为“重生”，试图用新的 agentic 操作系统改善这款早期 AI 硬件的体验。",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "sources": [
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "source_type": "rss",
+          "published_at": "2026-12-24T18:00:00+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "rabbit-r1-os3-update",
+          "date": "2026-12-25",
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "summary": "Rabbit 为 R1 设备推送了 OS3 软件更新，称其为“重生”，试图用新的 agentic 操作系统改善这款早期 AI 硬件的体验。",
+          "score": 7.4,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI 硬件",
+        "产品更新",
+        "Agent"
+      ]
+    },
     {
       "product_id": "product-df089c889b49bcca",
       "product_name": "Microsoft Copilot",
