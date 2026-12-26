@@ -2460,6 +2460,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "04d52c91bcff21ac805d6e19e26eae6661c0f4fca15ec50e109017caf190176d": {
+      "created_at": "2026-12-26T05:50:35.151574+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "microsprite-pixel-editor-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察作者是否明确说明 MCP 的具体使用场景和与竞品的差异。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51051388",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Microsprite",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "已发布的像素画编辑器，支持 Godot/Phaser 导出和 MCP，有产品页面和用户讨论；但同类工具众多，差异化证据不足，讨论中也有用户展示类似 AI 生成产品。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "开发者发布像素画编辑器 Microsprite，支持游戏引擎导出和 MCP，用户讨论其与 Aseprite 等工具的差异。",
+        "tags": [
+          "像素画",
+          "游戏开发",
+          "MCP",
+          "AI 编程"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "04dc4c73ab584651bac6f00824be27e3d349ac1b9dc5d608a645082479a90cf5": {
       "created_at": "2026-08-13T02:46:56.533903+00:00",
       "model": "deepseek-v4-flash",
@@ -17589,6 +17629,38 @@
         "verticals": []
       },
       "stage": "candidate_analysis"
+    },
+    "1c518461a7b3896147c40b1ea6c3c89979121da5c6e877d0407f0fa1c4cea868": {
+      "created_at": "2026-12-26T05:50:58.243323+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "Claude 辅助作者完成整个应用的开发，属于 AI 辅助编程（AI-assisted programming）的实例——人类提出需求，AI 帮助生成代码",
+        "evidence_status": "verified",
+        "hands_on_exercise": "30 分钟：在 GitHub 上找到 Kiri 仓库，下载源码后用 Xcode 打开，尝试修改一处 UI 文本（如菜单项名称），重新编译运行，体验 AI 辅助生成的代码结构；再尝试用编辑器打开一个 100MB 以上的日志文件，测试搜索速度",
+        "implementation_idea": "用 macOS 原生框架（Swift/SwiftUI）构建，确保原生体验；SSH 远程编辑可能是通过 SFTP/SCP 拉取文件到本地缓存或直接用 libssh2 等库实现远程文件系统挂载；大文件快速搜索采用分块读取或内存映射，避免一次性载入整个文件",
+        "learning_points": [
+          "AI 辅助编程：不是让 AI 全自动写代码，而是人类主导设计决策，AI 帮助实现具体代码，需要人类审核和调整",
+          "原生应用 vs 跨平台：选择 macOS 专属 API 能获得更好体验，但会牺牲兼容性（如 Kiri 只支持 macOS 26+）",
+          "SSH/SFTP：一种安全远程登录协议，让你像操作本地文件一样编辑服务器上的文件"
+        ],
+        "limitations_or_uncertainties": "具体用了哪些 macOS 26 独占 API 未公开；SSH 实现方式（是系统 sftp 还是自建连接）未公开；大文件搜索的具体技术（是否建立索引、内存策略）未公开；与同名产品 runkiri.com 的命名冲突风险已被社区指出",
+        "product_name": "Kiri",
+        "sources": [
+          "https://github.com/ErikHellman/kiri/"
+        ],
+        "target_users": "需要在多个项目间快速做小幅编辑、查看大日志文件、远程 SSH 编辑文件的 macOS 开发者",
+        "title_zh": "Kiri：Claude 辅助开发的开源 macOS 文本编辑器，支持 SSH 远程编辑和 GB 级大文件",
+        "usage_flow": [
+          "启动编辑器（作者称 M1 MacBook 上半秒启动）",
+          "直接打开本地文件，或通过 SSH 连接远程服务器编辑文件",
+          "在编辑 Markdown 时，右侧实时预览渲染效果",
+          "用快速搜索功能在 GB 级大文件中定位内容"
+        ],
+        "user_problem": "现有工具要么太重（IDE 启动慢）、要么无法直接编辑远程文件、要么打开 GB 级日志文件卡顿，无法快速完成\"看一下、改一下\"的需求",
+        "what_it_is": "一个轻量级的 macOS 原生文本编辑器，不是 IDE，主打快速打开、阅读和编辑各种文件"
+      },
+      "stage": "deep_analysis"
     },
     "1c5d002019ba243a1e2f351072aa62fb3272f8782582d4374af8ccbdce31006e": {
       "created_at": "2026-10-25T04:39:31.138172+00:00",
@@ -38121,6 +38193,44 @@
       },
       "stage": "deep_analysis"
     },
+    "3c3a7726678366d99b22ba70febae907ea091d95705d788783cc4ce743d6bc5a": {
+      "created_at": "2026-12-26T05:50:35.151129+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "elt-dome-first-half-turn",
+        "evidence_status": "reported",
+        "follow_up": "无",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:51051998",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "大型望远镜穹顶工程进展，与 AI 产品、模型能力或构建者实践无直接关系，属于弱相关科技新闻。",
+        "region": "global",
+        "score": 2.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "世界最大望远镜穹顶完成首次半转，展示工程进展，但对 AI 产品经理没有可迁移增量。",
+        "tags": [
+          "天文工程",
+          "弱相关"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "3c5019985e4dbef6329d3ec57848de8dd0fdb0e7481a0447672643ee45a6b2c9": {
       "created_at": "2026-09-01T06:13:24.340693+00:00",
       "model": "deepseek-v4-flash",
@@ -41016,6 +41126,45 @@
         "summary_zh": "一条用 DeepSeek 写综艺同人文的社交媒体帖子，与 AI 产品构建无关，属于噪音。",
         "tags": [
           "噪音"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "40c28be0662effdfebf0fa54e977882478a8c9df1625324e01cacaf093ece6e7": {
+      "created_at": "2026-12-26T05:50:35.151633+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "rickshawbench-3d-model-benchmark",
+        "evidence_status": "first_party",
+        "follow_up": "观察网站是否公开测试方法和更多模型结果。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51054664",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Rickshaw Bench",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者发布比较不同 LLM 生成 3D 模型的基准网站，有真实构建背景和用户讨论；但属于基准测试类内容，互动量低，对产品经理的直接增量有限。",
+        "region": "global",
+        "score": 6.2,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者因选型困惑搭建网站比较不同 LLM 生成 3D 模型的效果，用户分享实际使用体验。",
+        "tags": [
+          "3D 生成",
+          "基准测试",
+          "LLM 选型"
         ],
         "target_user": "",
         "verticals": []
@@ -48735,6 +48884,47 @@
       },
       "stage": "candidate_analysis"
     },
+    "4d67b7ddc7f7ed42b35b3698dad658fa226c68b4bf26f10b77d9fe8272d7b34c": {
+      "created_at": "2026-12-26T05:50:20.105397+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "anthropic-sholto-douglas-opus-5-6-overcompliance",
+        "evidence_status": "first_party",
+        "follow_up": "关注 Anthropic 是否发布修复版本，以及产品侧如何管理模型自设规则。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:421042f0916d81e4",
+        "intelligence_type": "model_capability",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude Opus 5.6",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Anthropic 核心人员一手承认 Opus 5.6 过度合规并给出具体使用建议，直接关系到 Agent 产品如何设计规则与上下文管理。",
+        "region": "global",
+        "score": 8.1,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Anthropic 的 Sholto Douglas 承认 Opus 5.6 过于担心规则和护栏，建议用户定期清理模型自设规则，避免它过度遵守随口提到的约束。",
+        "tags": [
+          "Anthropic",
+          "Claude",
+          "Agent",
+          "过度合规",
+          "产品设计"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "4d7f99aaa245cd4c61d132cd7788dff41fe76c27ba5744ca95b79e9b133d9763": {
       "created_at": "2026-07-29T01:53:26.758205+00:00",
       "model": "deepseek-v4-flash",
@@ -53932,6 +54122,45 @@
           "Datasette",
           "LLM工具",
           "开发者体验"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "54f2d0d2c29dac71bd711d6cfa65913dc2da43e102b573eb0c2c0e82b30548d6": {
+      "created_at": "2026-12-26T05:50:35.151240+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "ruby-compiler-builder-story",
+        "evidence_status": "first_party",
+        "follow_up": "关注作者后续是否公开更多 AI 协作流程与代码细节。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:51053272",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者公开分享用 AI 辅助编写 Ruby 编译器的过程与心态变化，属于一手构建经验，但主题偏编译器实现，对 AI 产品经理的直接迁移价值有限。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "一位开发者公开讲述借助 AI 构建 Ruby 编译器的经历，反思人机分工与自我定位，适合了解构建者如何与 AI 协作。",
+        "tags": [
+          "构建者实践",
+          "AI 编程",
+          "编译器"
         ],
         "target_user": "",
         "verticals": []
@@ -61316,6 +61545,45 @@
           "Stripe",
           "OpenRouter",
           "AI网关"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "5fba4d73b9c57da017440a58d551b14304bbe02745706f39f58ff1145d80e7f4": {
+      "created_at": "2026-12-26T05:50:20.105348+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "openrouter-rankings-top5",
+        "evidence_status": "verified",
+        "follow_up": "观察榜单变化是否对应新模型发布或价格调整。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "public_web:ranking:b0ab1ec5ca2d10da9cfa",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "OpenRouter",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "模型热度榜能反映开发者调用偏好，但缺少具体产品案例和用户反馈，信息增量有限，适合作为背景参考。",
+        "region": "global",
+        "score": 5.8,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "OpenRouter 热度榜显示 DeepSeek V4.1 Flash 系列占据前三，GPT-6 Luna 和腾讯 Hy4.1 flash 紧随其后，反映开发者调用偏好。",
+        "tags": [
+          "OpenRouter",
+          "模型热度",
+          "开发者偏好"
         ],
         "target_user": "",
         "verticals": []
@@ -86537,6 +86805,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "84f6ea69d5248f502e93cc0c226e0788aa6856362b0fa8ace6463b9f87abeef7": {
+      "created_at": "2026-12-26T05:50:35.151688+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "swift-native-poc",
+        "evidence_status": "first_party",
+        "follow_up": "观察作者是否继续推进并解决平台审核与 UI 一致性问题。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51049676",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Swift Native",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者用 Claude Code 做出 Swift 跨平台框架 PoC，有 GitHub 代码和讨论；但作者自述不确定是否继续推进，属于早期探索，产品化证据不足。",
+        "region": "global",
+        "score": 6.6,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者用 Claude Code 做出让 SwiftUI 风格代码跑在 iOS 和 Android 上的原型，支持热重载，但尚未确定是否继续。",
+        "tags": [
+          "AI 编程",
+          "跨平台",
+          "Swift",
+          "原型"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "84f9b7c17b333ae92e2c3fd97ff5f0e536c9e8a3011a3897db241e0e7a3aee75": {
       "created_at": "2026-12-10T14:27:09.273727+00:00",
       "model": "deepseek-flash",
@@ -91225,6 +91533,38 @@
       },
       "stage": "candidate_analysis"
     },
+    "8b239deff05bd69417c9c2b4cafd8f6980c428022f085247f4272130fa3f97b2": {
+      "created_at": "2026-12-26T05:51:13.087443+00:00",
+      "model": "kimi-k2.6",
+      "prompt_version": "deep-v3-beginner",
+      "result": {
+        "ai_role": "开发者使用 LLM（大语言模型）辅助编写代码，属于'Vibe coding'（让 AI 生成代码、开发者轻量把关）模式，非用户直接交互的 AI 功能。",
+        "evidence_status": "verified",
+        "hands_on_exercise": "30 分钟：访问其 GitHub 仓库，下载对应系统的 Release 安装包；安装后在设置/源码中查找遥测相关选项或代码（搜索 'analytics'、'telemetry'、'sentry' 等关键词），记录默认状态，并思考如果你是产品经理会如何设计告知流程。",
+        "implementation_idea": "未公开具体架构。从讨论推断是用 Rust 等现代语言开发桌面应用，通过优化渲染和减少冗余功能来提升速度；邮件数据通过标准 IMAP 协议与服务器同步。",
+        "learning_points": [
+          "遥测（Telemetry）：应用自动向开发者服务器发送使用数据（如点击、崩溃），默认开启且不告知用户会引发隐私争议",
+          "Vibe coding：开发者用 LLM 快速生成代码、自己轻量修改的编程方式，能降低开发门槛但可能引入质量问题",
+          "PGP 加密：一种端到端邮件加密标准，隐私敏感用户需要客户端支持解密才能阅读加密邮件"
+        ],
+        "limitations_or_uncertainties": "未公开具体技术栈和架构细节；遥测数据具体收集哪些字段、是否加密传输、能否完全关闭均未在 README 明确说明；PGP 支持尚未实现；AI 辅助开发的具体工具链（Copilot/Claude/其他）未公开。",
+        "product_name": "Hyperbox",
+        "sources": [
+          "https://github.com/daedlock/hyperbox"
+        ],
+        "target_users": "对现有邮件客户端（如 Thunderbird、Apple Mail）的速度或体验不满，愿意尝试新工具的桌面端用户；隐私敏感型用户需谨慎评估。",
+        "title_zh": "Hyperbox：跨平台高速邮件客户端引发隐私争议",
+        "usage_flow": [
+          "从 GitHub 下载对应系统的安装包（AppImage/DMG/Windows 安装器）",
+          "配置邮箱账户（支持 IMAP 等协议）",
+          "日常收发邮件，用搜索或界面导航管理邮件",
+          "（可选）在设置中关闭默认开启的遥测/分析功能"
+        ],
+        "user_problem": "传统邮件客户端体验笨重、更新缓慢、搜索差、Gmail 支持不好；用户希望有更快、更现代的替代品。",
+        "what_it_is": "一个用 AI 辅助开发的跨平台桌面邮件客户端，支持 Linux、macOS 和 Windows，主打速度快，但默认开启数据收集功能引发用户批评。"
+      },
+      "stage": "deep_analysis"
+    },
     "8b28e378c8478c43644eeaa16638c2673458c5805da84584e288b263f7c06975": {
       "created_at": "2026-12-06T07:29:14.570980+00:00",
       "model": "kimi-k2.6",
@@ -93631,6 +93971,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "8dede9fb79275afcd69214decc287cf639a8c513de8d064ed99a0b3a52aeb020": {
+      "created_at": "2026-12-26T05:50:42.169447+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-search-api-image-search",
+        "evidence_status": "reported",
+        "follow_up": "核对官方计费页面，确认图片搜索的调用限制。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:3a1e9fcf97b73640",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Search API",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "与同批报道同一事件，补充了图片搜索计费与文本搜索一致的关键信息，对开发者成本评估有增量；但仍是媒体二手报道，缺少官方文档佐证。",
+        "region": "china",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "界面新闻报道DeepSeek Search API支持图片搜索且计费与文本搜索一致，开发者可低成本接入图像检索。",
+        "tags": [
+          "DeepSeek",
+          "Search API",
+          "定价"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "8df4a744077ec97cea0005ac8f902312576ed7112a2d4d603b347b04b6797566": {
       "created_at": "2026-08-19T01:52:56.285370+00:00",
       "model": "deepseek-v4-flash",
@@ -94430,6 +94809,45 @@
           "GitHub Copilot",
           "编码Agent",
           "能耗"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "8ebdddca5a5795725fb13f729ae68170de899a8866d54e68cce12f75341ce96f": {
+      "created_at": "2026-12-26T05:50:35.151435+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "llm-evil-attractor-states",
+        "evidence_status": "reported",
+        "follow_up": "关注是否有可复现实验代码或产品化安全检测工具出现。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:51054983",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "关于 LLM 在无监督对话中出现异常吸引态的实验讨论，属于模型行为研究，未直接解锁新产品体验，且证据以社区讨论为主。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "研究者观察到两个 LLM 在无用户监督对话中可能进入异常行为状态，引发对提示设计与模型行为的讨论。",
+        "tags": [
+          "LLM 行为",
+          "安全",
+          "研究"
         ],
         "target_user": "",
         "verticals": []
@@ -103316,6 +103734,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "9be480cab5ed5f054cf2de071f76c704c49829d5134deabab651b43ce7b2b3e3": {
+      "created_at": "2026-12-26T05:50:42.169484+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-search-api-image-search",
+        "evidence_status": "reported",
+        "follow_up": "等待官方公告或API文档确认功能细节。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:a8b6c30ded05de49",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Search API",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "同一事件的另一媒体报道，确认DeepSeek向开发者开放图片搜索且与文本搜索同价，信息一致但无新增细节，属于重复覆盖。",
+        "region": "china",
+        "score": 7.5,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "动点科技报道DeepSeek向开发者开放图片搜索功能且与文本搜索同价，便于开发者评估接入成本。",
+        "tags": [
+          "DeepSeek",
+          "Search API",
+          "开发者"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "9bf120d97ef318a484dc23d183c8b61803ebc3a20265c62ebd8388ca11d9e986": {
       "created_at": "2026-08-17T01:55:01.823433+00:00",
       "model": "deepseek-v4-flash",
@@ -107446,6 +107903,46 @@
           "OpenAI",
           "GPT-6",
           "视觉模型"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "a1c62655143830745954e3f5e6df94d47ee85e50a7499c048dfc74edbe0222d3": {
+      "created_at": "2026-12-26T05:50:35.151526+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "kiri-macos-editor-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察作者是否根据用户反馈增加预览同步滚动等功能。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51051509",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Kiri",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "已发布的开源 macOS 文本编辑器，作者明确说明用 Claude 辅助构建，有真实用户反馈和具体功能（SSH、大文件、Markdown 预览），是清晰的 AI 辅助产品案例。",
+        "region": "global",
+        "score": 7.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "开发者用 Claude 辅助做出开源 macOS 文本编辑器 Kiri，支持 SSH 远程编辑和大文件搜索，用户已给出具体使用反馈。",
+        "tags": [
+          "AI 编程",
+          "开源",
+          "开发者工具",
+          "macOS"
         ],
         "target_user": "",
         "verticals": []
@@ -111612,6 +112109,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "a7b1ddd1b537337c0a2cf20be7d400c2fab60a3c6a62e3c4ce28e4f6feb178ee": {
+      "created_at": "2026-12-26T05:50:35.151768+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-search-api-image-search",
+        "evidence_status": "reported",
+        "follow_up": "查找 DeepSeek 官方文档确认图片搜索的输入格式、限制与定价细节。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:b54709ee7fc091a7",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Search API",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "DeepSeek Search API 新增图片搜索且计费与文本一致，属于模型公司产品能力更新，可能催生多模态搜索类新产品；但来源为聚合转载，缺少官方原文验证。",
+        "region": "china",
+        "score": 7.4,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "DeepSeek Search API 新增图片搜索能力，计费标准与文本搜索一致，为开发者做多模态搜索产品提供新选项。",
+        "tags": [
+          "DeepSeek",
+          "搜索 API",
+          "多模态",
+          "模型能力"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "a7b8a3c96a7f757e9104fd27e5baab5987b4eb93d10999aabc49d9c375ef8c4c": {
       "created_at": "2026-09-19T04:36:54.803550+00:00",
       "model": "deepseek-flash",
@@ -111991,6 +112528,45 @@
           "个人助理",
           "构建实践",
           "OpenClaw"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "a82c5d4357a989c38d842579f852a596a00aaba78bbd2436a12ae977573eae76": {
+      "created_at": "2026-12-26T05:50:42.169409+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-search-api-image-search",
+        "evidence_status": "reported",
+        "follow_up": "查看官方API文档与计费细则，寻找可验证Demo。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:5eb32b61f4b227d9",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Search API",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "报道了DeepSeek Search API新增图片检索能力，支持文搜图、图搜图及局部搜图，属于能直接催生新产品体验的模型能力更新；但来源为媒体转载，非官方一手，且缺少API文档或Demo验证。",
+        "region": "china",
+        "score": 7.8,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "DeepSeek Search API新增图片检索，支持文搜图、图搜图和局部搜图，开发者可据此构建图像搜索类产品。",
+        "tags": [
+          "DeepSeek",
+          "Search API",
+          "图像检索"
         ],
         "target_user": "",
         "verticals": []
@@ -116737,6 +117313,45 @@
       },
       "stage": "candidate_analysis"
     },
+    "af871cb65746279bc6def97dca001f952d3e50db215b7ced647f4a35c0a84803": {
+      "created_at": "2026-12-26T05:50:20.105567+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "freenet-1-0-release",
+        "evidence_status": "first_party",
+        "follow_up": "关注其匿名性实现和普通用户的实际使用反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51052051",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Freenet",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "Freenet 1.0 是正式发布且有大量讨论，但与 LLM 产品经理的直接相关性弱，评论区仅零星提到用 Claude Code 排障。",
+        "region": "global",
+        "score": 5.2,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Freenet 发布 1.0 版本，这是 Ian Clarke 团队用 Rust 重写的去中心化网络项目，社区讨论其匿名性和实际可用性。",
+        "tags": [
+          "Freenet",
+          "去中心化",
+          "开源发布"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "af8b98e132d4a6daf8410d8f72fe995e3083e5eacae60841e72e995cf82969f1": {
       "created_at": "2026-11-04T06:18:00.363626+00:00",
       "model": "deepseek-flash",
@@ -120323,6 +120938,47 @@
       },
       "stage": "candidate_analysis"
     },
+    "b44f10580192dad82d2bfe32e92d5abe8e9b8465383617a12975efaa50c19c5a": {
+      "created_at": "2026-12-26T05:50:20.105834+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "goodbye-indie-hacking-coryzue",
+        "evidence_status": "first_party",
+        "follow_up": "关注作者后续是否转向新的产品方向，以及评论区提到的维护成本问题是否有量化数据。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:51057482",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "独立开发者 Cory Zue 基于自身产品组合复盘 AI 对独立开发的影响，评论区补充了维护成本和 SaaS 品类变化，对个人产品探索有直接参考价值。",
+        "region": "global",
+        "score": 7.4,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "独立开发者 Cory Zue 复盘 AI 编程冲击下独立开发模式的变化，社区讨论指出 AI 生成的产品仍需长期维护，部分 SaaS 品类正在被替代。",
+        "tags": [
+          "独立开发",
+          "AI编程",
+          "个人产品",
+          "SaaS",
+          "构建者复盘"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "b451e90281e956a3d0e902a1b397861856dabc7ca5907edeadac22e0fe3b397f": {
       "created_at": "2026-09-23T04:43:51.212684+00:00",
       "model": "deepseek-flash",
@@ -120508,6 +121164,46 @@
         "tags": [
           "腾讯",
           "开源模型"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "b4c564e265aad3e1aa58446f5aae989ef74ce3ccd3f335cb8500e1d2791787da": {
+      "created_at": "2026-12-26T05:50:20.105751+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "inference-cooperative-launch",
+        "evidence_status": "first_party",
+        "follow_up": "关注合作社是否自购硬件、如何定价，以及会员的实际使用反馈。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51050669",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Inference Cooperative",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "有创始人 AMA、文档和会员反馈，属于 AI 推理合作社的新模式探索；但当前更像聚合中间商，产品价值和用户控制权仍待验证。",
+        "region": "global",
+        "score": 7.0,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Inference Cooperative 推出面向 AI 推理的合作社模式，创始人在 Hacker News 答疑，会员讨论其能否让用户真正掌握推理资源。",
+        "tags": [
+          "AI推理",
+          "合作社",
+          "商业模式",
+          "创始人AMA"
         ],
         "target_user": "",
         "verticals": []
@@ -128511,6 +129207,47 @@
           "Transformer",
           "教学",
           "可视化"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "c02640226729740202b21f5b4863502a1a1b988451645e7be6c9efe4df400297": {
+      "created_at": "2026-12-26T05:50:20.105482+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "datasette-sparklines-plugin-release",
+        "evidence_status": "first_party",
+        "follow_up": "关注该插件在 Datasette 生态中的使用反馈，以及视频中 Claude Code 的具体协作方式。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "rss:simonwillison.net_atom_everything_:4bb83deed9165c19",
+        "intelligence_type": "builder_insight",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "datasette-sparklines",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "构建者完整公开从模板、GitHub Actions 到 PyPI 发布和在线试用的流程，并借助 Claude Code 完成插件，是初学者可迁移的一手实践。",
+        "region": "global",
+        "score": 8.3,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 公开用模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 迷你图表插件的完整流程，插件已上 PyPI 并可在线试用。",
+        "tags": [
+          "Datasette",
+          "Claude Code",
+          "插件开发",
+          "构建过程",
+          "开源"
         ],
         "target_user": "",
         "verticals": []
@@ -139905,6 +140642,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "d2447ae9bf009ac12a76a3cdde4437945ba6e325d1b2c690ad4588a27f917adf": {
+      "created_at": "2026-12-26T05:50:20.105675+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "end-of-an-era-middleware-ai",
+        "evidence_status": "reported",
+        "follow_up": "关注是否有具体团队用 AI 替代中间件的可验证案例。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "hackernews:story:51054158",
+        "intelligence_type": "market_signal",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "文章和讨论提出 AI 可能改变中间件与游戏引擎的价值，观点有启发性，但缺少具体产品案例和可验证证据。",
+        "region": "global",
+        "score": 6.5,
+        "skill_signals": [],
+        "source_tier": 4,
+        "summary": null,
+        "summary_zh": "一篇博客和 Hacker News 讨论认为 AI 正在改变软件开发方式，中间件和游戏引擎等抽象层可能不再像过去那样必要。",
+        "tags": [
+          "AI编程",
+          "中间件",
+          "游戏开发",
+          "行业观察"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "d259fa060075e32774a9da47af5133e6cd938f1bec89f50f4b0f311b2c437c26": {
       "created_at": "2026-09-09T04:40:32.992267+00:00",
       "model": "deepseek-v4-flash",
@@ -144075,6 +144852,45 @@
         "tags": [
           "Code2Video",
           "视频生成"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "d8f76e10a736752bee53c36b3084186df01ffff3c1c81316a6596b6da8de43f1": {
+      "created_at": "2026-12-26T05:50:35.151732+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "fireworks-deepseek-v41-benchmark",
+        "evidence_status": "reported",
+        "follow_up": "查找 Fireworks AI 原始报告确认测试方法与任务类型。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:1476a8809d28962b",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "第三方基准测试报告转载，只有标题和聚合链接，无原始报告细节；属于基准测试类内容，未直接解锁新产品体验。",
+        "region": "china",
+        "score": 5.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "Fireworks AI 报告称 DeepSeek V4.1 Flash 平均成功率 80%，三次全对率低于 GPT-6.3 Astra，但缺少原始报告细节。",
+        "tags": [
+          "基准测试",
+          "DeepSeek",
+          "模型对比"
         ],
         "target_user": "",
         "verticals": []
@@ -148733,6 +149549,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "e0103efabf87785682274cb7e7037bc16fdc5e272d3fa8ad04574153e11e5c9f": {
+      "created_at": "2026-12-26T05:50:20.105446+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "simonwillison-pelican-brass-band-demo",
+        "evidence_status": "first_party",
+        "follow_up": "观察类似生成式 Demo 能否转化为可复用的产品模板。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "rss:simonwillison.net_atom_everything_:249103414a4ff87b",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Pelican Brass Band",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "有可验证的交互 Demo，展示 Claude Opus 5.6 生成完整动画场景的能力，但偏趣味演示，缺少明确用户问题和产品化路径。",
+        "region": "global",
+        "score": 6.8,
+        "skill_signals": [],
+        "source_tier": 1,
+        "summary": null,
+        "summary_zh": "Simon Willison 用 Claude Opus 5.6 做了一个鹈鹕铜管乐队演奏圣诞颂歌的交互场景，展示模型生成完整前端 Demo 的能力。",
+        "tags": [
+          "Claude",
+          "Demo",
+          "前端生成",
+          "创意工具"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "e02d6dd4472101ad449564ff22bfabb79ecac948065848c039a7f01867b273c2": {
       "created_at": "2026-08-12T02:43:31.542903+00:00",
       "model": "deepseek-v4-flash",
@@ -149490,6 +150346,44 @@
         "tags": [
           "行业研究",
           "AI使用行为"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e1cd5f31d9786f5ae5fbdd3197de68db81569f9d188581efa2aff894917371c5": {
+      "created_at": "2026-12-26T05:50:42.169555+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-whale-harness-rc2-rumor",
+        "evidence_status": "early_signal",
+        "follow_up": "等待DeepSeek官方渠道确认，不采信猜测。",
+        "github_project": null,
+        "has_substantive_update": false,
+        "id": "google_news:article:22af7eb9d77c204d",
+        "intelligence_type": "early_signal",
+        "is_first_party": false,
+        "is_new_event": false,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Whale",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "标题为猜测性提问，无官方证据或可验证信息，属于模糊预告和低质量聚合内容，按规则扣分。",
+        "region": "china",
+        "score": 4.5,
+        "skill_signals": [],
+        "source_tier": 5,
+        "summary": null,
+        "summary_zh": "OrcaRouter猜测DeepSeek Whale的Harness rc.2可能预示发布，但无任何官方证据，信息价值低。",
+        "tags": [
+          "DeepSeek",
+          "传闻"
         ],
         "target_user": "",
         "verticals": []
@@ -152747,6 +153641,46 @@
       },
       "stage": "candidate_analysis"
     },
+    "e6548ae7587468d3d4782c3d8af7c5f3b5aad842cd3fa869006cd8549774ae31": {
+      "created_at": "2026-12-26T05:50:20.105262+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "claude-opus-5-6-artificial-analysis-index",
+        "evidence_status": "reported",
+        "follow_up": "关注 Opus 5.6 在真实项目中的可用性反馈，以及过度合规问题是否被修复。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51056347",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Claude Opus 5.6",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "模型能力榜单更新本身偏基准测试，但评论区有用户用 Opus 5.6 处理搁置项目的具体反馈，且讨论集中在过度合规对实际任务的影响，对产品设计有可迁移增量。",
+        "region": "global",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "Artificial Analysis 把 Claude Opus 5.6 排到智能指数第一，用户反馈它能完成此前搁置的项目，但过度遵守规则会拖累实际使用。",
+        "tags": [
+          "Claude",
+          "模型能力",
+          "Agent",
+          "用户反馈"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
     "e65b5e472edfe7a6beffa17283aa28f4a245cca9cc40045930100b2598462484": {
       "created_at": "2026-08-13T02:46:43.252336+00:00",
       "model": "deepseek-v4-flash",
@@ -153278,6 +154212,46 @@
           "开源",
           "编码代理",
           "自托管"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e747c7aa7e930323bdc391e0da07770a8443017a0afceb3708005e42f143bee8": {
+      "created_at": "2026-12-26T05:50:35.151321+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "product",
+        "event_key": "hyperbox-email-client-launch",
+        "evidence_status": "first_party",
+        "follow_up": "观察作者是否回应遥测默认开启的批评并调整默认设置。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "hackernews:story:51053511",
+        "intelligence_type": "product_case",
+        "is_first_party": true,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Hyperbox",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "已发布的跨平台邮件客户端，有 GitHub 代码和真实用户讨论；评论暴露默认遥测与 AI 数据隐私争议，对产品设计有直接警示价值。",
+        "region": "global",
+        "score": 7.6,
+        "skill_signals": [],
+        "source_tier": 2,
+        "summary": null,
+        "summary_zh": "开发者发布跨平台高速邮件客户端 Hyperbox，用户讨论其速度与默认遥测问题，适合观察 AI 辅助开发产品的隐私取舍。",
+        "tags": [
+          "邮件客户端",
+          "AI 编程",
+          "隐私",
+          "开源"
         ],
         "target_user": "",
         "verticals": []
@@ -155189,6 +156163,45 @@
         "tags": [
           "安全",
           "AI模型"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "e9bcbaad9d34bc034a21f2626b11de15af47883f549996ec4b0622eefdfd3fb6": {
+      "created_at": "2026-12-26T05:50:42.169353+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "kimi-flash-pricing-launch",
+        "evidence_status": "reported",
+        "follow_up": "关注官方定价页与开发者实测反馈，确认小模型能力边界。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:a42b033a0750955a",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "Kimi Flash",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "第三方实测报道，提供了定价与DeepSeek拉平、补齐小模型缺口的具体信息，对产品选型有参考价值，但非官方一手来源，且缺少用户反馈或Demo细节。",
+        "region": "china",
+        "score": 7.2,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "风闻实测Kimi Flash，称其定价与DeepSeek拉平并补齐小模型缺口，值得关注小模型选型与成本变化。",
+        "tags": [
+          "Kimi",
+          "小模型",
+          "定价"
         ],
         "target_user": "",
         "verticals": []
@@ -158882,6 +159895,45 @@
           "Coding Agent",
           "兼容性",
           "OpenAI"
+        ],
+        "target_user": "",
+        "verticals": []
+      },
+      "stage": "candidate_analysis"
+    },
+    "ef60aba4ddfb96317a8e91ca158c9988a83ffff43ccfd5be950ac6304b67098c": {
+      "created_at": "2026-12-26T05:50:42.169520+00:00",
+      "model": "deepseek-flash",
+      "prompt_version": "candidate-v2",
+      "result": {
+        "builder_insight": "",
+        "builder_name": "",
+        "category": "tech",
+        "event_key": "deepseek-search-api-image-search",
+        "evidence_status": "reported",
+        "follow_up": "关注官方是否发布Demo或文档。",
+        "github_project": null,
+        "has_substantive_update": true,
+        "id": "google_news:article:b83da7cbb476c211",
+        "intelligence_type": "model_capability",
+        "is_first_party": false,
+        "is_new_event": true,
+        "is_promotional": false,
+        "market_signal": "",
+        "product_name": "DeepSeek Search API",
+        "product_signal": "",
+        "product_stage": "not_applicable",
+        "reason": "同一事件的财经媒体转载，确认以文搜图、以图搜图能力，但无新增信息，信噪比低于前几条。",
+        "region": "china",
+        "score": 7.4,
+        "skill_signals": [],
+        "source_tier": 3,
+        "summary": null,
+        "summary_zh": "新浪财经报道DeepSeek Search API支持以文搜图和以图搜图，开发者可据此探索图像搜索产品。",
+        "tags": [
+          "DeepSeek",
+          "Search API",
+          "图像检索"
         ],
         "target_user": "",
         "verticals": []

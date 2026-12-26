@@ -1,7 +1,490 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T05:58:19.214649+00:00",
+  "updated_at": "2026-12-26T05:51:13.116297+00:00",
   "products": [
+    {
+      "product_id": "product-ed0c6945d0cba18d",
+      "product_name": "datasette-sparklines",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "builder_insight",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Simon Willison 公开用模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 迷你图表插件的完整流程，插件已上 PyPI 并可在线试用。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.3,
+      "summary": "Simon Willison 公开用模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 迷你图表插件的完整流程，插件已上 PyPI 并可在线试用。",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "source_type": "rss",
+          "published_at": "2026-12-25T11:31:54+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "datasette-sparklines-plugin-release",
+          "date": "2026-12-26",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "summary": "Simon Willison 公开用模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 迷你图表插件的完整流程，插件已上 PyPI 并可在线试用。",
+          "score": 8.3,
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Datasette",
+        "Claude Code",
+        "插件开发",
+        "构建过程",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-e9e60c74e2c1302b",
+      "product_name": "Claude Opus 5.6",
+      "builder_name": "Simon Willison",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Anthropic 的 Sholto Douglas 承认 Opus 5.6 过于担心规则和护栏，建议用户定期清理模型自设规则，避免它过度遵守随口提到的约束。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 8.1,
+      "summary": "Anthropic 的 Sholto Douglas 承认 Opus 5.6 过于担心规则和护栏，建议用户定期清理模型自设规则，避免它过度遵守随口提到的约束。",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "sources": [
+        {
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "source_type": "rss",
+          "published_at": "2026-12-26T05:10:47+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "anthropic-sholto-douglas-opus-5-6-overcompliance",
+          "date": "2026-12-26",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "summary": "Anthropic 的 Sholto Douglas 承认 Opus 5.6 过于担心规则和护栏，建议用户定期清理模型自设规则，避免它过度遵守随口提到的约束。",
+          "score": 8.1,
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Agent",
+        "过度合规",
+        "产品设计"
+      ]
+    },
+    {
+      "product_id": "product-c0e102cec3ae1e86",
+      "product_name": "Kiri",
+      "builder_name": "ehellman",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "需要在多个项目间快速做小幅编辑、查看大日志文件、远程 SSH 编辑文件的 macOS 开发者",
+      "user_problem": "现有工具要么太重（IDE 启动慢）、要么无法直接编辑远程文件、要么打开 GB 级日志文件卡顿，无法快速完成\"看一下、改一下\"的需求",
+      "what_it_is": "一个轻量级的 macOS 原生文本编辑器，不是 IDE，主打快速打开、阅读和编辑各种文件",
+      "ai_role": "Claude 辅助作者完成整个应用的开发，属于 AI 辅助编程（AI-assisted programming）的实例——人类提出需求，AI 帮助生成代码",
+      "implementation_idea": "用 macOS 原生框架（Swift/SwiftUI）构建，确保原生体验；SSH 远程编辑可能是通过 SFTP/SCP 拉取文件到本地缓存或直接用 libssh2 等库实现远程文件系统挂载；大文件快速搜索采用分块读取或内存映射，避免一次性载入整个文件",
+      "hands_on_exercise": "30 分钟：在 GitHub 上找到 Kiri 仓库，下载源码后用 Xcode 打开，尝试修改一处 UI 文本（如菜单项名称），重新编译运行，体验 AI 辅助生成的代码结构；再尝试用编辑器打开一个 100MB 以上的日志文件，测试搜索速度",
+      "limitations_or_uncertainties": "具体用了哪些 macOS 26 独占 API 未公开；SSH 实现方式（是系统 sftp 还是自建连接）未公开；大文件搜索的具体技术（是否建立索引、内存策略）未公开；与同名产品 runkiri.com 的命名冲突风险已被社区指出",
+      "region": "global",
+      "score": 7.8,
+      "summary": "开发者用 Claude 辅助做出开源 macOS 文本编辑器 Kiri，支持 SSH 远程编辑和大文件搜索，用户已给出具体使用反馈。",
+      "title": "Kiri：Claude 辅助开发的开源 macOS 文本编辑器，支持 SSH 远程编辑和 GB 级大文件",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "sources": [
+        {
+          "url": "https://github.com/ErikHellman/kiri/",
+          "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+          "source_type": "hackernews",
+          "published_at": "2026-12-25T17:15:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "kiri-macos-editor-launch",
+          "date": "2026-12-26",
+          "title": "Kiri：Claude 辅助开发的开源 macOS 文本编辑器，支持 SSH 远程编辑和 GB 级大文件",
+          "summary": "开发者用 Claude 辅助做出开源 macOS 文本编辑器 Kiri，支持 SSH 远程编辑和大文件搜索，用户已给出具体使用反馈。",
+          "score": 7.8,
+          "url": "https://github.com/ErikHellman/kiri/"
+        }
+      ],
+      "usage_flow": [
+        "启动编辑器（作者称 M1 MacBook 上半秒启动）",
+        "直接打开本地文件，或通过 SSH 连接远程服务器编辑文件",
+        "在编辑 Markdown 时，右侧实时预览渲染效果",
+        "用快速搜索功能在 GB 级大文件中定位内容"
+      ],
+      "learning_points": [
+        "AI 辅助编程：不是让 AI 全自动写代码，而是人类主导设计决策，AI 帮助实现具体代码，需要人类审核和调整",
+        "原生应用 vs 跨平台：选择 macOS 专属 API 能获得更好体验，但会牺牲兼容性（如 Kiri 只支持 macOS 26+）",
+        "SSH/SFTP：一种安全远程登录协议，让你像操作本地文件一样编辑服务器上的文件"
+      ],
+      "verticals": [],
+      "tags": [
+        "AI 编程",
+        "开源",
+        "开发者工具",
+        "macOS"
+      ]
+    },
+    {
+      "product_id": "product-e50a2f2d50637907",
+      "product_name": "DeepSeek Search API",
+      "builder_name": "搜狐网",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "DeepSeek Search API新增图片检索，支持文搜图、图搜图和局部搜图，开发者可据此构建图像搜索类产品。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "china",
+      "score": 7.8,
+      "summary": "DeepSeek Search API新增图片检索，支持文搜图、图搜图和局部搜图，开发者可据此构建图像搜索类产品。",
+      "title": "DeepSeek Search API 解锁图片检索：支持文搜图、图搜图及局部搜图 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUpvRUtKZ2E4dV9ESnl0Rk51WS1rLTlmRDUzY19TZVRDYzNVSWR4Y2Fia0VHQjJvaTlpdzM3NkR0RWhBcEliU092Rk5NbFN1R3NIbXNPdnRtaG52YnBRRVl3emtTSlpDbUI4b0RZdkJLcW04U3NrQlRtME1EMUMxakw2N3hxeEdhd09F?oc=5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUpvRUtKZ2E4dV9ESnl0Rk51WS1rLTlmRDUzY19TZVRDYzNVSWR4Y2Fia0VHQjJvaTlpdzM3NkR0RWhBcEliU092Rk5NbFN1R3NIbXNPdnRtaG52YnBRRVl3emtTSlpDbUI4b0RZdkJLcW04U3NrQlRtME1EMUMxakw2N3hxeEdhd09F?oc=5",
+          "title": "DeepSeek Search API 解锁图片检索：支持文搜图、图搜图及局部搜图 - 搜狐网",
+          "source_type": "google_news",
+          "published_at": "2026-12-26T02:30:00+00:00"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NMTFJNks5MzFzT1ZFaWJTcHV5dW95TkZpVzlTLVE2RFRTd0ZTV0JnaTIyMnEwMW55RHFwRU5GVGRxVWYzUFU2TGwyRlE5Zkp0bEJOM1lqbzY?oc=5",
+          "title": "DeepSeek Search API现已支持图片搜索，计费标准与文本搜索一致 - Jiemian.com",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04M3dUQUl6YVdScGJpSjdkSUp1T0w5REVYaDBuVzFxSmlXR0JsZ210OTBIUzlYcXkxaWltR19TSEUtQjNza2JBaGRsX3Y5LXdhRWF3eXlacldPZVg4Z0JzT0Y1c19yVzI4SzFqSFNXcnB0ZVJS?oc=5",
+          "title": "DeepSeek向开发者开放图片搜索功能，与文本搜索同价 - 动点科技",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kTUwtTERKakM2RlM0dEpNM29ENVF3UWNzQ2pIbWRMeXVzc1dGamE5WTZOOS0tUzExN194RmdxTEJRWEw2RXNMNmdXQUZrdGVJZlNYVnFoNFA2TDQ2eS1Yc3BRdURlUQ?oc=5",
+          "title": "DeepSeek Search API现已支持图片搜索，计费标准与文本搜索一致 - 东方财富",
+          "source_type": "supplemental",
+          "published_at": ""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GMko1RFFudDFrQ1hEbVdnQkU2elRCUVF0blVWN29WZkMwaGtfdHVrUXBBcHJDUC1fUkVEUTFib0ctSUlBX0xwN21xOVhnWkwzeWtXVVlBRTJOOXd2eU8wd2l4djF1Szg2M3hyQzJSc3c1anV3VTM0bWxBQllxNmM?oc=5",
+          "title": "DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图 - 新浪财经",
+          "source_type": "supplemental",
+          "published_at": ""
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "deepseek-search-api-image-search",
+          "date": "2026-12-26",
+          "title": "DeepSeek Search API 解锁图片检索：支持文搜图、图搜图及局部搜图 - 搜狐网",
+          "summary": "DeepSeek Search API新增图片检索，支持文搜图、图搜图和局部搜图，开发者可据此构建图像搜索类产品。",
+          "score": 7.8,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUpvRUtKZ2E4dV9ESnl0Rk51WS1rLTlmRDUzY19TZVRDYzNVSWR4Y2Fia0VHQjJvaTlpdzM3NkR0RWhBcEliU092Rk5NbFN1R3NIbXNPdnRtaG52YnBRRVl3emtTSlpDbUI4b0RZdkJLcW04U3NrQlRtME1EMUMxakw2N3hxeEdhd09F?oc=5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "DeepSeek",
+        "Search API",
+        "图像检索"
+      ]
+    },
+    {
+      "product_id": "product-d67fd5d2d7fcab07",
+      "product_name": "Hyperbox",
+      "builder_name": "aiNohY6g",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "verified",
+      "target_user": "对现有邮件客户端（如 Thunderbird、Apple Mail）的速度或体验不满，愿意尝试新工具的桌面端用户；隐私敏感型用户需谨慎评估。",
+      "user_problem": "传统邮件客户端体验笨重、更新缓慢、搜索差、Gmail 支持不好；用户希望有更快、更现代的替代品。",
+      "what_it_is": "一个用 AI 辅助开发的跨平台桌面邮件客户端，支持 Linux、macOS 和 Windows，主打速度快，但默认开启数据收集功能引发用户批评。",
+      "ai_role": "开发者使用 LLM（大语言模型）辅助编写代码，属于'Vibe coding'（让 AI 生成代码、开发者轻量把关）模式，非用户直接交互的 AI 功能。",
+      "implementation_idea": "未公开具体架构。从讨论推断是用 Rust 等现代语言开发桌面应用，通过优化渲染和减少冗余功能来提升速度；邮件数据通过标准 IMAP 协议与服务器同步。",
+      "hands_on_exercise": "30 分钟：访问其 GitHub 仓库，下载对应系统的 Release 安装包；安装后在设置/源码中查找遥测相关选项或代码（搜索 'analytics'、'telemetry'、'sentry' 等关键词），记录默认状态，并思考如果你是产品经理会如何设计告知流程。",
+      "limitations_or_uncertainties": "未公开具体技术栈和架构细节；遥测数据具体收集哪些字段、是否加密传输、能否完全关闭均未在 README 明确说明；PGP 支持尚未实现；AI 辅助开发的具体工具链（Copilot/Claude/其他）未公开。",
+      "region": "global",
+      "score": 7.6,
+      "summary": "开发者发布跨平台高速邮件客户端 Hyperbox，用户讨论其速度与默认遥测问题，适合观察 AI 辅助开发产品的隐私取舍。",
+      "title": "Hyperbox：跨平台高速邮件客户端引发隐私争议",
+      "url": "https://github.com/daedlock/hyperbox",
+      "sources": [
+        {
+          "url": "https://github.com/daedlock/hyperbox",
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "source_type": "hackernews",
+          "published_at": "2026-12-25T20:26:59+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "hyperbox-email-client-launch",
+          "date": "2026-12-26",
+          "title": "Hyperbox：跨平台高速邮件客户端引发隐私争议",
+          "summary": "开发者发布跨平台高速邮件客户端 Hyperbox，用户讨论其速度与默认遥测问题，适合观察 AI 辅助开发产品的隐私取舍。",
+          "score": 7.6,
+          "url": "https://github.com/daedlock/hyperbox"
+        }
+      ],
+      "usage_flow": [
+        "从 GitHub 下载对应系统的安装包（AppImage/DMG/Windows 安装器）",
+        "配置邮箱账户（支持 IMAP 等协议）",
+        "日常收发邮件，用搜索或界面导航管理邮件",
+        "（可选）在设置中关闭默认开启的遥测/分析功能"
+      ],
+      "learning_points": [
+        "遥测（Telemetry）：应用自动向开发者服务器发送使用数据（如点击、崩溃），默认开启且不告知用户会引发隐私争议",
+        "Vibe coding：开发者用 LLM 快速生成代码、自己轻量修改的编程方式，能降低开发门槛但可能引入质量问题",
+        "PGP 加密：一种端到端邮件加密标准，隐私敏感用户需要客户端支持解密才能阅读加密邮件"
+      ],
+      "verticals": [],
+      "tags": [
+        "邮件客户端",
+        "AI 编程",
+        "隐私",
+        "开源"
+      ]
+    },
+    {
+      "product_id": "product-9b3c65f9401ecf9c",
+      "product_name": "Microsprite",
+      "builder_name": "mighil",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "开发者发布像素画编辑器 Microsprite，支持游戏引擎导出和 MCP，用户讨论其与 Aseprite 等工具的差异。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "开发者发布像素画编辑器 Microsprite，支持游戏引擎导出和 MCP，用户讨论其与 Aseprite 等工具的差异。",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "sources": [
+        {
+          "url": "https://microsprite.com/",
+          "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "source_type": "hackernews",
+          "published_at": "2026-12-25T17:03:56+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "microsprite-pixel-editor-launch",
+          "date": "2026-12-26",
+          "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "summary": "开发者发布像素画编辑器 Microsprite，支持游戏引擎导出和 MCP，用户讨论其与 Aseprite 等工具的差异。",
+          "score": 7.2,
+          "url": "https://microsprite.com/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "像素画",
+        "游戏开发",
+        "MCP",
+        "AI 编程"
+      ]
+    },
+    {
+      "product_id": "product-853900dc7d11d39e",
+      "product_name": "Claude Opus 5.6",
+      "builder_name": "doener",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Artificial Analysis 把 Claude Opus 5.6 排到智能指数第一，用户反馈它能完成此前搁置的项目，但过度遵守规则会拖累实际使用。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.2,
+      "summary": "Artificial Analysis 把 Claude Opus 5.6 排到智能指数第一，用户反馈它能完成此前搁置的项目，但过度遵守规则会拖累实际使用。",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "sources": [
+        {
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "source_type": "hackernews",
+          "published_at": "2026-12-26T01:55:21+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "claude-opus-5-6-artificial-analysis-index",
+          "date": "2026-12-26",
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "summary": "Artificial Analysis 把 Claude Opus 5.6 排到智能指数第一，用户反馈它能完成此前搁置的项目，但过度遵守规则会拖累实际使用。",
+          "score": 7.2,
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Claude",
+        "模型能力",
+        "Agent",
+        "用户反馈"
+      ]
+    },
+    {
+      "product_id": "product-87eec9689cbf424a",
+      "product_name": "Kimi Flash",
+      "builder_name": "风闻",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "model_capability",
+      "evidence_status": "reported",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "风闻实测Kimi Flash，称其定价与DeepSeek拉平并补齐小模型缺口，值得关注小模型选型与成本变化。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "china",
+      "score": 7.2,
+      "summary": "风闻实测Kimi Flash，称其定价与DeepSeek拉平并补齐小模型缺口，值得关注小模型选型与成本变化。",
+      "title": "实测Kimi Flash：定价与DeepSeek拉平，补齐小模型缺口 - 风闻",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdmFWWU1sVVZQOVdQRmptX1Z4X2RySUJpeWZBa1VTYzhzMTlQNGpaZFZacTQyc0JCV3FCVU5ZLUpfY0lxbEVtT000MXNKSTlLRWlITE5iOC0wUTQ?oc=5",
+      "sources": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdmFWWU1sVVZQOVdQRmptX1Z4X2RySUJpeWZBa1VTYzhzMTlQNGpaZFZacTQyc0JCV3FCVU5ZLUpfY0lxbEVtT000MXNKSTlLRWlITE5iOC0wUTQ?oc=5",
+          "title": "实测Kimi Flash：定价与DeepSeek拉平，补齐小模型缺口 - 风闻",
+          "source_type": "google_news",
+          "published_at": "2026-12-25T17:48:03+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "kimi-flash-pricing-launch",
+          "date": "2026-12-26",
+          "title": "实测Kimi Flash：定价与DeepSeek拉平，补齐小模型缺口 - 风闻",
+          "summary": "风闻实测Kimi Flash，称其定价与DeepSeek拉平并补齐小模型缺口，值得关注小模型选型与成本变化。",
+          "score": 7.2,
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVdmFWWU1sVVZQOVdQRmptX1Z4X2RySUJpeWZBa1VTYzhzMTlQNGpaZFZacTQyc0JCV3FCVU5ZLUpfY0lxbEVtT000MXNKSTlLRWlITE5iOC0wUTQ?oc=5"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "Kimi",
+        "小模型",
+        "定价"
+      ]
+    },
+    {
+      "product_id": "product-b3d8e814ef1f8a74",
+      "product_name": "Inference Cooperative",
+      "builder_name": "ntnsndr",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "occurrence_count": 1,
+      "intelligence_type": "product_case",
+      "evidence_status": "first_party",
+      "target_user": "未公开",
+      "user_problem": "未公开",
+      "what_it_is": "Inference Cooperative 推出面向 AI 推理的合作社模式，创始人在 Hacker News 答疑，会员讨论其能否让用户真正掌握推理资源。",
+      "ai_role": "未公开",
+      "implementation_idea": "未公开",
+      "hands_on_exercise": "未公开",
+      "limitations_or_uncertainties": "未公开",
+      "region": "global",
+      "score": 7.0,
+      "summary": "Inference Cooperative 推出面向 AI 推理的合作社模式，创始人在 Hacker News 答疑，会员讨论其能否让用户真正掌握推理资源。",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "sources": [
+        {
+          "url": "https://docs.inference.coop/",
+          "title": "Inference Cooperative",
+          "source_type": "hackernews",
+          "published_at": "2026-12-25T15:49:54+00:00"
+        }
+      ],
+      "updates": [
+        {
+          "update_id": "inference-cooperative-launch",
+          "date": "2026-12-26",
+          "title": "Inference Cooperative",
+          "summary": "Inference Cooperative 推出面向 AI 推理的合作社模式，创始人在 Hacker News 答疑，会员讨论其能否让用户真正掌握推理资源。",
+          "score": 7.0,
+          "url": "https://docs.inference.coop/"
+        }
+      ],
+      "usage_flow": [],
+      "learning_points": [],
+      "verticals": [],
+      "tags": [
+        "AI推理",
+        "合作社",
+        "商业模式",
+        "创始人AMA"
+      ]
+    },
     {
       "product_id": "product-39d03c06eae44f4d",
       "product_name": "vgpu",
